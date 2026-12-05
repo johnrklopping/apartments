@@ -1,14 +1,15 @@
 {
   "city_label": "Salt Lake City",
-  "map_center": { "lat": 40.7300, "lng": -111.8700 },
-  "map_zoom": 12,
-
+  "map_center": {
+    "lat": 40.7255,
+    "lng": -111.865
+  },
+  "map_zoom": 13,
   "anchor": {
     "label": "Sugar House (2100 S & 1100 E)",
     "lat": 40.7255,
-    "lng": -111.8580
+    "lng": -111.858
   },
-
   "craigslist": {
     "enabled": true,
     "site": "saltlakecity",
@@ -16,21 +17,35 @@
     "max_price": 2000,
     "min_bedrooms": null,
     "require_dogs": true,
-    "queries": [""],
-    "max_listings": 150
+    "queries": [
+      ""
+    ],
+    "max_listings": 400,
+    "postal": "84106",
+    "search_distance": 3.5
   },
-
   "jsonld_pages": {
     "enabled": false,
     "urls": []
   },
-
-  "request_delay_seconds": [1.5, 3.5],
-
+  "request_delay_seconds": [
+    1.5,
+    3.5
+  ],
   "ui_defaults": {
     "max_price": 2000,
     "dogs": true,
     "hide_pet_restrictions": true,
-    "radius_miles": 0
+    "radius_miles": 3.5
+  },
+  "source_labels": {
+    "craigslist": "Craigslist",
+    "facebook": "Facebook Marketplace",
+    "zillow": "Zillow",
+    "ksl": "KSL Classifieds",
+    "apartments_com": "Apartments.com",
+    "redfin": "Redfin",
+    "hotpads": "HotPads",
+    "web": "Other sites"
   }
 }

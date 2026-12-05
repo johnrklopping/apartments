@@ -169,6 +169,9 @@ class Craigslist:
                 p["min_bedrooms"] = self.cfg["min_bedrooms"]
             if self.cfg.get("require_dogs"):
                 p["pets_dog"] = 1
+            if self.cfg.get("postal") and self.cfg.get("search_distance"):
+                p["postal"] = self.cfg["postal"]
+                p["search_distance"] = self.cfg["search_distance"]
             if q:
                 p["query"] = q
             yield base + ("?" + urlencode(p) if p else "")
@@ -405,6 +408,33 @@ class JsonLdPages:
         return out
 
 
+# ---------------------------------------------------------------- saved snapshots from other sites
+
+MANUAL_DIR = DATA_DIR / "manual"
+
+
+def load_manual():
+    """Listings saved from sites that can't be scraped automatically (Facebook, Zillow...).
+    Each file in data/manual/ is a JSON list of listings in the same shape as blank_listing()."""
+    out = []
+    if not MANUAL_DIR.exists():
+        return out
+    for f in sorted(MANUAL_DIR.glob("*.json")):
+        try:
+            items = json.loads(f.read_text())
+        except json.JSONDecodeError as e:
+            log(f"[manual] skipping {f.name}: {e}")
+            continue
+        for it in items:
+            L = blank_listing(it.get("source", f.stem), it["url"])
+            L.update({k: v for k, v in it.items() if k in L or k in ("snapshot_date", "approx_location")})
+            if "id" in it:
+                L["id"] = it["id"]
+            out.append(L)
+        log(f"[manual] {f.name}: {len(items)} listings")
+    return out
+
+
 # ---------------------------------------------------------------- geocoding
 
 class Geocoder:
@@ -484,6 +514,7 @@ def build_map(cfg, listings, key, run_time, out=OUTPUT):
             "zoom": cfg.get("map_zoom", 12),
             "anchor": cfg.get("anchor"),
             "defaults": cfg.get("ui_defaults", {}),
+            "source_labels": cfg.get("source_labels", {}),
             "last_run": run_time,
         },
     }
@@ -523,6 +554,7 @@ def main():
             fresh += Craigslist(cfg["craigslist"], f, args.limit).run()
         if cfg.get("jsonld_pages", {}).get("enabled"):
             fresh += JsonLdPages(cfg["jsonld_pages"], f, args.limit).run()
+        fresh += load_manual()
 
         geo = Geocoder(args.key, cfg.get("city_label", ""))
         missing = [l for l in fresh if l["lat"] is None]
@@ -536,7 +568,7 @@ def main():
         geo.save()
 
         for l in fresh:
-            l["pet_restriction"] = has_pet_restriction(l["title"] + " " + l["description"])
+            l["pet_restriction"] = bool(l.get("pet_restriction")) or has_pet_restriction(l["title"] + " " + l["description"])
 
         fresh = dedupe(fresh)
         listings = merge(fresh, previous)

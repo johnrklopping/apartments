@@ -32,6 +32,11 @@
   .seg button { font: inherit; font-size: 13px; border: 0; background: #fff; padding: 6px 10px; cursor: pointer; color: var(--ink); }
   .seg button + button { border-left: 1px solid var(--line); }
   .seg button.on { background: var(--ink); color: #fff; }
+  .sites { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; }
+  .site { font: inherit; font-size: 13px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 16px; background: #fff; color: var(--muted); cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
+  .site.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .site .n { font-size: 11px; opacity: .75; }
+  .site.all { color: var(--accent); border-color: transparent; background: none; padding-inline: 4px; }
   .chk { font-size: 13px; display: inline-flex; gap: 5px; align-items: center; cursor: pointer; }
   input[type=range] { flex: 1; accent-color: var(--accent); }
   .tiny { font-size: 12px; color: var(--muted); }
@@ -124,10 +129,12 @@
       <div class="row"><label class="lbl">Search</label>
         <input type="search" id="q" placeholder="Keyword, e.g. washer, loft, yard">
       </div>
+      <div class="row" style="align-items:flex-start"><label class="lbl" style="padding-top:7px">Site</label>
+        <div id="sources" class="sites"></div>
+      </div>
       <div class="row"><label class="lbl">Show</label>
         <label class="chk"><input type="checkbox" id="onlyNew"> New since last run</label>
         <label class="chk"><input type="checkbox" id="showGone"> Include gone</label>
-        <span id="sources"></span>
       </div>
       <div class="row"><label class="lbl">Sort</label>
         <select id="sort">
@@ -183,9 +190,15 @@ let S = { ...DEFAULT_STATE };
 try { Object.assign(S, JSON.parse(localStorage.getItem(STORE) || "{}")); } catch (e) {}
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (e) {} };
 
-const SOURCES = [...new Set(ALL.map(l => l.source))];
-$("sources").innerHTML = SOURCES.length > 1 ? SOURCES.map(s =>
-  `<label class="chk"><input type="checkbox" data-src="${esc(s)}" ${S.sources[s] === false ? "" : "checked"}> ${esc(s)}</label>`).join(" ") : "";
+const LABELS = CFG.source_labels || {};
+const siteName = s => LABELS[s] || s.charAt(0).toUpperCase() + s.slice(1);
+const SOURCES = [...new Set(ALL.map(l => l.source))].sort((a, b) => siteName(a).localeCompare(siteName(b)));
+function renderSites() {
+  const n = {}; ALL.forEach(l => { if (l._active || S.showGone) n[l.source] = (n[l.source] || 0) + 1; });
+  $("sources").innerHTML = SOURCES.map(s =>
+    `<button class="site ${S.sources[s] === false ? "" : "on"}" data-src="${esc(s)}">${esc(siteName(s))}<span class="n">${n[s] || 0}</span></button>`).join("") +
+    (SOURCES.some(s => S.sources[s] === false) ? `<button class="site all" data-src="*">All</button>` : "");
+}
 
 function syncInputs() {
   ["minP", "maxP", "minSq", "q"].forEach(k => $(k).value = S[k]);
@@ -252,7 +265,7 @@ function infoHtml(l) {
     ${l.description ? `<div class="d">${esc(l.description.slice(0, 600))}</div>` : ""}
     <a class="go" href="${esc(l.url)}" target="_blank" rel="noopener">Open listing</a>
     ${l.lat ? `<a class="tiny" style="margin-left:10px" href="https://www.google.com/maps/search/?api=1&query=${l.lat},${l.lng}" target="_blank" rel="noopener">Google Maps</a>` : ""}
-    <span class="tiny" style="margin-left:8px">${esc(l.source)}</span></div>`;
+    <span class="tiny" style="margin-left:8px">${esc(siteName(l.source))}</span></div>`;
 }
 
 // MAPI: one interface over Google Maps or Leaflet. Filled in by whichever loads.
@@ -272,7 +285,7 @@ function select(id, pan) {
 }
 
 function render() {
-  syncInputs(); save();
+  syncInputs(); renderSites(); save();
   const shown = ALL.filter(passes).sort(sorters[S.sort] || sorters.price);
   const ids = new Set(shown.map(l => l.id));
   const noLoc = shown.filter(l => !l.lat).length;
@@ -282,7 +295,7 @@ function render() {
     <div class="card" data-id="${esc(l.id)}">
       <div class="ph" style="${l.images?.[0] ? `background-image:url('${esc(l.images[0])}')` : ""}"></div>
       <div><div class="p">${fmt$(l.price)}</div><div class="t">${esc(l.title)}</div>
-        <div class="m">${esc(metaTxt(l))}</div><div style="margin-top:4px">${tagsHtml(l)}</div></div>
+        <div class="m">${esc(metaTxt(l))}</div><div style="margin-top:4px"><span class="tag approx">${esc(siteName(l.source))}</span>${tagsHtml(l)}</div></div>
     </div>`).join("") : `<div class="empty">${ALL.length ? "No listings match these filters." : "No listings yet. The scraper hasn't returned any results."}</div>`;
 
   if (!MAPI) return;
@@ -299,8 +312,13 @@ bind("radius", "radius", "input", Number);
 bind("sort", "sort", "change");
 document.querySelectorAll("#beds button").forEach(b => b.onclick = () => { S.beds = +b.dataset.v; render(); });
 document.querySelectorAll("#baths button").forEach(b => b.onclick = () => { S.baths = +b.dataset.v; render(); });
-$("sources").addEventListener("change", e => { S.sources = { ...S.sources, [e.target.dataset.src]: e.target.checked }; render(); });
-$("reset").onclick = () => { S = { ...DEFAULT_STATE, sources: {} }; document.querySelectorAll("[data-src]").forEach(c => c.checked = true); render(); };
+$("sources").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  const src = b.dataset.src;
+  S.sources = src === "*" ? {} : { ...S.sources, [src]: S.sources[src] === false };
+  render();
+});
+$("reset").onclick = () => { S = { ...DEFAULT_STATE, sources: {} }; render(); };
 $("list").addEventListener("click", e => {
   const c = e.target.closest(".card"); if (!c) return;
   select(c.dataset.id, true);
