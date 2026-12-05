@@ -1,0 +1,36 @@
+{
+  "city_label": "Salt Lake City",
+  "map_center": { "lat": 40.7300, "lng": -111.8700 },
+  "map_zoom": 12,
+
+  "anchor": {
+    "label": "Sugar House (2100 S & 1100 E)",
+    "lat": 40.7255,
+    "lng": -111.8580
+  },
+
+  "craigslist": {
+    "enabled": true,
+    "site": "saltlakecity",
+    "min_price": null,
+    "max_price": 2000,
+    "min_bedrooms": null,
+    "require_dogs": true,
+    "queries": [""],
+    "max_listings": 150
+  },
+
+  "jsonld_pages": {
+    "enabled": false,
+    "urls": []
+  },
+
+  "request_delay_seconds": [1.5, 3.5],
+
+  "ui_defaults": {
+    "max_price": 2000,
+    "dogs": true,
+    "hide_pet_restrictions": true,
+    "radius_miles": 0
+  }
+}
