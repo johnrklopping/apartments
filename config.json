@@ -14,7 +14,7 @@
     "enabled": true,
     "site": "saltlakecity",
     "min_price": null,
-    "max_price": 2000,
+    "max_price": 1600,
     "min_bedrooms": null,
     "require_dogs": true,
     "queries": [
@@ -33,7 +33,7 @@
     3.5
   ],
   "ui_defaults": {
-    "max_price": 2000,
+    "max_price": 1600,
     "dogs": true,
     "hide_pet_restrictions": true,
     "radius_miles": 3.5
