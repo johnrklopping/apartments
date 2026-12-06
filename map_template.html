@@ -47,6 +47,18 @@
   .card:hover, .card.sel { background: #faf8f3; }
   .card .ph { width: 76px; height: 60px; border-radius: 6px; background: #ece8de center/cover no-repeat; }
   .card .p { font-weight: 650; font-size: 15px; }
+  .card { position: relative; }
+  .card.seen { opacity: .5; }
+  .card .p { padding-right: 104px; }
+  .card .mks { position: absolute; top: 8px; right: 12px; display: flex; gap: 4px; }
+  .mk { font: inherit; font-size: 12px; line-height: 1; padding: 5px 7px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--muted); cursor: pointer; }
+  .mk.on.fav { background: #f6e7bf; border-color: #d9b45a; color: #7a5a00; }
+  .mk.on.seen { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .iw .mks { display: flex; gap: 6px; margin: 8px 0 2px; }
+  .iw .mk { font-size: 13px; padding: 6px 10px; }
+  .pin.fav { background: #c8961e; }
+  .pin.seen { background: #9c988f; opacity: .7; }
+  .pin.seen.fav { opacity: 1; }
   .card .t { font-size: 13px; line-height: 1.3; margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .card .m { font-size: 12px; color: var(--muted); margin-top: 3px; }
   .tag { display: inline-block; font-size: 10.5px; font-weight: 600; padding: 1px 6px; border-radius: 4px; margin-right: 4px; letter-spacing: .02em; }
@@ -132,6 +144,11 @@
       <div class="row" style="align-items:flex-start"><label class="lbl" style="padding-top:7px">Site</label>
         <div id="sources" class="sites"></div>
       </div>
+      <div class="row"><label class="lbl">Mine</label>
+        <label class="chk"><input type="checkbox" id="favOnly"> Favorites only</label>
+        <label class="chk"><input type="checkbox" id="hideSeen"> Hide seen</label>
+        <span class="tiny" id="mineCount"></span>
+      </div>
       <div class="row"><label class="lbl">Show</label>
         <label class="chk"><input type="checkbox" id="onlyNew"> New since last run</label>
         <label class="chk"><input type="checkbox" id="showGone"> Include gone</label>
@@ -184,8 +201,14 @@ const DEFAULT_STATE = {
   minP: "", maxP: D.max_price ?? "", beds: -1, baths: 0, minSq: "",
   dogs: !!D.dogs, cats: false, noRestrict: !!D.hide_pet_restrictions,
   radius: D.radius_miles ?? 0, q: "", onlyNew: false, showGone: false,
-  sources: {}, sort: "price",
+  sources: {}, sort: "price", favOnly: false, hideSeen: false,
 };
+// Favorites and seen marks, kept in this browser.
+const MARKS = "aptmap-marks-v1";
+let M = { fav: {}, seen: {} };
+try { Object.assign(M, JSON.parse(localStorage.getItem(MARKS) || "{}")); } catch (e) {}
+const saveMarks = () => { try { localStorage.setItem(MARKS, JSON.stringify(M)); } catch (e) {} };
+const isFav = id => !!M.fav[id], isSeen = id => !!M.seen[id];
 let S = { ...DEFAULT_STATE };
 try { Object.assign(S, JSON.parse(localStorage.getItem(STORE) || "{}")); } catch (e) {}
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (e) {} };
@@ -202,7 +225,7 @@ function renderSites() {
 
 function syncInputs() {
   ["minP", "maxP", "minSq", "q"].forEach(k => $(k).value = S[k]);
-  ["dogs", "cats", "noRestrict", "onlyNew", "showGone"].forEach(k => $(k).checked = S[k]);
+  ["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen"].forEach(k => $(k).checked = S[k]);
   $("radius").value = S.radius; $("sort").value = S.sort;
   document.querySelectorAll("#beds button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.beds));
   document.querySelectorAll("#baths button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.baths));
@@ -212,6 +235,8 @@ function syncInputs() {
 function passes(l) {
   if (!S.showGone && !l._active) return false;
   if (S.onlyNew && !l._new) return false;
+  if (S.favOnly && !isFav(l.id)) return false;
+  if (S.hideSeen && isSeen(l.id)) return false;
   if (S.sources[l.source] === false) return false;
   if (S.minP !== "" && (l.price == null || l.price < +S.minP)) return false;
   if (S.maxP !== "" && (l.price == null || l.price > +S.maxP)) return false;
@@ -250,6 +275,11 @@ function tagsHtml(l) {
     (l.pet_restriction ? `<span class="tag warn">PET LIMITS MENTIONED</span>` : "") +
     (l.approx_location ? `<span class="tag approx">APPROX LOCATION</span>` : "");
 }
+function marksHtml(l) {
+  const f = isFav(l.id), s = isSeen(l.id);
+  return `<button class="mk fav ${f ? "on" : ""}" data-mk="fav" data-id="${esc(l.id)}" title="Favorite">${f ? "★" : "☆"}</button>` +
+    `<button class="mk seen ${s ? "on" : ""}" data-mk="seen" data-id="${esc(l.id)}" title="Mark seen">${s ? "Seen ✓" : "Seen"}</button>`;
+}
 function metaTxt(l) {
   return [bedTxt(l.beds), l.baths != null ? l.baths + " ba" : "", l.sqft ? l.sqft.toLocaleString() + " sqft" : "",
           l.neighborhood || "", l._dist != null && ANCHOR ? l._dist.toFixed(1) + " mi" : ""].filter(Boolean).join(" · ");
@@ -262,6 +292,7 @@ function infoHtml(l) {
     <div>${esc(metaTxt(l))}</div>
     ${l.address ? `<div class="tiny">${esc(l.address)}</div>` : ""}
     <div style="margin-top:5px">${tagsHtml(l)}</div>
+    <div class="mks">${marksHtml(l)}</div>
     ${l.description ? `<div class="d">${esc(l.description.slice(0, 600))}</div>` : ""}
     <a class="go" href="${esc(l.url)}" target="_blank" rel="noopener">Open listing</a>
     ${l.lat ? `<a class="tiny" style="margin-left:10px" href="https://www.google.com/maps/search/?api=1&query=${l.lat},${l.lng}" target="_blank" rel="noopener">Google Maps</a>` : ""}
@@ -290,9 +321,12 @@ function render() {
   const ids = new Set(shown.map(l => l.id));
   const noLoc = shown.filter(l => !l.lat).length;
   $("count").textContent = `${shown.length} of ${ALL.filter(l => l._active).length} listings` + (noLoc ? ` · ${noLoc} without a location` : "");
+  const nf = ALL.filter(l => isFav(l.id)).length, ns = ALL.filter(l => isSeen(l.id)).length;
+  $("mineCount").textContent = nf || ns ? `${nf} ★ · ${ns} seen` : "";
 
   $("list").innerHTML = shown.length ? shown.map(l => `
-    <div class="card" data-id="${esc(l.id)}">
+    <div class="card${isSeen(l.id) ? " seen" : ""}" data-id="${esc(l.id)}">
+      <div class="mks">${marksHtml(l)}</div>
       <div class="ph" style="${l.images?.[0] ? `background-image:url('${esc(l.images[0])}')` : ""}"></div>
       <div><div class="p">${fmt$(l.price)}</div><div class="t">${esc(l.title)}</div>
         <div class="m">${esc(metaTxt(l))}</div><div style="margin-top:4px"><span class="tag approx">${esc(siteName(l.source))}</span>${tagsHtml(l)}</div></div>
@@ -307,7 +341,7 @@ function render() {
 const bind = (id, key, ev = "input", parse = v => v) =>
   $(id).addEventListener(ev, e => { S[key] = e.target.type === "checkbox" ? e.target.checked : parse(e.target.value); render(); });
 ["minP", "maxP", "minSq", "q"].forEach(k => bind(k, k));
-["dogs", "cats", "noRestrict", "onlyNew", "showGone"].forEach(k => bind(k, k, "change"));
+["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen"].forEach(k => bind(k, k, "change"));
 bind("radius", "radius", "input", Number);
 bind("sort", "sort", "change");
 document.querySelectorAll("#beds button").forEach(b => b.onclick = () => { S.beds = +b.dataset.v; render(); });
@@ -319,6 +353,26 @@ $("sources").addEventListener("click", e => {
   render();
 });
 $("reset").onclick = () => { S = { ...DEFAULT_STATE, sources: {} }; render(); };
+function toggleMark(kind, id) {
+  if (M[kind][id]) delete M[kind][id]; else M[kind][id] = Date.now();
+  saveMarks();
+  const l = ALL.find(x => x.id === id);
+  const pin = MAPI && MAPI.pin(id);
+  if (pin && l) { pin.className = pinClass(l) + (selected === id ? " sel" : ""); pin.textContent = pinText(l); }
+  document.querySelectorAll(`.mks button[data-id="${CSS.escape(id)}"]`).forEach(b => {
+    const on = !!M[b.dataset.mk][id];
+    b.classList.toggle("on", on);
+    b.textContent = b.dataset.mk === "fav" ? (on ? "★" : "☆") : (on ? "Seen ✓" : "Seen");
+  });
+  const keepPopup = selected === id;
+  render();
+  if (keepPopup) document.querySelector(`.card[data-id="${CSS.escape(id)}"]`)?.classList.add("sel");
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("button.mk"); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  toggleMark(b.dataset.mk, b.dataset.id);
+}, true);
 $("list").addEventListener("click", e => {
   const c = e.target.closest(".card"); if (!c) return;
   select(c.dataset.id, true);
@@ -339,8 +393,8 @@ render();
 // ------------------------------------------------ map: Google if a key was set, otherwise OpenStreetMap
 const CENTER = CFG.center || { lat: 40.73, lng: -111.87 };
 const ZOOM = CFG.zoom || 12;
-const pinText = l => l.price ? "$" + l.price.toLocaleString() : "?";
-const pinClass = l => "pin" + (l._new ? " new" : "") + (l.pet_restriction ? " warn" : "");
+const pinText = l => (isFav(l.id) ? "★ " : "") + (l.price ? "$" + l.price.toLocaleString() : "?");
+function pinClass(l) { return "pin" + (l._new ? " new" : "") + (l.pet_restriction ? " warn" : "") + (isFav(l.id) ? " fav" : "") + (isSeen(l.id) ? " seen" : ""); }
 const mapped = ALL.filter(l => l.lat && l.lng);
 
 if (API_KEY && !API_KEY.startsWith("__")) {
