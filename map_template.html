@@ -202,6 +202,11 @@ ALL.forEach(l => {
   l._active = l.active !== false;
   l._dist = (ANCHOR && l.lat) ? miles(ANCHOR.lat, ANCHOR.lng, l.lat, l.lng) : null;
   l._text = [l.title, l.description, l.address, l.neighborhood].join(" ").toLowerCase();
+  // Buildings listed with several unit types ("Units: Studio $1,155+, 1 bd $1,350+") get checked unit by unit
+  if (/^Units:/.test(l.description || "")) {
+    l._units = [...l.description.matchAll(/(Studio|\d+)\s*(?:bd)?\s*\$([\d,]+)/gi)]
+      .map(m => ({ beds: /studio/i.test(m[1]) ? 0 : +m[1], price: +m[2].replace(/,/g, "") }));
+  }
 });
 
 function miles(a, b, c, d) {
@@ -261,10 +266,16 @@ function passes(l) {
   if (S.centralAir && (l.ac === "other" || (S.confirmedOnly && l.ac !== "central"))) return false;
   if (S.needDW && (l.dishwasher === false || (S.confirmedOnly && l.dishwasher !== true))) return false;
   if (S.sources[l.source] === false) return false;
-  if (S.minP !== "" && (l.price == null || l.price < +S.minP)) return false;
-  if (S.maxP !== "" && (l.price == null || l.price > +S.maxP)) return false;
-  if (+S.beds >= 0 && (l.beds == null || l.beds < +S.beds)) return false;
-  if (+S.baths > 0 && (l.baths == null || l.baths < +S.baths)) return false;
+  if (l._units?.length) {
+    const fits = l._units.some(u => (S.minP === "" || u.price >= +S.minP) && (S.maxP === "" || u.price <= +S.maxP) && (+S.beds < 0 || u.beds >= +S.beds));
+    if (!fits) return false;
+  } else {
+    if (S.minP !== "" && (l.price == null || l.price < +S.minP)) return false;
+    if (S.maxP !== "" && (l.price == null || l.price > +S.maxP)) return false;
+    if (+S.beds >= 0 && (l.beds == null || l.beds < +S.beds)) return false;
+  }
+  // Unknown bath count passes "1+" (every unit has a bath) but not 1.5+ or 2+
+  if (+S.baths > 0 && (l.baths == null ? +S.baths > 1 : l.baths < +S.baths)) return false;
   if (S.minSq !== "" && (l.sqft == null || l.sqft < +S.minSq)) return false;
   if (S.dogs && l.dogs !== true) return false;
   if (S.cats && l.cats !== true) return false;
