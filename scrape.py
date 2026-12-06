@@ -103,6 +103,67 @@ def character_info(text):
     return score >= 2, year, labels[:6]
 
 
+# "Like The Swallow": small historic building in the central neighborhoods, original details, dog friendly.
+SW_DETAILS = [(r"\bhardwood", "hardwood"), (r"wood ?trim|woodwork|crown mo", "wood trim"), (r"\bfireplace", "fireplace"),
+              (r"\bbalcon", "balcony"), (r"high ceilings?|tall ceilings?", "high ceilings"), (r"built-?ins?\b", "built-ins"),
+              (r"\bbrick\b", "brick"), (r"claw-?foot", "clawfoot tub"), (r"\bradiators?\b", "radiators"),
+              (r"\boriginal\b", "original details"), (r"\bporch\b", "porch"), (r"bay window", "bay window")]
+SW_BIG = r"\b(swimming pool|heated pool|pool|clubhouse|fitness center|resort[- ]style|business center|sports? court|tennis court|dog park|rooftop|elevator|parking garage|luxury)\b"
+SW_NEW = r"brand[- ]new|new construction|newly built|opened (just|in 20)"
+
+
+def swallow_info(l):
+    txt = " ".join([l.get("title") or "", l.get("description") or "", l.get("address") or ""])
+    vintage, yb, _ = character_info(txt)
+    score, why = 0, []
+    if yb and yb < 1950:
+        score += 3; why.append(f"built {yb}")
+    elif vintage:
+        score += 3; why.append("vintage")
+    if re.search(r"\bhistoric", txt, re.I) and not re.search(r"historic(al)? site", txt, re.I):
+        score += 1; why.append("historic")
+    det = [n for p, n in SW_DETAILS if re.search(p, txt, re.I)][:4]
+    score += len(det); why += det
+    lat, lng = l.get("lat"), l.get("lng")
+    if lat and 40.735 <= lat <= 40.785 and -111.895 <= lng <= -111.83:
+        score += 2; why.append("central neighborhood")
+    elif lat and 40.715 <= lat <= 40.735 and -111.885 <= lng <= -111.835:
+        score += 1
+    addr = l.get("address") or ""
+    if ("," in addr and not re.match(r"^\d", addr.split(",")[0])) or re.search(
+            r"\b(apartments?|manor|arms|court|hall|terrace)\b", l.get("title") or "", re.I):
+        score += 1; why.append("named building")
+    if l.get("dogs") is True:
+        score += 1
+    elif l.get("dogs") is False:
+        score -= 2
+    if re.search(SW_BIG, txt, re.I):
+        score -= 3
+    if re.search(SW_NEW, txt, re.I):
+        score -= 3
+    return score >= 6, why
+
+
+def amenities_info(text):
+    """carpet (bool), ac ('central' / 'other' / None), dishwasher (True / False / None) from listing text."""
+    t = (text or "").lower()
+    carpet = bool(re.search(r"\bcarpet(s|ed|ing)?\b", t)) and not re.search(r"\b(no|without|zero) carpet|carpet[- ]free", t)
+    if re.search(r"central (air|a/?c|cooling|heat(ing)? (and|&) air)|\bcentral ac\b|forced air (heat(ing)? )?(and|&) (a/?c|air)|ducted a/?c|\bhvac\b", t):
+        ac = "central"
+    elif re.search(r"window (a/?c|unit|air|cooler)s?|wall[- ](mounted )?(a/?c|unit|air)|swamp cooler|evaporative cool|portable a/?c|"
+                   r"no (a/?c|air conditioning|central air)|mini[- ]?split|ductless", t):
+        ac = "other"
+    else:
+        ac = None
+    if re.search(r"\b(no|without (a )?)dish ?washer", t):
+        dw = False
+    elif re.search(r"dish ?washer", t):
+        dw = True
+    else:
+        dw = None
+    return carpet, ac, dw
+
+
 def has_pet_restriction(text):
     return bool(RESTRICTION_RE.search(NO_RESTRICTION_RE.sub(" ", text or "")))
 
@@ -540,7 +601,9 @@ class AppFolio:
                 L["cats"] = True
             if "cats not allowed" in pet:
                 L["cats"] = False
-            desc = (txt(".js-listing-description") + " " + txt(".js-listing-pet-policy")).strip()
+            extra = " ".join(p.get_text(" ", strip=True) for p in item.select(".listing-item__body p")
+                             if re.search(r"Amenities|Appliances|Utilities", p.get_text()))
+            desc = (txt(".js-listing-description") + " " + extra).strip()
             avail = txt(".js-listing-available")
             L["description"] = ((f"Available: {avail}. " if avail else "") + desc)[:1500]
             out.append(L)
@@ -811,6 +874,8 @@ def main():
             l["vintage"], yb, l["character"] = character_info(l["title"] + " " + l["description"])
             if yb and not l.get("year_built"):
                 l["year_built"] = yb
+            l["swallow"], l["swallow_why"] = swallow_info(l)
+            l["carpet"], l["ac"], l["dishwasher"] = amenities_info(l["title"] + " " + l["description"])
 
         if cfg.get("buildings", {}).get("enabled") and cfg.get("anchor"):
             fetch_buildings(cfg["anchor"], cfg["buildings"].get("radius_miles", 3))

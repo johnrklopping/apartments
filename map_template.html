@@ -19,7 +19,7 @@
   header { padding: 14px 16px 10px; border-bottom: 1px solid var(--line); }
   header h1 { font-size: 16px; margin: 0; letter-spacing: .01em; }
   header .sub { font-size: 12px; color: var(--muted); margin-top: 3px; }
-  #filters { padding: 12px 16px; border-bottom: 1px solid var(--line); display: grid; gap: 10px; }
+  #filters { padding: 12px 16px; border-bottom: 1px solid var(--line); display: grid; gap: 10px; max-height: 52vh; overflow-y: auto; flex: none; }
   .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
   .row > label.lbl { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); width: 64px; flex: none; }
   input[type=number], input[type=search], select {
@@ -67,6 +67,9 @@
   .tag.warn { background: #fbefd9; color: var(--warn); }
   .bdot { width: 9px; height: 9px; border-radius: 50%; background: #5b6b8c; border: 1.5px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); cursor: pointer; }
   .bdot.web { background: #2f6fb3; }
+  .tag.sw { background: #ece3f6; color: #5a2d91; }
+  .pin.sw { background: #6b3fa0; }
+  .iw .swy { margin-top: 4px; font-size: 12px; color: #5a2d91; }
   .tag.vin { background: #dcebe6; color: #2c6656; }
   .pin.vin { box-shadow: 0 0 0 3px #3b8f78, 0 1px 4px rgba(0,0,0,.3); }
   .iw .chr { margin-top: 6px; font-size: 12px; color: #2c6656; }
@@ -149,10 +152,17 @@
       <div class="row" style="align-items:flex-start"><label class="lbl" style="padding-top:7px">Site</label>
         <div id="sources" class="sites"></div>
       </div>
+      <div class="row"><label class="lbl">Must</label>
+        <label class="chk"><input type="checkbox" id="noCarpet"> No carpet</label>
+        <label class="chk"><input type="checkbox" id="centralAir"> Central air</label>
+        <label class="chk"><input type="checkbox" id="needDW"> Dishwasher</label>
+        <label class="chk" title="Also hide listings that don't say either way"><input type="checkbox" id="confirmedOnly"> Confirmed only</label>
+      </div>
       <div class="row"><label class="lbl">Mine</label>
         <label class="chk"><input type="checkbox" id="favOnly"> Favorites only</label>
         <label class="chk"><input type="checkbox" id="hideSeen"> Hide seen</label>
         <label class="chk"><input type="checkbox" id="vintageOnly"> Vintage only</label>
+        <label class="chk" style="color:#5a2d91"><input type="checkbox" id="swallowOnly"> Like The Swallow</label>
         <span class="tiny" id="mineCount"></span>
       </div>
       <div class="row"><label class="lbl">Show</label>
@@ -209,7 +219,7 @@ const DEFAULT_STATE = {
   minP: "", maxP: D.max_price ?? "", beds: -1, baths: 0, minSq: "",
   dogs: !!D.dogs, cats: false, noRestrict: !!D.hide_pet_restrictions,
   radius: D.radius_miles ?? 0, q: "", onlyNew: false, showGone: false,
-  sources: {}, sort: "price", favOnly: false, hideSeen: false, vintageOnly: false, showBldg: false,
+  sources: {}, sort: "price", favOnly: false, hideSeen: false, vintageOnly: false, showBldg: false, swallowOnly: false, noCarpet: true, centralAir: true, needDW: true, confirmedOnly: false,
 };
 // Favorites and seen marks, kept in this browser.
 const MARKS = "aptmap-marks-v1";
@@ -233,7 +243,7 @@ function renderSites() {
 
 function syncInputs() {
   ["minP", "maxP", "minSq", "q"].forEach(k => $(k).value = S[k]);
-  ["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly", "showBldg"].forEach(k => $(k).checked = S[k]);
+  ["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly", "showBldg", "swallowOnly", "noCarpet", "centralAir", "needDW", "confirmedOnly"].forEach(k => $(k).checked = S[k]);
   $("radius").value = S.radius; $("sort").value = S.sort;
   document.querySelectorAll("#beds button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.beds));
   document.querySelectorAll("#baths button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.baths));
@@ -246,6 +256,10 @@ function passes(l) {
   if (S.favOnly && !isFav(l.id)) return false;
   if (S.hideSeen && isSeen(l.id)) return false;
   if (S.vintageOnly && !l.vintage) return false;
+  if (S.swallowOnly && !l.swallow) return false;
+  if (S.noCarpet && l.carpet) return false;
+  if (S.centralAir && (l.ac === "other" || (S.confirmedOnly && l.ac !== "central"))) return false;
+  if (S.needDW && (l.dishwasher === false || (S.confirmedOnly && l.dishwasher !== true))) return false;
   if (S.sources[l.source] === false) return false;
   if (S.minP !== "" && (l.price == null || l.price < +S.minP)) return false;
   if (S.maxP !== "" && (l.price == null || l.price > +S.maxP)) return false;
@@ -293,10 +307,12 @@ function bldgHtml(b) {
 let selected = null;
 
 function tagsHtml(l) {
-  return (l.vintage ? `<span class="tag vin">VINTAGE${l.year_built ? " · " + esc(l.year_built) : ""}</span>` : "") +
+  return (l.swallow ? `<span class="tag sw">LIKE THE SWALLOW</span>` : "") + (l.vintage ? `<span class="tag vin">VINTAGE${l.year_built ? " · " + esc(l.year_built) : ""}</span>` : "") +
     (l._new ? `<span class="tag new">NEW</span>` : "") +
     (!l._active ? `<span class="tag approx">GONE</span>` : "") +
     (l.dogs ? `<span class="tag dog">DOGS OK</span>` : "") +
+    (l.ac === "central" ? `<span class="tag dog">CENTRAL AIR</span>` : "") +
+    (l.dishwasher === true ? `<span class="tag dog">DISHWASHER</span>` : "") +
     (l.pet_restriction ? `<span class="tag warn">PET LIMITS MENTIONED</span>` : "") +
     (l.approx_location ? `<span class="tag approx">APPROX LOCATION</span>` : "");
 }
@@ -319,6 +335,7 @@ function infoHtml(l) {
     <div>${esc(metaTxt(l))}</div>
     ${l.address ? `<div class="tiny">${esc(l.address)}</div>` : ""}
     <div style="margin-top:5px">${tagsHtml(l)}</div>
+    ${l.swallow && l.swallow_why?.length ? `<div class="swy">Like The Swallow: ${esc(l.swallow_why.join(" · "))}</div>` : ""}
     ${l.vintage && l.character?.length ? `<div class="chr">Character: ${esc(l.character.join(" · "))}</div>` : ""}
     <div class="mks">${marksHtml(l)}${(() => { const g = l.lat ? sameSpot(l) : []; const unseen = g.filter(x => !isSeen(x.id)).length;
       return g.length > 1 ? `<button class="mk seenall" data-mk="seenall" data-id="${esc(l.id)}" title="Every listing at this address">${unseen ? `Mark all ${g.length} here seen` : `All ${g.length} here seen ✓`}</button>` : ""; })()}</div>
@@ -351,8 +368,8 @@ function render() {
   const noLoc = shown.filter(l => !l.lat).length;
   $("count").textContent = `${shown.length} of ${ALL.filter(l => l._active).length} listings` + (noLoc ? ` · ${noLoc} without a location` : "");
   const nf = ALL.filter(l => isFav(l.id)).length, ns = ALL.filter(l => isSeen(l.id)).length;
-  const nv = ALL.filter(l => l.vintage && l._active).length;
-  $("mineCount").textContent = [nf ? `${nf} ★` : "", ns ? `${ns} seen` : "", nv ? `${nv} vintage` : ""].filter(Boolean).join(" · ");
+  const nv = ALL.filter(l => l.vintage && l._active).length, nsw = ALL.filter(l => l.swallow && l._active).length;
+  $("mineCount").textContent = [nf ? `${nf} ★` : "", ns ? `${ns} seen` : "", nv ? `${nv} vintage` : "", nsw ? `${nsw} like The Swallow` : ""].filter(Boolean).join(" · ");
 
   $("list").innerHTML = shown.length ? shown.map(l => `
     <div class="card${isSeen(l.id) ? " seen" : ""}" data-id="${esc(l.id)}">
@@ -373,7 +390,7 @@ function render() {
 const bind = (id, key, ev = "input", parse = v => v) =>
   $(id).addEventListener(ev, e => { S[key] = e.target.type === "checkbox" ? e.target.checked : parse(e.target.value); render(); });
 ["minP", "maxP", "minSq", "q"].forEach(k => bind(k, k));
-["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly", "showBldg"].forEach(k => bind(k, k, "change"));
+["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly", "showBldg", "swallowOnly", "noCarpet", "centralAir", "needDW", "confirmedOnly"].forEach(k => bind(k, k, "change"));
 bind("radius", "radius", "input", Number);
 bind("sort", "sort", "change");
 document.querySelectorAll("#beds button").forEach(b => b.onclick = () => { S.beds = +b.dataset.v; render(); });
@@ -437,7 +454,7 @@ render();
 const CENTER = CFG.center || { lat: 40.73, lng: -111.87 };
 const ZOOM = CFG.zoom || 12;
 const pinText = l => (isFav(l.id) ? "★ " : "") + (l.price ? "$" + l.price.toLocaleString() : "?");
-function pinClass(l) { return "pin" + (l._new ? " new" : "") + (l.pet_restriction ? " warn" : "") + (isFav(l.id) ? " fav" : "") + (isSeen(l.id) ? " seen" : "") + (l.vintage ? " vin" : ""); }
+function pinClass(l) { return "pin" + (l._new ? " new" : "") + (l.pet_restriction ? " warn" : "") + (isFav(l.id) ? " fav" : "") + (isSeen(l.id) ? " seen" : "") + (l.vintage ? " vin" : "") + (l.swallow && !isFav(l.id) ? " sw" : ""); }
 const mapped = ALL.filter(l => l.lat && l.lng);
 
 if (API_KEY && !API_KEY.startsWith("__")) {
