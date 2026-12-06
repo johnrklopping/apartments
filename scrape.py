@@ -856,7 +856,28 @@ def main():
             fresh += JsonLdPages(cfg["jsonld_pages"], f, args.limit).run()
         if cfg.get("appfolio", {}).get("enabled"):
             fresh += AppFolio(cfg["appfolio"], cfg.get("anchor"), f).run()
-        fresh += load_manual()
+        site_listings = []
+        if cfg.get("building_sites", {}).get("enabled") and cfg.get("anchor"):
+            import building_sites
+            try:
+                site_listings = building_sites.run(cfg["building_sites"], cfg["anchor"],
+                                                   load_buildings_file()["items"], previous,
+                                                   blank_listing, listing_id)
+            except Exception as e:  # never let one source sink the run
+                log(f"[sites] failed: {e!r}")
+        fresh += site_listings
+        manual = load_manual()
+        # Prefer the building's own site over a Zillow copy of the same building.
+        def _core(n):
+            from building_sites import core_name, slugify
+            return slugify(core_name(n or ""))
+        have = {_core(l["building"]) for l in site_listings}
+        if have:
+            before = len(manual)
+            manual = [l for l in manual if not (l.get("source") == "zillow" and
+                      _core(l.get("title")) in have)]
+            log(f"[sites] dropped {before - len(manual)} Zillow copies of buildings read directly")
+        fresh += manual
 
         geo = Geocoder(args.key, cfg.get("city_label", ""))
         missing = [l for l in fresh if l["lat"] is None]

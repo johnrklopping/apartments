@@ -53,7 +53,8 @@
     "appfolio_rizehomesource": "Rize (manager site)",
     "appfolio_highlandrealestatepartners": "Highland Real Estate (manager site)",
     "appfolio_pmsystems": "PM Systems (manager site)",
-    "appfolio_urbanhiveproperties": "Urban Hive (manager site)"
+    "appfolio_urbanhiveproperties": "Urban Hive (manager site)",
+    "site": "Building websites"
   },
   "appfolio": {
     "enabled": true,
@@ -72,5 +73,14 @@
   "buildings": {
     "enabled": true,
     "radius_miles": 3
+  },
+  "building_sites": {
+    "enabled": true,
+    "radius_miles": 3.5,
+    "max_price": 1600,
+    "discover": true,
+    "discover_per_run": 400,
+    "debug": true,
+    "manual": {}
   }
 }
