@@ -578,13 +578,22 @@ OVERPASS = [
 BUILDINGS_FILE = DATA_DIR / "buildings.json"
 
 
-def fetch_buildings(anchor, radius_mi):
-    """All mapped apartment buildings within radius. Keeps the last good copy if the service is down."""
+def fetch_buildings(anchor, radius_mi, max_age_days=7):
+    """All mapped apartment buildings within radius. Refreshes weekly; keeps the last good copy if the service is down."""
+    saved = load_buildings_file()
+    if saved["items"] and saved["fetched"]:
+        age = datetime.now(timezone.utc) - datetime.fromisoformat(saved["fetched"])
+        if age.days < max_age_days:
+            log(f"[buildings] using saved list ({len(saved['items'])}, {age.days}d old), refreshed weekly")
+            return saved["items"]
     meters = int(radius_mi * 1609.34)
     around = f"(around:{meters},{anchor['lat']},{anchor['lng']})"
     q = (f'[out:json][timeout:150];(nwr["building"="apartments"]{around};'
          f'nwr["residential"="apartments"]{around};);out center tags;')
-    for ep in OVERPASS:
+    attempts = [(ep, wait) for wait in (0, 30, 90) for ep in OVERPASS]
+    for ep, wait in attempts:
+        if wait:
+            time.sleep(wait)
         try:
             log(f"[buildings] {ep}")
             r = requests.post(ep, data={"data": q}, timeout=200, headers={"User-Agent": "apartment-mapper"})
@@ -614,12 +623,22 @@ def fetch_buildings(anchor, radius_mi):
                 log("  empty result")
                 continue
             log(f"  {len(out)} buildings")
-            BUILDINGS_FILE.write_text(json.dumps(out, separators=(",", ":")))
+            BUILDINGS_FILE.write_text(json.dumps({"fetched": now_iso(), "items": out}, separators=(",", ":")))
             return out
         except (requests.RequestException, ValueError) as e:
             log(f"  failed: {e}")
     log("[buildings] all servers failed, keeping last saved copy")
-    return json.loads(BUILDINGS_FILE.read_text()) if BUILDINGS_FILE.exists() else []
+    return saved["items"]
+
+
+def load_buildings_file():
+    try:
+        d = json.loads(BUILDINGS_FILE.read_text())
+    except (OSError, json.JSONDecodeError):
+        return {"fetched": None, "items": []}
+    if isinstance(d, list):
+        return {"fetched": None, "items": d}
+    return {"fetched": d.get("fetched"), "items": d.get("items", [])}
 
 
 # ---------------------------------------------------------------- saved snapshots from other sites
@@ -721,7 +740,7 @@ def dedupe(listings):
 def build_map(cfg, listings, key, run_time, out=OUTPUT, buildings=None):
     tpl = TEMPLATE.read_text()
     if buildings is None:
-        buildings = json.loads(BUILDINGS_FILE.read_text()) if BUILDINGS_FILE.exists() else []
+        buildings = load_buildings_file()["items"]
     payload = {
         "listings": listings,
         "buildings": buildings,
