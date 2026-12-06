@@ -300,6 +300,8 @@ function tagsHtml(l) {
     (l.pet_restriction ? `<span class="tag warn">PET LIMITS MENTIONED</span>` : "") +
     (l.approx_location ? `<span class="tag approx">APPROX LOCATION</span>` : "");
 }
+// Listings that sit on the same spot (same building posting many ads)
+const sameSpot = l => ALL.filter(x => x._active && x.lat && Math.abs(x.lat - l.lat) < 0.0003 && Math.abs(x.lng - l.lng) < 0.0004);
 function marksHtml(l) {
   const f = isFav(l.id), s = isSeen(l.id);
   return `<button class="mk fav ${f ? "on" : ""}" data-mk="fav" data-id="${esc(l.id)}" title="Favorite">${f ? "★" : "☆"}</button>` +
@@ -318,7 +320,8 @@ function infoHtml(l) {
     ${l.address ? `<div class="tiny">${esc(l.address)}</div>` : ""}
     <div style="margin-top:5px">${tagsHtml(l)}</div>
     ${l.vintage && l.character?.length ? `<div class="chr">Character: ${esc(l.character.join(" · "))}</div>` : ""}
-    <div class="mks">${marksHtml(l)}</div>
+    <div class="mks">${marksHtml(l)}${(() => { const g = l.lat ? sameSpot(l) : []; const unseen = g.filter(x => !isSeen(x.id)).length;
+      return g.length > 1 ? `<button class="mk seenall" data-mk="seenall" data-id="${esc(l.id)}" title="Every listing at this address">${unseen ? `Mark all ${g.length} here seen` : `All ${g.length} here seen ✓`}</button>` : ""; })()}</div>
     ${l.description ? `<div class="d">${esc(l.description.slice(0, 600))}</div>` : ""}
     <a class="go" href="${esc(l.url)}" target="_blank" rel="noopener">Open listing</a>
     ${l.lat ? `<a class="tiny" style="margin-left:10px" href="https://www.google.com/maps/search/?api=1&query=${l.lat},${l.lng}" target="_blank" rel="noopener">Google Maps</a>` : ""}
@@ -400,6 +403,17 @@ function toggleMark(kind, id) {
 document.addEventListener("click", e => {
   const b = e.target.closest("button.mk"); if (!b) return;
   e.preventDefault(); e.stopPropagation();
+  if (b.dataset.mk === "seenall") {
+    const l = ALL.find(x => x.id === b.dataset.id); if (!l) return;
+    const g = sameSpot(l), allSeen = g.every(x => isSeen(x.id)), now = Date.now();
+    g.forEach(x => { if (allSeen) delete M.seen[x.id]; else M.seen[x.id] = M.seen[x.id] || now; });
+    saveMarks();
+    g.forEach(x => { const pin = MAPI && MAPI.pin(x.id); if (pin) { pin.className = pinClass(x) + (selected === x.id ? " sel" : ""); pin.textContent = pinText(x); } });
+    b.textContent = allSeen ? `Mark all ${g.length} here seen` : `All ${g.length} here seen ✓`;
+    document.querySelectorAll(`.mks button.seen`).forEach(sb => { const on = !!M.seen[sb.dataset.id]; sb.classList.toggle("on", on); sb.textContent = on ? "Seen ✓" : "Seen"; });
+    render();
+    return;
+  }
   toggleMark(b.dataset.mk, b.dataset.id);
 }, true);
 $("list").addEventListener("click", e => {
