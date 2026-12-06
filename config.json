@@ -46,6 +46,31 @@
     "apartments_com": "Apartments.com",
     "redfin": "Redfin",
     "hotpads": "HotPads",
-    "web": "Other sites"
+    "web": "Other sites",
+    "appfolio_rema": "REMA (manager site)",
+    "appfolio_cpm": "CPM (manager site)",
+    "appfolio_corecommunities": "Core Communities (manager site)",
+    "appfolio_rizehomesource": "Rize (manager site)",
+    "appfolio_highlandrealestatepartners": "Highland Real Estate (manager site)",
+    "appfolio_pmsystems": "PM Systems (manager site)",
+    "appfolio_urbanhiveproperties": "Urban Hive (manager site)"
+  },
+  "appfolio": {
+    "enabled": true,
+    "radius_miles": 3.5,
+    "max_price": 1600,
+    "companies": {
+      "rema": "REMA",
+      "cpm": "CPM",
+      "corecommunities": "Core Communities",
+      "rizehomesource": "Rize",
+      "highlandrealestatepartners": "Highland Real Estate",
+      "pmsystems": "PM Systems",
+      "urbanhiveproperties": "Urban Hive"
+    }
+  },
+  "buildings": {
+    "enabled": true,
+    "radius_miles": 3
   }
 }

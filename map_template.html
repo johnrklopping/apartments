@@ -65,6 +65,8 @@
   .tag.new { background: var(--accent); color: #fff; }
   .tag.dog { background: #e3efe6; color: var(--ok); }
   .tag.warn { background: #fbefd9; color: var(--warn); }
+  .bdot { width: 9px; height: 9px; border-radius: 50%; background: #5b6b8c; border: 1.5px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); cursor: pointer; }
+  .bdot.web { background: #2f6fb3; }
   .tag.vin { background: #dcebe6; color: #2c6656; }
   .pin.vin { box-shadow: 0 0 0 3px #3b8f78, 0 1px 4px rgba(0,0,0,.3); }
   .iw .chr { margin-top: 6px; font-size: 12px; color: #2c6656; }
@@ -156,6 +158,8 @@
       <div class="row"><label class="lbl">Show</label>
         <label class="chk"><input type="checkbox" id="onlyNew"> New since last run</label>
         <label class="chk"><input type="checkbox" id="showGone"> Include gone</label>
+        <label class="chk" title="Every apartment building nearby, including ones with nothing advertised"><input type="checkbox" id="showBldg"> All buildings</label>
+        <span class="tiny" id="bldgCount"></span>
       </div>
       <div class="row"><label class="lbl">Sort</label>
         <select id="sort">
@@ -205,7 +209,7 @@ const DEFAULT_STATE = {
   minP: "", maxP: D.max_price ?? "", beds: -1, baths: 0, minSq: "",
   dogs: !!D.dogs, cats: false, noRestrict: !!D.hide_pet_restrictions,
   radius: D.radius_miles ?? 0, q: "", onlyNew: false, showGone: false,
-  sources: {}, sort: "price", favOnly: false, hideSeen: false, vintageOnly: false,
+  sources: {}, sort: "price", favOnly: false, hideSeen: false, vintageOnly: false, showBldg: false,
 };
 // Favorites and seen marks, kept in this browser.
 const MARKS = "aptmap-marks-v1";
@@ -229,7 +233,7 @@ function renderSites() {
 
 function syncInputs() {
   ["minP", "maxP", "minSq", "q"].forEach(k => $(k).value = S[k]);
-  ["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly"].forEach(k => $(k).checked = S[k]);
+  ["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly", "showBldg"].forEach(k => $(k).checked = S[k]);
   $("radius").value = S.radius; $("sort").value = S.sort;
   document.querySelectorAll("#beds button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.beds));
   document.querySelectorAll("#baths button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.baths));
@@ -269,6 +273,21 @@ const sorters = {
   dist: (a, b) => (a._dist ?? 1e9) - (b._dist ?? 1e9),
   ppsf: (a, b) => ((a.price && a.sqft) ? a.price / a.sqft : 1e9) - ((b.price && b.sqft) ? b.price / b.sqft : 1e9),
 };
+
+// ------------------------------------------------ buildings (OpenStreetMap), minus ones that already have a listing
+const BLDG_ALL = (window.__BLDG = (JSON.parse(document.getElementById("payload").textContent).buildings || []));
+const BLDG = BLDG_ALL.filter(b => !ALL.some(l => l.lat && l._active && Math.abs(l.lat - b.lat) < 0.0006 && Math.abs(l.lng - b.lng) < 0.0008));
+function bldgHtml(b) {
+  const q = encodeURIComponent(`${b.name || ""} ${b.address || ""} Salt Lake City apartments for rent`.trim());
+  const meta = [b.built ? "Built " + b.built : "", b.levels ? b.levels + " floors" : "", b.units ? b.units + " units" : ""].filter(Boolean).join(" · ");
+  const site = /^https?:\/\//.test(b.website) ? b.website : (b.website ? "https://" + b.website : "");
+  return `<div class="iw"><div class="t">${esc(b.name || "Apartment building")}</div>
+    ${b.address ? `<div>${esc(b.address)}</div>` : ""}${meta ? `<div class="tiny">${esc(meta)}</div>` : ""}
+    <div class="tiny" style="margin:6px 0">No current listing found on the sites this map pulls from.</div>
+    ${site ? `<a class="go" href="${esc(site)}" target="_blank" rel="noopener">Building website</a> ` : ""}
+    <a class="tiny" style="margin-left:6px" href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Search for vacancies</a>
+    ${b.lat ? `<a class="tiny" style="margin-left:10px" href="https://www.google.com/maps/search/?api=1&query=${b.lat},${b.lng}" target="_blank" rel="noopener">Google Maps</a>` : ""}</div>`;
+}
 
 // ------------------------------------------------ map
 let selected = null;
@@ -340,7 +359,9 @@ function render() {
         <div class="m">${esc(metaTxt(l))}</div><div style="margin-top:4px"><span class="tag approx">${esc(siteName(l.source))}</span>${tagsHtml(l)}</div></div>
     </div>`).join("") : `<div class="empty">${ALL.length ? "No listings match these filters." : "No listings yet. The scraper hasn't returned any results."}</div>`;
 
+  $("bldgCount").textContent = S.showBldg ? `${BLDG.length} without listings` : "";
   if (!MAPI) return;
+  MAPI.buildings?.(S.showBldg);
   MAPI.filter(ids);
   MAPI.radius(+S.radius);
 }
@@ -349,7 +370,7 @@ function render() {
 const bind = (id, key, ev = "input", parse = v => v) =>
   $(id).addEventListener(ev, e => { S[key] = e.target.type === "checkbox" ? e.target.checked : parse(e.target.value); render(); });
 ["minP", "maxP", "minSq", "q"].forEach(k => bind(k, k));
-["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly"].forEach(k => bind(k, k, "change"));
+["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly", "showBldg"].forEach(k => bind(k, k, "change"));
 bind("radius", "radius", "input", Number);
 bind("sort", "sort", "change");
 document.querySelectorAll("#beds button").forEach(b => b.onclick = () => { S.beds = +b.dataset.v; render(); });
@@ -448,6 +469,17 @@ async function initGoogle() {
     open(l, pan) { const m = markers.get(l.id); m.zIndex = 999; iw.setContent(infoHtml(l)); iw.open({ map, anchor: m }); if (pan) map.panTo({ lat: l.lat, lng: l.lng }); },
     filter: ids => markers.forEach((m, id) => { m.map = ids.has(id) ? map : null; }),
     radius: r => { if (circle) { circle.setRadius(r * 1609.34); circle.setMap(r > 0 ? map : null); } },
+    buildings(show) {
+      if (show && !this._b) {
+        this._b = BLDG.map(b => {
+          const el = document.createElement("div"); el.className = "bdot" + (b.website ? " web" : "");
+          const m = new AME({ position: { lat: b.lat, lng: b.lng }, content: el, title: b.name || b.address || "Apartment building", gmpClickable: true, zIndex: -1 });
+          m.addListener("gmp-click", () => { iw.setContent(bldgHtml(b)); iw.open({ map, anchor: m }); });
+          return m;
+        });
+      }
+      (this._b || []).forEach(m => { m.map = show ? map : null; });
+    },
   };
   render();
 }
@@ -495,6 +527,13 @@ function initLeaflet() {
       },
       filter: ids => markers.forEach((m, id) => { ids.has(id) ? m.addTo(map) : m.remove(); }),
       radius: r => { if (circle) { circle.setRadius(r * 1609.34); r > 0 ? circle.addTo(map) : circle.remove(); } },
+      buildings(show) {
+        if (show && !this._b) {
+          this._b = L.layerGroup(BLDG.map(b => L.circleMarker([b.lat, b.lng], { radius: 4.5, weight: 1.5, color: "#fff", fillColor: b.website ? "#2f6fb3" : "#5b6b8c", fillOpacity: 1 })
+            .bindPopup(() => bldgHtml(b), { maxWidth: 300 })));
+        }
+        if (this._b) show ? this._b.addTo(map) : this._b.remove();
+      },
     };
     render();
   };

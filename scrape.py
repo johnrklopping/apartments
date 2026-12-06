@@ -458,6 +458,170 @@ class JsonLdPages:
         return out
 
 
+# ---------------------------------------------------------------- source: property managers on AppFolio
+
+def _distance_mi(a, b, c, d):
+    import math
+    r = math.radians
+    h = math.sin(r(c - a) / 2) ** 2 + math.cos(r(a)) * math.cos(r(c)) * math.sin(r(d - b) / 2) ** 2
+    return 7917.6 * math.asin(math.sqrt(h))
+
+
+def _json_array_after(text, key):
+    """Find `key` in text and return the JSON array that follows it."""
+    i = text.find(key)
+    if i < 0:
+        return []
+    start = text.find("[", i)
+    depth = 0
+    for end in range(start, len(text)):
+        ch = text[end]
+        if ch == "[":
+            depth += 1
+        elif ch == "]":
+            depth -= 1
+            if depth == 0:
+                try:
+                    return json.loads(text[start:end + 1])
+                except json.JSONDecodeError:
+                    return []
+    return []
+
+
+class AppFolio:
+    """Property managers' own listing pages (https://<company>.appfolio.com/listings).
+    Many buildings post vacancies here and nowhere else."""
+
+    def __init__(self, cfg, anchor, fetcher):
+        self.companies = cfg.get("companies", {})
+        self.radius = cfg.get("radius_miles")
+        self.max_price = cfg.get("max_price")
+        self.anchor = anchor
+        self.f = fetcher
+
+    @staticmethod
+    def parse(html, sub):
+        soup = BeautifulSoup(html, "html.parser")
+        markers = {str(m.get("listing_id")): m for m in _json_array_after(html, "markers:")}
+        out = []
+        for item in soup.select(".listing-item"):
+            lid = (item.get("id") or "").replace("listing_", "")
+            m = markers.get(lid, {})
+            def txt(sel):
+                el = item.select_one(sel)
+                return el.get_text(" ", strip=True) if el else ""
+            link = item.select_one("a.js-link-to-detail, a[href*='/listings/detail']")
+            href = link.get("href") if link else m.get("detail_page_url", "")
+            url = urljoin(f"https://{sub}.appfolio.com", href or "/listings")
+            L = blank_listing(f"appfolio_{sub}", url)
+            L["title"] = txt(".js-listing-title") or "Apartment"
+            L["address"] = txt(".js-listing-address") or m.get("address", "")
+            L["price"] = money(txt(".js-listing-blurb-rent") or m.get("rent_range"))
+            bb = txt(".js-listing-blurb-bed-bath") or m.get("unit_specs", "")
+            mb = re.search(r"(\d+)\s*bd", bb)
+            if mb:
+                L["beds"] = int(mb.group(1))
+            elif re.search(r"studio", bb, re.I):
+                L["beds"] = 0
+            mb = re.search(r"([\d.]+)\s*ba", bb)
+            if mb:
+                L["baths"] = float(mb.group(1))
+            ms = re.search(r"([\d,]{3,6})", txt(".js-listing-square-feet"))
+            if ms:
+                L["sqft"] = int(ms.group(1).replace(",", ""))
+            if m.get("latitude"):
+                L["lat"], L["lng"] = float(m["latitude"]), float(m["longitude"])
+            pet = txt(".js-listing-pet-policy").lower()
+            if "dogs allowed" in pet and "not" not in pet.split("dogs allowed")[0][-5:]:
+                L["dogs"] = True
+            if "dogs not allowed" in pet or "no pets" in pet:
+                L["dogs"] = False
+            if "cats allowed" in pet:
+                L["cats"] = True
+            if "cats not allowed" in pet:
+                L["cats"] = False
+            desc = (txt(".js-listing-description") + " " + txt(".js-listing-pet-policy")).strip()
+            avail = txt(".js-listing-available")
+            L["description"] = ((f"Available: {avail}. " if avail else "") + desc)[:1500]
+            out.append(L)
+        return out
+
+    def run(self):
+        out = []
+        for sub in self.companies:
+            url = f"https://{sub}.appfolio.com/listings"
+            log(f"[appfolio] {sub}")
+            html = self.f.get(url)
+            if not html:
+                continue
+            got = self.parse(html, sub)
+            kept = []
+            for L in got:
+                if self.max_price and L["price"] and L["price"] > self.max_price:
+                    continue
+                if self.radius and self.anchor and L["lat"]:
+                    if _distance_mi(self.anchor["lat"], self.anchor["lng"], L["lat"], L["lng"]) > self.radius:
+                        continue
+                kept.append(L)
+            log(f"  {len(got)} listings, {len(kept)} in range")
+            out += kept
+        return out
+
+
+# ---------------------------------------------------------------- every apartment building nearby (OpenStreetMap)
+
+OVERPASS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
+]
+BUILDINGS_FILE = DATA_DIR / "buildings.json"
+
+
+def fetch_buildings(anchor, radius_mi):
+    """All mapped apartment buildings within radius. Keeps the last good copy if the service is down."""
+    meters = int(radius_mi * 1609.34)
+    around = f"(around:{meters},{anchor['lat']},{anchor['lng']})"
+    q = (f'[out:json][timeout:150];(nwr["building"="apartments"]{around};'
+         f'nwr["residential"="apartments"]{around};);out center tags;')
+    for ep in OVERPASS:
+        try:
+            log(f"[buildings] {ep}")
+            r = requests.post(ep, data={"data": q}, timeout=200, headers={"User-Agent": "apartment-mapper"})
+            if not r.text.lstrip().startswith("{"):
+                log(f"  not JSON ({r.status_code})")
+                continue
+            els = r.json().get("elements", [])
+            out = []
+            for e in els:
+                t = e.get("tags", {})
+                lat = e.get("lat") or (e.get("center") or {}).get("lat")
+                lng = e.get("lon") or (e.get("center") or {}).get("lon")
+                if not lat:
+                    continue
+                addr = " ".join(filter(None, [t.get("addr:housenumber"), t.get("addr:street")]))
+                out.append({
+                    "id": f"osm:{e['type'][0]}{e['id']}",
+                    "name": t.get("name", ""),
+                    "address": addr,
+                    "lat": round(lat, 6), "lng": round(lng, 6),
+                    "website": t.get("website") or t.get("contact:website") or "",
+                    "levels": t.get("building:levels", ""),
+                    "built": t.get("start_date", ""),
+                    "units": t.get("building:flats", ""),
+                })
+            if not out:
+                log("  empty result")
+                continue
+            log(f"  {len(out)} buildings")
+            BUILDINGS_FILE.write_text(json.dumps(out, separators=(",", ":")))
+            return out
+        except (requests.RequestException, ValueError) as e:
+            log(f"  failed: {e}")
+    log("[buildings] all servers failed, keeping last saved copy")
+    return json.loads(BUILDINGS_FILE.read_text()) if BUILDINGS_FILE.exists() else []
+
+
 # ---------------------------------------------------------------- saved snapshots from other sites
 
 MANUAL_DIR = DATA_DIR / "manual"
@@ -554,10 +718,13 @@ def dedupe(listings):
     return out
 
 
-def build_map(cfg, listings, key, run_time, out=OUTPUT):
+def build_map(cfg, listings, key, run_time, out=OUTPUT, buildings=None):
     tpl = TEMPLATE.read_text()
+    if buildings is None:
+        buildings = json.loads(BUILDINGS_FILE.read_text()) if BUILDINGS_FILE.exists() else []
     payload = {
         "listings": listings,
+        "buildings": buildings,
         "config": {
             "city_label": cfg.get("city_label", ""),
             "center": cfg.get("map_center"),
@@ -565,6 +732,7 @@ def build_map(cfg, listings, key, run_time, out=OUTPUT):
             "anchor": cfg.get("anchor"),
             "defaults": cfg.get("ui_defaults", {}),
             "source_labels": cfg.get("source_labels", {}),
+            "buildings_radius": cfg.get("buildings", {}).get("radius_miles"),
             "last_run": run_time,
         },
     }
@@ -604,6 +772,8 @@ def main():
             fresh += Craigslist(cfg["craigslist"], f, args.limit).run()
         if cfg.get("jsonld_pages", {}).get("enabled"):
             fresh += JsonLdPages(cfg["jsonld_pages"], f, args.limit).run()
+        if cfg.get("appfolio", {}).get("enabled"):
+            fresh += AppFolio(cfg["appfolio"], cfg.get("anchor"), f).run()
         fresh += load_manual()
 
         geo = Geocoder(args.key, cfg.get("city_label", ""))
@@ -623,6 +793,8 @@ def main():
             if yb and not l.get("year_built"):
                 l["year_built"] = yb
 
+        if cfg.get("buildings", {}).get("enabled") and cfg.get("anchor"):
+            fetch_buildings(cfg["anchor"], cfg["buildings"].get("radius_miles", 3))
         fresh = dedupe(fresh)
         listings = merge(fresh, previous)
         run_time = now_iso()
