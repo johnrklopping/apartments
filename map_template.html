@@ -65,6 +65,9 @@
   .tag.new { background: var(--accent); color: #fff; }
   .tag.dog { background: #e3efe6; color: var(--ok); }
   .tag.warn { background: #fbefd9; color: var(--warn); }
+  .tag.vin { background: #dcebe6; color: #2c6656; }
+  .pin.vin { box-shadow: 0 0 0 3px #3b8f78, 0 1px 4px rgba(0,0,0,.3); }
+  .iw .chr { margin-top: 6px; font-size: 12px; color: #2c6656; }
   .tag.approx { background: #eee; color: var(--muted); }
   .empty { padding: 30px 16px; color: var(--muted); font-size: 14px; text-align: center; }
 
@@ -147,6 +150,7 @@
       <div class="row"><label class="lbl">Mine</label>
         <label class="chk"><input type="checkbox" id="favOnly"> Favorites only</label>
         <label class="chk"><input type="checkbox" id="hideSeen"> Hide seen</label>
+        <label class="chk"><input type="checkbox" id="vintageOnly"> Vintage only</label>
         <span class="tiny" id="mineCount"></span>
       </div>
       <div class="row"><label class="lbl">Show</label>
@@ -201,7 +205,7 @@ const DEFAULT_STATE = {
   minP: "", maxP: D.max_price ?? "", beds: -1, baths: 0, minSq: "",
   dogs: !!D.dogs, cats: false, noRestrict: !!D.hide_pet_restrictions,
   radius: D.radius_miles ?? 0, q: "", onlyNew: false, showGone: false,
-  sources: {}, sort: "price", favOnly: false, hideSeen: false,
+  sources: {}, sort: "price", favOnly: false, hideSeen: false, vintageOnly: false,
 };
 // Favorites and seen marks, kept in this browser.
 const MARKS = "aptmap-marks-v1";
@@ -225,7 +229,7 @@ function renderSites() {
 
 function syncInputs() {
   ["minP", "maxP", "minSq", "q"].forEach(k => $(k).value = S[k]);
-  ["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen"].forEach(k => $(k).checked = S[k]);
+  ["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly"].forEach(k => $(k).checked = S[k]);
   $("radius").value = S.radius; $("sort").value = S.sort;
   document.querySelectorAll("#beds button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.beds));
   document.querySelectorAll("#baths button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.baths));
@@ -237,6 +241,7 @@ function passes(l) {
   if (S.onlyNew && !l._new) return false;
   if (S.favOnly && !isFav(l.id)) return false;
   if (S.hideSeen && isSeen(l.id)) return false;
+  if (S.vintageOnly && !l.vintage) return false;
   if (S.sources[l.source] === false) return false;
   if (S.minP !== "" && (l.price == null || l.price < +S.minP)) return false;
   if (S.maxP !== "" && (l.price == null || l.price > +S.maxP)) return false;
@@ -269,7 +274,8 @@ const sorters = {
 let selected = null;
 
 function tagsHtml(l) {
-  return (l._new ? `<span class="tag new">NEW</span>` : "") +
+  return (l.vintage ? `<span class="tag vin">VINTAGE${l.year_built ? " · " + esc(l.year_built) : ""}</span>` : "") +
+    (l._new ? `<span class="tag new">NEW</span>` : "") +
     (!l._active ? `<span class="tag approx">GONE</span>` : "") +
     (l.dogs ? `<span class="tag dog">DOGS OK</span>` : "") +
     (l.pet_restriction ? `<span class="tag warn">PET LIMITS MENTIONED</span>` : "") +
@@ -292,6 +298,7 @@ function infoHtml(l) {
     <div>${esc(metaTxt(l))}</div>
     ${l.address ? `<div class="tiny">${esc(l.address)}</div>` : ""}
     <div style="margin-top:5px">${tagsHtml(l)}</div>
+    ${l.vintage && l.character?.length ? `<div class="chr">Character: ${esc(l.character.join(" · "))}</div>` : ""}
     <div class="mks">${marksHtml(l)}</div>
     ${l.description ? `<div class="d">${esc(l.description.slice(0, 600))}</div>` : ""}
     <a class="go" href="${esc(l.url)}" target="_blank" rel="noopener">Open listing</a>
@@ -322,7 +329,8 @@ function render() {
   const noLoc = shown.filter(l => !l.lat).length;
   $("count").textContent = `${shown.length} of ${ALL.filter(l => l._active).length} listings` + (noLoc ? ` · ${noLoc} without a location` : "");
   const nf = ALL.filter(l => isFav(l.id)).length, ns = ALL.filter(l => isSeen(l.id)).length;
-  $("mineCount").textContent = nf || ns ? `${nf} ★ · ${ns} seen` : "";
+  const nv = ALL.filter(l => l.vintage && l._active).length;
+  $("mineCount").textContent = [nf ? `${nf} ★` : "", ns ? `${ns} seen` : "", nv ? `${nv} vintage` : ""].filter(Boolean).join(" · ");
 
   $("list").innerHTML = shown.length ? shown.map(l => `
     <div class="card${isSeen(l.id) ? " seen" : ""}" data-id="${esc(l.id)}">
@@ -341,7 +349,7 @@ function render() {
 const bind = (id, key, ev = "input", parse = v => v) =>
   $(id).addEventListener(ev, e => { S[key] = e.target.type === "checkbox" ? e.target.checked : parse(e.target.value); render(); });
 ["minP", "maxP", "minSq", "q"].forEach(k => bind(k, k));
-["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen"].forEach(k => bind(k, k, "change"));
+["dogs", "cats", "noRestrict", "onlyNew", "showGone", "favOnly", "hideSeen", "vintageOnly"].forEach(k => bind(k, k, "change"));
 bind("radius", "radius", "input", Number);
 bind("sort", "sort", "change");
 document.querySelectorAll("#beds button").forEach(b => b.onclick = () => { S.beds = +b.dataset.v; render(); });
@@ -394,7 +402,7 @@ render();
 const CENTER = CFG.center || { lat: 40.73, lng: -111.87 };
 const ZOOM = CFG.zoom || 12;
 const pinText = l => (isFav(l.id) ? "★ " : "") + (l.price ? "$" + l.price.toLocaleString() : "?");
-function pinClass(l) { return "pin" + (l._new ? " new" : "") + (l.pet_restriction ? " warn" : "") + (isFav(l.id) ? " fav" : "") + (isSeen(l.id) ? " seen" : ""); }
+function pinClass(l) { return "pin" + (l._new ? " new" : "") + (l.pet_restriction ? " warn" : "") + (isFav(l.id) ? " fav" : "") + (isSeen(l.id) ? " seen" : "") + (l.vintage ? " vin" : ""); }
 const mapped = ALL.filter(l => l.lat && l.lng);
 
 if (API_KEY && !API_KEY.startsWith("__")) {

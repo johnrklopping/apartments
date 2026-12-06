@@ -53,6 +53,56 @@ NO_RESTRICTION_RE = re.compile(
 )
 
 
+# Vintage / character detection: (pattern, weight, label)
+CHARACTER_SIGNALS = [
+    (r"\bvintage\b", 2, "Vintage"),
+    (r"\bhistoric(al)?\b(?! site)", 2, "Historic"),
+    (r"\bpre-?war\b", 2, "Pre-war"),
+    (r"\bcraftsman\b", 2, "Craftsman"),
+    (r"\bbungalow\b", 2, "Bungalow"),
+    (r"\bvictorian\b", 2, "Victorian"),
+    (r"\btudor\b", 2, "Tudor"),
+    (r"\bart deco\b", 2, "Art deco"),
+    (r"\bmid-?century\b", 2, "Mid-century"),
+    (r"\bexposed brick\b|\bbrick walls?\b", 2, "Exposed brick"),
+    (r"\bclaw-?foot\b", 2, "Clawfoot tub"),
+    (r"\bstained glass\b", 2, "Stained glass"),
+    (r"\bcarriage house\b|\bmansion\b|\bbrownstone\b", 2, "Old house"),
+    (r"\b(original|old-growth|refinished) (hard)?wood\b", 2, "Original wood floors"),
+    (r"\bconverted\b|\bconversion\b", 1, "Conversion"),
+    (r"\blofts?\b", 1, "Loft"),
+    (r"\bhardwood floors?\b(?!\*)", 0.5, "Hardwood"),
+    (r"\bhigh ceilings?\b|\btall ceilings?\b", 0.5, "High ceilings"),
+    (r"\bcrown mo(u)?lding\b|\bwainscot", 1, "Moldings"),
+    (r"\bbuilt-?ins?\b", 1, "Built-ins"),
+    (r"\bwood[- ]burning fireplace\b", 1, "Wood fireplace"),
+    (r"\bradiators?\b", 1, "Radiators"),
+    (r"\bcharm(ing)?\b|\bcharacter\b", 0.5, "Charm"),
+    (r"\bquirky\b|\bone[- ]of[- ]a[- ]kind\b", 1, "Unique"),
+    (r"\bavenues\b", 1, "Avenues"),
+]
+NEGATIVE_SIGNALS = r"brand[- ]new (build|construction|community|apartments)|new construction|newly built|opened just|luxury apartment homes"
+YEAR_RE = re.compile(r"(?:built(?: in)?|circa|c\.|est\.?|constructed(?: in)?)\s*(1[89]\d\d)", re.I)
+
+
+def character_info(text):
+    """Score how 'vintage / character' a listing reads. Returns (is_vintage, year_built, labels)."""
+    text = text or ""
+    score, labels = 0, []
+    m = YEAR_RE.search(text)
+    year = int(m.group(1)) if m else None
+    if year and year < 1960:
+        score += 3
+        labels.append(f"Built {year}")
+    for pat, w, label in CHARACTER_SIGNALS:
+        if re.search(pat, text, re.I) and label not in labels:
+            score += w
+            labels.append(label)
+    if re.search(NEGATIVE_SIGNALS, text, re.I):
+        score -= 2
+    return score >= 2, year, labels[:6]
+
+
 def has_pet_restriction(text):
     return bool(RESTRICTION_RE.search(NO_RESTRICTION_RE.sub(" ", text or "")))
 
@@ -569,6 +619,9 @@ def main():
 
         for l in fresh:
             l["pet_restriction"] = bool(l.get("pet_restriction")) or has_pet_restriction(l["title"] + " " + l["description"])
+            l["vintage"], yb, l["character"] = character_info(l["title"] + " " + l["description"])
+            if yb and not l.get("year_built"):
+                l["year_built"] = yb
 
         fresh = dedupe(fresh)
         listings = merge(fresh, previous)
