@@ -409,8 +409,16 @@ async function initGoogle() {
   const { AdvancedMarkerElement: AME } = await google.maps.importLibrary("marker");
   const map = new GMap($("map"), {
     center: CENTER, zoom: ZOOM, mapId: "DEMO_MAP_ID", clickableIcons: false, gestureHandling: "greedy",
-    mapTypeControl: false, streetViewControl: false, fullscreenControl: false,
+    mapTypeId: S.mapType === "satellite" ? "hybrid" : "roadmap",
+    mapTypeControl: true,
+    mapTypeControlOptions: {
+      style: google.maps.MapTypeControlStyle?.HORIZONTAL_BAR,
+      position: google.maps.ControlPosition?.TOP_RIGHT,
+      mapTypeIds: ["roadmap", "hybrid"],
+    },
+    streetViewControl: false, fullscreenControl: false,
   });
+  map.addListener("maptypeid_changed", () => { S.mapType = map.getMapTypeId() === "roadmap" ? "map" : "satellite"; save(); });
   const iw = new InfoWindow();
   iw.addListener("closeclick", () => select(null));
   let circle = null;
@@ -444,10 +452,17 @@ function initLeaflet() {
   js.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
   js.onload = () => {
     const map = L.map("map", { zoomControl: true }).setView([CENTER.lat, CENTER.lng], ZOOM);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+    const street = L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
       maxZoom: 19, subdomains: "abcd",
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>',
-    }).addTo(map);
+    });
+    const sat = L.layerGroup([
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", { maxZoom: 19, attribution: "Imagery &copy; Esri" }),
+      L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png", { maxZoom: 19, subdomains: "abcd" }),
+    ]);
+    (S.mapType === "satellite" ? sat : street).addTo(map);
+    L.control.layers({ "Map": street, "Satellite": sat }, null, { position: "topright", collapsed: false }).addTo(map);
+    map.on("baselayerchange", e => { S.mapType = e.name === "Satellite" ? "satellite" : "map"; save(); });
     let circle = null;
     if (ANCHOR) {
       L.marker([ANCHOR.lat, ANCHOR.lng], { icon: L.divIcon({ className: "", html: '<div class="anchor-pin"></div>', iconSize: [20, 20], iconAnchor: [10, 10] }), title: ANCHOR.label, zIndexOffset: 1000 }).addTo(map);
