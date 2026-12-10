@@ -81,7 +81,8 @@
   .pin.new { background: var(--accent); }
   .pin.warn { border-color: var(--warn); }
   .pin.sel { background: #fff; color: var(--ink); border-color: var(--ink); z-index: 5; }
-  .anchor-pin { width: 14px; height: 14px; background: var(--accent); border: 3px solid #fff; border-radius: 50%; box-shadow: 0 0 0 2px var(--accent); }
+  .ctrbtn { font: inherit; font-size: 12px; padding: 3px 7px; border: 1px solid var(--line); border-radius: 6px; background: #fff; cursor: pointer; }
+  .anchor-pin { cursor: grab; width: 14px; height: 14px; background: var(--accent); border: 3px solid #fff; border-radius: 50%; box-shadow: 0 0 0 2px var(--accent); }
 
   .iw { width: 270px; font-size: 13px; color: var(--ink); }
   .iw .imgs { display: flex; gap: 4px; overflow-x: auto; margin-bottom: 8px; }
@@ -192,7 +193,10 @@
 const API_KEY = "__API_KEY__";
 const { listings: ALL, config: CFG } = JSON.parse(document.getElementById("payload").textContent);
 const D = CFG.defaults || {};
-const ANCHOR = CFG.anchor;
+const HOME = CFG.anchor;
+let ANCHOR = HOME;
+try { const c = JSON.parse(localStorage.getItem("aptmap-filters-v1") || "{}").center;
+  if (c && HOME && c.lat) ANCHOR = { ...HOME, lat: c.lat, lng: c.lng, label: "the pin" }; } catch (e) {}
 const STORE = "aptmap-filters-v1";
 const lastRun = CFG.last_run ? new Date(CFG.last_run) : null;
 
@@ -200,7 +204,6 @@ const lastRun = CFG.last_run ? new Date(CFG.last_run) : null;
 ALL.forEach(l => {
   l._new = lastRun && l.first_seen && (lastRun - new Date(l.first_seen)) < 3600e3 && l.active !== false;
   l._active = l.active !== false;
-  l._dist = (ANCHOR && l.lat) ? miles(ANCHOR.lat, ANCHOR.lng, l.lat, l.lng) : null;
   l._text = [l.title, l.description, l.address, l.neighborhood].join(" ").toLowerCase();
   // Buildings listed with several unit types ("Units: Studio $1,155+, 1 bd $1,350+") get checked unit by unit
   if (/^Units:/.test(l.description || "")) {
@@ -209,6 +212,15 @@ ALL.forEach(l => {
   }
 });
 
+function setDists() { ALL.forEach(l => { l._dist = (ANCHOR && l.lat) ? miles(ANCHOR.lat, ANCHOR.lng, l.lat, l.lng) : null; }); }
+setDists();
+// Drag the red dot to move the distance center. Saved in this browser.
+function moveCenter(lat, lng) {
+  const home = lat == null;
+  ANCHOR = home ? HOME : { ...HOME, lat, lng, label: "the pin" };
+  S.center = home ? null : { lat, lng };
+  setDists(); MAPI?.center?.(ANCHOR.lat, ANCHOR.lng); render();
+}
 function miles(a, b, c, d) {
   const R = 3958.8, r = x => x * Math.PI / 180;
   const h = Math.sin(r(c - a) / 2) ** 2 + Math.cos(r(a)) * Math.cos(r(c)) * Math.sin(r(d - b) / 2) ** 2;
@@ -252,7 +264,10 @@ function syncInputs() {
   $("radius").value = S.radius; $("sort").value = S.sort;
   document.querySelectorAll("#beds button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.beds));
   document.querySelectorAll("#baths button").forEach(b => b.classList.toggle("on", +b.dataset.v === +S.baths));
-  $("radiusLbl").textContent = +S.radius ? `Within ${S.radius} mi of ${ANCHOR?.label?.split("(")[0].trim() || "anchor"}` : "Anywhere";
+  const where = ANCHOR?.label?.split("(")[0].trim() || "anchor";
+  $("radiusLbl").innerHTML = (+S.radius ? `Within ${S.radius} mi of ${esc(where)}` : "Anywhere") +
+    (S.center ? ` <button class="ctrbtn" id="homeCtr" title="Move the center back to ${esc(HOME.label || "")}">Reset center</button>` : ` <span class="tiny">(drag the red dot to move)</span>`);
+  const hc = $("homeCtr"); if (hc) hc.onclick = () => moveCenter(null);
 }
 
 function passes(l) {
@@ -412,7 +427,7 @@ $("sources").addEventListener("click", e => {
   S.sources = src === "*" ? {} : { ...S.sources, [src]: S.sources[src] === false };
   render();
 });
-$("reset").onclick = () => { S = { ...DEFAULT_STATE, sources: {} }; render(); };
+$("reset").onclick = () => { S = { ...DEFAULT_STATE, sources: {} }; moveCenter(null); };
 function toggleMark(kind, id) {
   if (M[kind][id]) delete M[kind][id]; else M[kind][id] = Date.now();
   saveMarks();
@@ -495,7 +510,8 @@ async function initGoogle() {
   let circle = null;
   if (ANCHOR) {
     const a = document.createElement("div"); a.className = "anchor-pin";
-    new AME({ map, position: { lat: ANCHOR.lat, lng: ANCHOR.lng }, content: a, title: ANCHOR.label, zIndex: 1000 });
+    var anchorMk = new AME({ map, position: { lat: ANCHOR.lat, lng: ANCHOR.lng }, content: a, title: "Drag to move the distance center", zIndex: 1000, gmpDraggable: true });
+    anchorMk.addListener("dragend", () => { const p = anchorMk.position; moveCenter(typeof p.lat === "function" ? p.lat() : p.lat, typeof p.lng === "function" ? p.lng() : p.lng); });
     circle = new Circle({ center: { lat: ANCHOR.lat, lng: ANCHOR.lng }, radius: 0, strokeColor: "#b4462b",
       strokeOpacity: .6, strokeWeight: 1.5, fillColor: "#b4462b", fillOpacity: .05, clickable: false });
   }
@@ -511,6 +527,7 @@ async function initGoogle() {
     open(l, pan) { const m = markers.get(l.id); m.zIndex = 999; iw.setContent(infoHtml(l)); iw.open({ map, anchor: m }); if (pan) map.panTo({ lat: l.lat, lng: l.lng }); },
     filter: ids => markers.forEach((m, id) => { m.map = ids.has(id) ? map : null; }),
     radius: r => { if (circle) { circle.setRadius(r * 1609.34); circle.setMap(r > 0 ? map : null); } },
+    center: (lat, lng) => { if (circle) circle.setCenter({ lat, lng }); if (anchorMk) anchorMk.position = { lat, lng }; },
     buildings(show) {
       if (show && !this._b) {
         this._b = BLDG.map(b => {
@@ -547,7 +564,8 @@ function initLeaflet() {
     map.on("baselayerchange", e => { S.mapType = e.name === "Satellite" ? "satellite" : "map"; save(); });
     let circle = null;
     if (ANCHOR) {
-      L.marker([ANCHOR.lat, ANCHOR.lng], { icon: L.divIcon({ className: "", html: '<div class="anchor-pin"></div>', iconSize: [20, 20], iconAnchor: [10, 10] }), title: ANCHOR.label, zIndexOffset: 1000 }).addTo(map);
+      var anchorMk = L.marker([ANCHOR.lat, ANCHOR.lng], { icon: L.divIcon({ className: "", html: '<div class="anchor-pin"></div>', iconSize: [20, 20], iconAnchor: [10, 10] }), title: "Drag to move the distance center", zIndexOffset: 1000, draggable: true }).addTo(map);
+      anchorMk.on("dragend", () => { const p = anchorMk.getLatLng(); moveCenter(p.lat, p.lng); });
       circle = L.circle([ANCHOR.lat, ANCHOR.lng], { radius: 0, color: "#b4462b", weight: 1.5, opacity: .6, fillOpacity: .05, interactive: false });
     }
     const markers = new Map();
@@ -569,6 +587,7 @@ function initLeaflet() {
       },
       filter: ids => markers.forEach((m, id) => { ids.has(id) ? m.addTo(map) : m.remove(); }),
       radius: r => { if (circle) { circle.setRadius(r * 1609.34); r > 0 ? circle.addTo(map) : circle.remove(); } },
+      center: (lat, lng) => { if (circle) circle.setLatLng([lat, lng]); if (anchorMk) anchorMk.setLatLng([lat, lng]); },
       buildings(show) {
         if (show && !this._b) {
           this._b = L.layerGroup(BLDG.map(b => L.circleMarker([b.lat, b.lng], { radius: 4.5, weight: 1.5, color: "#fff", fillColor: b.website ? "#2f6fb3" : "#5b6b8c", fillOpacity: 1 })
