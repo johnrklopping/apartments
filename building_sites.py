@@ -319,6 +319,25 @@ def floorplan_links(html, base):
     return out[:4]
 
 
+SECRET_RE = re.compile(r"\b(?:pk|sk|tk)\.[A-Za-z0-9._-]{20,}|AIza[0-9A-Za-z_-]{30,}|[A-Za-z0-9_-]{32,}")
+
+
+def page_clues(url, html):
+    """Small, scrubbed summary of a page with no unit data, used to add new readers."""
+    soup = BeautifulSoup(html, "html.parser")
+    strip = lambda u: SECRET_RE.sub("…", (u or "").split("?")[0])[:160]
+    text = re.sub(r"\s+", " ", soup.get_text(" "))
+    prices = re.findall(r"[^$]{0,60}\$\s?\d,?\d{3}[^$]{0,40}", text)[:8]
+    return {
+        "url": strip(url),
+        "iframes": [strip(f.get("src")) for f in soup.select("iframe[src]")][:8],
+        "scripts": sorted({strip(x.get("src")) for x in soup.select("script[src]")})[:25],
+        "jsonld_types": sorted({str(t) for sc in soup.select('script[type="application/ld+json"]')
+                                for t in re.findall(r'"@type"\s*:\s*"([^"]+)"', sc.get_text())})[:15],
+        "price_snippets": [SECRET_RE.sub("…", p) for p in prices],
+    }
+
+
 def scrape_site(w, key, s, debug=False):
     rep = {"name": s["name"], "url": s.get("manual_url") or s.get("url"), "units": 0, "pages": []}
     url = rep["url"]
@@ -352,9 +371,7 @@ def scrape_site(w, key, s, debug=False):
             uniq.append(u)
     rep["units"] = len(uniq)
     if debug and not uniq:
-        DEBUG_DIR.mkdir(parents=True, exist_ok=True)
-        for i, (purl, h) in enumerate(pages[:2]):
-            (DEBUG_DIR / f"{key}_{i}.html").write_text(f"<!-- {purl} -->\n" + h[:250000])
+        rep["clues"] = [page_clues(purl, h) for purl, h in pages[:3]]
     s["platforms"] = rep["platforms"]
     s["last_scraped"] = now().isoformat()
     s["last_units"] = len(uniq)
