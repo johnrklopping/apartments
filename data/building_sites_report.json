@@ -1,5 +1,5 @@
 {
- "run": "2026-12-10T00:58:25.656693+00:00",
+ "run": "2026-12-10T15:17:25.475899+00:00",
  "sites": [
   {
    "name": "Millhaus",
@@ -62,19 +62,6 @@
    ]
   },
   {
-   "name": "The Charli",
-   "url": "https://www.thecharlislc.com/",
-   "units": 5,
-   "pages": [
-    "https://www.thecharlislc.com/",
-    "https://www.thecharlislc.com/salt-lake-city-ut/floorplans",
-    "https://www.thecharlislc.com/salt-lake-city-ut/floorplans"
-   ],
-   "platforms": [
-    "realpage"
-   ]
-  },
-  {
    "name": "The Olive",
    "url": "https://www.theoliveslc.com/",
    "units": 5,
@@ -82,6 +69,19 @@
     "https://www.theoliveslc.com/",
     "https://www.theoliveslc.com/salt-lake-city-ut/floorplans",
     "https://www.theoliveslc.com/salt-lake-city-ut/floorplans"
+   ],
+   "platforms": [
+    "realpage"
+   ]
+  },
+  {
+   "name": "The Charli",
+   "url": "https://www.thecharlislc.com/",
+   "units": 4,
+   "pages": [
+    "https://www.thecharlislc.com/",
+    "https://www.thecharlislc.com/salt-lake-city-ut/floorplans",
+    "https://www.thecharlislc.com/salt-lake-city-ut/floorplans"
    ],
    "platforms": [
     "realpage"
@@ -2936,8 +2936,8 @@
       "act Us View Floorplan A4 1 bed 1 bath 652 sq. ft. Base Rent $1,625 Only 1 left! View Floorplan B1 2 bed 2 ",
       "bath 896 sq. ft. Base Rent $1,899 Only 1 left! Virtual Tour View Floorpla",
       "n A2 1 bed 1 bath 489 sq. ft. Base Rent $1,314 Only 1 left! Virtual Tour View Floorpla",
-      "n A3 1 bed 1 bath 527 sq. ft. Base Rent $1,314 View Floorplan S2 Studio 1 bath 493 sq.",
-      " ft. Base Rent $1,114 Only 2 left! View Floorplan S3 Studio 1"
+      "n A3 1 bed 1 bath 527 sq. ft. Base Rent $1,314 Only 3 left! View Floorplan S2 Studio 1",
+      " bath 493 sq. ft. Base Rent $1,114 Only 2 left! View Floorplan S3 Studio 1"
      ]
     }
    ]
@@ -4935,7 +4935,7 @@
       "a Tour View on map Schedule a Tour | apply # 436 $1,305 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 119 $1,315 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 409 $1,344 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 519 $1,397 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 519 $1,391 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 411 $1,402 12/12/26 12/12/26 apply Schedule a Tour"
      ]
     }
