@@ -1,0 +1,3402 @@
+{
+ "sites": {
+  "2100apartments": {
+   "last_scraped": "2026-12-10T00:58:12.069813+00:00",
+   "last_units": 0,
+   "lat": 40.726936,
+   "lng": -111.897841,
+   "name": "@2100 Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "realpage",
+    "wordpress"
+   ],
+   "url": "https://www.2100slc.com/",
+   "url_from": "osm"
+  },
+  "affordablevintagestudiosneardowntown": {
+   "discover_checked": "2026-12-10T00:58:03.366929+00:00",
+   "lat": 40.77029,
+   "lng": -111.88264,
+   "name": "Affordable Vintage Studios Near Downtown",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "airecondominiums": {
+   "lat": 40.747315,
+   "lng": -111.886142,
+   "name": "Aire Condominiums",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.airecondos.com/M",
+   "url_from": "osm"
+  },
+  "alinalofts": {
+   "discover_checked": "2026-12-10T00:57:50.259259+00:00",
+   "lat": 40.750012,
+   "lng": -111.896345,
+   "name": "Alin\u00e9a Lofts",
+   "origins": [
+    "osm"
+   ]
+  },
+  "altaviewapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626795+00:00",
+   "lat": 40.75883,
+   "lng": -111.8612,
+   "name": "Alta View Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "ap1lofts": {
+   "discover_checked": "2026-12-10T00:58:03.366845+00:00",
+   "lat": 40.76442,
+   "lng": -111.89339,
+   "name": "AP1 Lofts",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "aqui355": {
+   "last_scraped": "2026-12-10T00:58:14.016991+00:00",
+   "last_units": 0,
+   "lat": 40.761399,
+   "lng": -111.879137,
+   "name": "aqui 355",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "entrata",
+    "rentcafe",
+    "sightmap"
+   ],
+   "url": "https://www.aqui355.com/",
+   "url_from": "osm"
+  },
+  "aqui355apartments": {
+   "discover_checked": "2026-12-10T00:57:50.259479+00:00",
+   "last_scraped": "2026-12-10T00:58:16.480806+00:00",
+   "last_units": 0,
+   "lat": 40.76139,
+   "lng": -111.87927,
+   "name": "aQui 355 Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "rentcafe",
+    "sightmap"
+   ],
+   "url": "https://www.aqui355.com/",
+   "url_from": "guess"
+  },
+  "arborlane": {
+   "discover_checked": "2026-12-10T00:57:50.626488+00:00",
+   "lat": 40.69243,
+   "lng": -111.86296,
+   "name": "Arbor Lane",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "artspacecommonsbuildinga": {
+   "discover_checked": "2026-12-10T00:57:25.689964+00:00",
+   "lat": 40.751648,
+   "lng": -111.903487,
+   "name": "Artspace Commons - Building A",
+   "origins": [
+    "osm"
+   ]
+  },
+  "artspacecommonsbuildingb": {
+   "discover_checked": "2026-12-10T00:57:25.689969+00:00",
+   "lat": 40.751348,
+   "lng": -111.903337,
+   "name": "Artspace Commons - Building B",
+   "origins": [
+    "osm"
+   ]
+  },
+  "aspenhillsapartments": {
+   "lat": 40.684967,
+   "lng": -111.864067,
+   "name": "Aspen Hills Apartments",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.aspenhillsutah.com/",
+   "url_from": "osm"
+  },
+  "aspenview": {
+   "discover_checked": "2026-12-10T00:57:50.259368+00:00",
+   "lat": 40.705023,
+   "lng": -111.854892,
+   "name": "Aspenview",
+   "origins": [
+    "osm"
+   ]
+  },
+  "avia": {
+   "last_scraped": "2026-12-10T00:58:06.015370+00:00",
+   "last_units": 0,
+   "lat": 40.76016,
+   "lng": -111.881766,
+   "name": "Avia",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "rentcafe",
+    "wordpress"
+   ],
+   "url": "https://www.aviaslc.com/",
+   "url_from": "osm"
+  },
+  "axisat739": {
+   "discover_checked": "2026-12-10T00:57:25.690047+00:00",
+   "lat": 40.753186,
+   "lng": -111.898907,
+   "name": "Axis at 739",
+   "origins": [
+    "osm"
+   ]
+  },
+  "azteccondominium": {
+   "lat": 40.757977,
+   "lng": -111.861971,
+   "name": "Aztec Condominium",
+   "origins": [
+    "osm"
+   ]
+  },
+  "ballparkapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259063+00:00",
+   "lat": 40.739736,
+   "lng": -111.894312,
+   "name": "Ball Park Apartments",
+   "origins": [
+    "osm",
+    "zillow"
+   ]
+  },
+  "barbaraworth": {
+   "discover_checked": "2026-12-10T00:57:50.626721+00:00",
+   "lat": 40.76905,
+   "lng": -111.88155,
+   "name": "Barbara Worth",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "bellwines": {
+   "discover_checked": "2026-12-10T00:57:26.891510+00:00",
+   "lat": 40.76681,
+   "lng": -111.875758,
+   "name": "Bell Wines",
+   "origins": [
+    "osm"
+   ]
+  },
+  "benalbert": {
+   "discover_checked": "2026-12-10T00:57:50.626752+00:00",
+   "last_scraped": "2026-12-10T00:58:21.515021+00:00",
+   "last_units": 2,
+   "lat": 40.76631,
+   "lng": -111.87731,
+   "name": "Ben Albert",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.liveatbenalbert.com/",
+   "url_from": "guess"
+  },
+  "benalbertapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891459+00:00",
+   "last_scraped": "2026-12-10T00:58:05.228196+00:00",
+   "last_units": 2,
+   "lat": 40.766323,
+   "lng": -111.877195,
+   "name": "Ben Albert Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.liveatbenalbert.com/",
+   "url_from": "guess"
+  },
+  "bigelow": {
+   "discover_checked": "2026-12-10T00:57:26.891495+00:00",
+   "lat": 40.764316,
+   "lng": -111.879048,
+   "name": "Bigelow",
+   "origins": [
+    "osm"
+   ]
+  },
+  "bissingerco": {
+   "discover_checked": "2026-12-10T00:57:50.626689+00:00",
+   "lat": 40.75309,
+   "lng": -111.90205,
+   "name": "Bissinger & Co",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "blairstreetapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626548+00:00",
+   "last_scraped": "2026-12-10T00:58:20.028334+00:00",
+   "last_units": 0,
+   "lat": 40.70929,
+   "lng": -111.88106,
+   "name": "Blair Street Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "appfolio"
+   ],
+   "url": "https://liveatblairstreet.com/",
+   "url_from": "guess"
+  },
+  "block44": {
+   "last_scraped": "2026-12-10T00:58:07.665439+00:00",
+   "last_units": 0,
+   "lat": 40.761065,
+   "lng": -111.880613,
+   "name": "Block 44",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "url": "https://www.liveatblock44.com/",
+   "url_from": "osm"
+  },
+  "bluekoi": {
+   "discover_checked": "2026-12-10T00:57:50.259266+00:00",
+   "lat": 40.733135,
+   "lng": -111.865742,
+   "name": "Blue Koi",
+   "origins": [
+    "osm"
+   ]
+  },
+  "bookbinder": {
+   "discover_checked": "2026-12-10T00:58:03.366896+00:00",
+   "last_scraped": "2026-12-10T00:58:25.388130+00:00",
+   "last_units": 0,
+   "lat": 40.76,
+   "lng": -111.8973,
+   "name": "Bookbinder",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "knock",
+    "realpage",
+    "wordpress"
+   ],
+   "url": "https://bookbinderslc.com/",
+   "url_from": "guess"
+  },
+  "bowers": {
+   "discover_checked": "2026-12-10T00:57:50.626537+00:00",
+   "lat": 40.72344,
+   "lng": -111.8923,
+   "name": "Bowers",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "bowersapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259280+00:00",
+   "lat": 40.723407,
+   "lng": -111.89255,
+   "name": "Bowers Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "bricklofts": {
+   "last_scraped": "2026-12-10T00:58:03.933818+00:00",
+   "last_units": 0,
+   "lat": 40.703568,
+   "lng": -111.852725,
+   "name": "Brick Lofts",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [],
+   "url": "https://brickloftsmillcreek.com",
+   "url_from": "osm"
+  },
+  "brickstoneon33rd": {
+   "discover_checked": "2026-12-10T00:57:50.259393+00:00",
+   "lat": 40.698946,
+   "lng": -111.884399,
+   "name": "Brickstone on 33rd",
+   "origins": [
+    "osm",
+    "zillow"
+   ]
+  },
+  "brickyardapartments": {
+   "last_scraped": "2026-12-10T00:58:13.915425+00:00",
+   "last_units": 0,
+   "lat": 40.701268,
+   "lng": -111.860612,
+   "name": "Brickyard Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "wordpress"
+   ],
+   "url": "https://brickyardapartmentsut.com/",
+   "url_from": "osm"
+  },
+  "brickyardcondominiums": {
+   "lat": 40.703818,
+   "lng": -111.859203,
+   "name": "Brickyard Condominiums",
+   "origins": [
+    "osm"
+   ]
+  },
+  "brighamapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259454+00:00",
+   "lat": 40.7698,
+   "lng": -111.88519,
+   "name": "Brigham Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "brixresidences": {
+   "discover_checked": "2026-12-10T00:57:50.626669+00:00",
+   "last_scraped": "2026-12-10T00:58:23.106002+00:00",
+   "last_units": 8,
+   "lat": 40.76028,
+   "lng": -111.89803,
+   "name": "Brix Residences",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "realpage",
+    "rentcafe",
+    "sightmap",
+    "wordpress"
+   ],
+   "url": "https://brixresidences.com/",
+   "url_from": "guess"
+  },
+  "brixton": {
+   "discover_checked": "2026-12-10T00:57:50.259425+00:00",
+   "lat": 40.72302,
+   "lng": -111.87207,
+   "name": "Brixton",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "brixtonapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259160+00:00",
+   "lat": 40.722881,
+   "lng": -111.87326,
+   "name": "Brixton Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "broadwayapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891519+00:00",
+   "lat": 40.762288,
+   "lng": -111.878505,
+   "name": "Broadway Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "broadwaytowercondominiums": {
+   "lat": 40.762421,
+   "lng": -111.884378,
+   "name": "Broadway Tower Condominiums",
+   "origins": [
+    "osm"
+   ]
+  },
+  "buenoavenueapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259322+00:00",
+   "lat": 40.766351,
+   "lng": -111.869959,
+   "name": "Bueno Avenue Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "caledonianapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891423+00:00",
+   "lat": 40.756612,
+   "lng": -111.877345,
+   "name": "Caledonian Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "calvarytower": {
+   "discover_checked": "2026-12-10T00:57:26.891452+00:00",
+   "lat": 40.753813,
+   "lng": -111.876234,
+   "name": "Calvary Tower",
+   "origins": [
+    "osm"
+   ]
+  },
+  "canyoncommons": {
+   "discover_checked": "2026-12-10T00:57:50.626473+00:00",
+   "last_scraped": "2026-12-10T00:58:18.709687+00:00",
+   "last_units": 2,
+   "lat": 40.67632,
+   "lng": -111.84277,
+   "name": "Canyon Commons",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.liveatcanyoncommons.com/",
+   "url_from": "guess"
+  },
+  "capitolhomesapartments": {
+   "last_scraped": "2026-12-10T00:58:08.545178+00:00",
+   "last_units": 0,
+   "lat": 40.732241,
+   "lng": -111.887735,
+   "name": "Capitol Homes Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "wordpress"
+   ],
+   "url": "https://capitolhomesslc.com/",
+   "url_from": "osm"
+  },
+  "capitolreefapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626732+00:00",
+   "last_scraped": "2026-12-10T00:58:20.322213+00:00",
+   "last_units": 0,
+   "lat": 40.76646,
+   "lng": -111.86865,
+   "name": "Capitol Reef Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [],
+   "url": "https://capitolreefutah.com/",
+   "url_from": "guess"
+  },
+  "capriparkcondos": {
+   "lat": 40.692099,
+   "lng": -111.867746,
+   "name": "Capri Park Condos",
+   "origins": [
+    "osm"
+   ]
+  },
+  "caprivillagetwo": {
+   "discover_checked": "2026-12-10T00:57:25.690100+00:00",
+   "lat": 40.693078,
+   "lng": -111.868946,
+   "name": "Capri Village Two",
+   "origins": [
+    "osm"
+   ]
+  },
+  "centuryapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259377+00:00",
+   "lat": 40.728078,
+   "lng": -111.855678,
+   "name": "Century Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "centuryatsugarhouse": {
+   "discover_checked": "2026-12-10T00:57:50.626609+00:00",
+   "lat": 40.72807,
+   "lng": -111.85578,
+   "name": "Century at Sugar House",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "cherryhillapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259388+00:00",
+   "lat": 40.69926,
+   "lng": -111.826681,
+   "name": "Cherry Hill Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "cityloftsapartments": {
+   "lat": 40.734337,
+   "lng": -111.897516,
+   "name": "City Lofts Apartments",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.cityloftsisyourhome.com/",
+   "url_from": "osm"
+  },
+  "cityscape": {
+   "discover_checked": "2026-12-10T00:58:03.366892+00:00",
+   "lat": 40.76619,
+   "lng": -111.88028,
+   "name": "CITYSCAPE",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "conniejeanapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626419+00:00",
+   "last_scraped": "2026-12-10T00:58:18.688629+00:00",
+   "last_units": 0,
+   "lat": 40.70835,
+   "lng": -111.88589,
+   "name": "Connie Jean Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "realpage",
+    "wordpress"
+   ],
+   "url": "https://conniejeanapts.com/",
+   "url_from": "guess"
+  },
+  "cottonwoodhighland": {
+   "discover_checked": "2026-12-10T00:57:50.626479+00:00",
+   "lat": 40.70462,
+   "lng": -111.85386,
+   "name": "Cottonwood Highland",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "councilcrestapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690080+00:00",
+   "lat": 40.762513,
+   "lng": -111.870686,
+   "name": "Council Crest Apartments",
+   "origins": [
+    "osm",
+    "zillow"
+   ]
+  },
+  "countrylake": {
+   "discover_checked": "2026-12-10T00:57:50.259474+00:00",
+   "lat": 40.68383,
+   "lng": -111.88048,
+   "name": "Country Lake",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "covewoodvillageapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259504+00:00",
+   "lat": 40.6969,
+   "lng": -111.88176,
+   "name": "Covewood Village Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "danweslinapartments": {
+   "discover_checked": "2026-12-10T00:57:10.505716+00:00",
+   "lat": 40.754347,
+   "lng": -111.876474,
+   "name": "Dan Weslin Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "delmargardens": {
+   "discover_checked": "2026-12-10T00:57:50.259374+00:00",
+   "lat": 40.700299,
+   "lng": -111.830714,
+   "name": "Delmar Gardens",
+   "origins": [
+    "osm"
+   ]
+  },
+  "devereauxapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690217+00:00",
+   "lat": 40.76642,
+   "lng": -111.865968,
+   "name": "Devereaux Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "dixonplace": {
+   "discover_checked": "2026-12-10T00:57:50.259169+00:00",
+   "lat": 40.723542,
+   "lng": -111.861654,
+   "name": "Dixon Place",
+   "origins": [
+    "osm"
+   ]
+  },
+  "eastbrook": {
+   "discover_checked": "2026-12-10T00:57:25.690145+00:00",
+   "last_scraped": "2026-12-10T00:58:05.094546+00:00",
+   "last_units": 0,
+   "lat": 40.700221,
+   "lng": -111.84214,
+   "name": "Eastbrook",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.eastbrookapts.com/",
+   "url_from": "guess"
+  },
+  "eastcliff": {
+   "discover_checked": "2026-12-10T00:57:50.626788+00:00",
+   "lat": 40.7654,
+   "lng": -111.87859,
+   "name": "East Cliff",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "eastmoorcondominiums": {
+   "lat": 40.764662,
+   "lng": -111.873452,
+   "name": "Eastmoor Condominiums",
+   "origins": [
+    "osm"
+   ]
+  },
+  "edisonplaceapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891388+00:00",
+   "lat": 40.740368,
+   "lng": -111.887061,
+   "name": "Edison Place Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "elcalienteapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690213+00:00",
+   "lat": 40.767943,
+   "lng": -111.867059,
+   "name": "El Caliente Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "element31": {
+   "discover_checked": "2026-12-10T00:57:50.259058+00:00",
+   "lat": 40.70338,
+   "lng": -111.856859,
+   "name": "Element 31",
+   "origins": [
+    "osm"
+   ]
+  },
+  "elevateon5th": {
+   "lat": 40.761895,
+   "lng": -111.875996,
+   "name": "Elevate On 5th",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "url": "https://www.elevateon5th.com/",
+   "url_from": "osm"
+  },
+  "encore": {
+   "last_scraped": "2026-12-10T00:58:06.256299+00:00",
+   "last_units": 0,
+   "lat": 40.761211,
+   "lng": -111.877573,
+   "name": "encore",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "knock",
+    "realpage",
+    "sightmap"
+   ],
+   "url": "https://www.encoresaltlake.com/encore-apartments-salt-lake-city-ut/",
+   "url_from": "osm"
+  },
+  "firstavenueflats": {
+   "discover_checked": "2026-12-10T00:57:50.626817+00:00",
+   "lat": 40.77103,
+   "lng": -111.8782,
+   "name": "First Avenue Flats",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "foothillplace": {
+   "discover_checked": "2026-12-10T00:57:50.626619+00:00",
+   "last_scraped": "2026-12-10T00:58:20.264989+00:00",
+   "last_units": 0,
+   "lat": 40.72107,
+   "lng": -111.81316,
+   "name": "Foothill Place",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage",
+    "rentcafe"
+   ],
+   "url": "https://www.foothillplaceapts.com/",
+   "url_from": "guess"
+  },
+  "foothillterrace": {
+   "discover_checked": "2026-12-10T00:57:50.626821+00:00",
+   "lat": 40.735,
+   "lng": -111.8205,
+   "name": "Foothill Terrace",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "foothillterraceapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690190+00:00",
+   "lat": 40.735181,
+   "lng": -111.820805,
+   "name": "Foothill Terrace Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "foxpointinoldfarm": {
+   "discover_checked": "2026-12-10T00:57:50.626460+00:00",
+   "lat": 40.6827,
+   "lng": -111.8762,
+   "name": "Fox Point in Old Farm",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "friendshipmanor": {
+   "lat": 40.757954,
+   "lng": -111.853216,
+   "name": "Friendship Manor",
+   "origins": [
+    "osm"
+   ]
+  },
+  "gabbottsrowtownhomes": {
+   "lat": 40.737906,
+   "lng": -111.891571,
+   "name": "Gabbott's Row Townhomes",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.gabbottsrow.com",
+   "url_from": "osm"
+  },
+  "gardenlofts": {
+   "discover_checked": "2026-12-10T00:57:25.689989+00:00",
+   "last_scraped": "2026-12-10T00:58:03.495103+00:00",
+   "last_units": 0,
+   "lat": 40.757185,
+   "lng": -111.895409,
+   "name": "Garden Lofts",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "wordpress"
+   ],
+   "url": "https://thegardenslc.com/",
+   "url_from": "guess"
+  },
+  "gardensapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690193+00:00",
+   "lat": 40.767839,
+   "lng": -111.858188,
+   "name": "Gardens Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "gardenview": {
+   "discover_checked": "2026-12-10T00:57:50.626522+00:00",
+   "lat": 40.72622,
+   "lng": -111.88503,
+   "name": "Gardenview",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "gardenviewapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259348+00:00",
+   "lat": 40.726334,
+   "lng": -111.885002,
+   "name": "Gardenview Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "glenwoodmillcreekapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259514+00:00",
+   "lat": 40.68492,
+   "lng": -111.89043,
+   "name": "Glenwood Millcreek Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "glynhillapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259365+00:00",
+   "lat": 40.726694,
+   "lng": -111.830018,
+   "name": "Glynhill Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "gracemarymanor": {
+   "lat": 40.703569,
+   "lng": -111.89258,
+   "name": "Grace Mary Manor",
+   "origins": [
+    "osm"
+   ]
+  },
+  "granaryplaceapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626832+00:00",
+   "lat": 40.75502,
+   "lng": -111.8993,
+   "name": "Granary Place Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "greenprintatthetrax": {
+   "discover_checked": "2026-12-10T00:57:50.259286+00:00",
+   "last_scraped": "2026-12-10T00:58:12.080244+00:00",
+   "last_units": 0,
+   "lat": 40.750772,
+   "lng": -111.897291,
+   "name": "Green Print at the Trax",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "realpage",
+    "wordpress"
+   ],
+   "url": "https://greenprintatthetrax.com/",
+   "url_from": "guess"
+  },
+  "greenprintatwesttemple": {
+   "discover_checked": "2026-12-10T00:57:50.626713+00:00",
+   "last_scraped": "2026-12-10T00:58:23.065935+00:00",
+   "last_units": 0,
+   "lat": 40.75075,
+   "lng": -111.89431,
+   "name": "Greenprint at West Temple",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "realpage",
+    "wordpress"
+   ],
+   "url": "https://greenprintatwesttemple.com/",
+   "url_from": "guess"
+  },
+  "greensideatsilopark": {
+   "discover_checked": "2026-12-10T00:57:50.626709+00:00",
+   "lat": 40.75745,
+   "lng": -111.90358,
+   "name": "Greenside at Silo Park",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "hamiltonplace": {
+   "discover_checked": "2026-12-10T00:57:25.690024+00:00",
+   "lat": 40.752549,
+   "lng": -111.868939,
+   "name": "Hamilton Place",
+   "origins": [
+    "osm"
+   ]
+  },
+  "harmony3900": {
+   "discover_checked": "2026-12-10T00:57:50.259531+00:00",
+   "lat": 40.68784,
+   "lng": -111.89397,
+   "name": "Harmony 3900",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "havenonhighland": {
+   "discover_checked": "2026-12-10T00:57:50.626491+00:00",
+   "last_scraped": "2026-12-10T00:58:18.810988+00:00",
+   "last_units": 0,
+   "lat": 40.69115,
+   "lng": -111.8475,
+   "name": "Haven on Highland",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "rentcafe"
+   ],
+   "url": "https://www.havenonhighland.com",
+   "url_from": "guess"
+  },
+  "heritagegardens": {
+   "discover_checked": "2026-12-10T00:57:50.259238+00:00",
+   "lat": 40.69283,
+   "lng": -111.866472,
+   "name": "Heritage Gardens",
+   "origins": [
+    "osm"
+   ]
+  },
+  "hiddenvillaapartments": {
+   "lat": 40.729301,
+   "lng": -111.895402,
+   "name": "Hidden Villa Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "highlandatsugarhouse": {
+   "discover_checked": "2026-12-10T00:57:50.626655+00:00",
+   "last_scraped": "2026-12-10T00:58:20.239414+00:00",
+   "last_units": 2,
+   "lat": 40.72702,
+   "lng": -111.82989,
+   "name": "Highland at Sugarhouse",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.highlandsugarhouse.com/",
+   "url_from": "guess"
+  },
+  "higrade": {
+   "discover_checked": "2026-12-10T00:57:50.259072+00:00",
+   "lat": 40.724189,
+   "lng": -111.894446,
+   "name": "Hi Grade",
+   "origins": [
+    "osm"
+   ]
+  },
+  "holdenapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259124+00:00",
+   "lat": 40.750597,
+   "lng": -111.897306,
+   "name": "Holden Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "holladayon9th": {
+   "discover_checked": "2026-12-10T00:57:50.626464+00:00",
+   "lat": 40.67555,
+   "lng": -111.86443,
+   "name": "Holladay on 9th",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "indigoapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626843+00:00",
+   "last_scraped": "2026-12-10T00:58:23.339568+00:00",
+   "last_units": 0,
+   "lat": 40.75107,
+   "lng": -111.87909,
+   "name": "Indigo Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "squarespace"
+   ],
+   "url": "https://www.indigoutah.com/",
+   "url_from": "guess"
+  },
+  "irvingheightsapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690151+00:00",
+   "last_scraped": "2026-12-10T00:58:05.135018+00:00",
+   "last_units": 0,
+   "lat": 40.727395,
+   "lng": -111.856463,
+   "name": "Irving Heights Apartments",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "appfolio"
+   ],
+   "url": "https://www.myurbanhive.com/",
+   "url_from": "guess"
+  },
+  "irvingschoolhouse": {
+   "discover_checked": "2026-12-10T00:57:10.279465+00:00",
+   "lat": 40.725958,
+   "lng": -111.85749,
+   "name": "Irving Schoolhouse",
+   "origins": [
+    "osm",
+    "zillow"
+   ]
+  },
+  "irvingschoolhouseapartmenthomes": {
+   "discover_checked": "2026-12-10T00:57:50.259270+00:00",
+   "lat": 40.726505,
+   "lng": -111.857563,
+   "name": "Irving Schoolhouse Apartment Homes",
+   "origins": [
+    "osm"
+   ]
+  },
+  "ivoryuniversityhouse": {
+   "discover_checked": "2026-12-10T00:57:50.259333+00:00",
+   "last_scraped": "2026-12-10T00:58:12.744438+00:00",
+   "last_units": 0,
+   "lat": 40.760951,
+   "lng": -111.835991,
+   "name": "Ivory University House",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "squarespace"
+   ],
+   "url": "https://www.ivoryuniversityhouse.com/",
+   "url_from": "guess"
+  },
+  "izzy": {
+   "discover_checked": "2026-12-10T00:57:50.626563+00:00",
+   "last_scraped": "2026-12-10T00:58:22.228722+00:00",
+   "last_units": 0,
+   "lat": 40.72572,
+   "lng": -111.87541,
+   "name": "Izzy",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "realpage",
+    "sightmap",
+    "wordpress"
+   ],
+   "url": "https://livetheizzy.com",
+   "url_from": "guess"
+  },
+  "izzyapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259242+00:00",
+   "last_scraped": "2026-12-10T00:58:10.767392+00:00",
+   "last_units": 0,
+   "lat": 40.725725,
+   "lng": -111.8754,
+   "name": "Izzy Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "engrain",
+    "realpage",
+    "sightmap",
+    "wordpress"
+   ],
+   "url": "https://livetheizzy.com",
+   "url_from": "guess"
+  },
+  "jamesekierapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891439+00:00",
+   "lat": 40.751586,
+   "lng": -111.883298,
+   "name": "James E Kier Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "jeffersoncircleapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259310+00:00",
+   "last_scraped": "2026-12-10T00:58:11.800684+00:00",
+   "last_units": 0,
+   "lat": 40.732227,
+   "lng": -111.895818,
+   "name": "Jefferson Circle Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "wordpress"
+   ],
+   "url": "https://jeffersoncircle.com/",
+   "url_from": "guess"
+  },
+  "jeffersonschoolapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626837+00:00",
+   "last_scraped": "2026-12-10T00:58:25.655101+00:00",
+   "last_units": 0,
+   "lat": 40.74577,
+   "lng": -111.89356,
+   "name": "Jefferson School Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "wordpress"
+   ],
+   "url": "https://jeffersonschoolapts.com/",
+   "url_from": "guess"
+  },
+  "joshuatree": {
+   "discover_checked": "2026-12-10T00:57:50.626437+00:00",
+   "last_scraped": "2026-12-10T00:58:18.478576+00:00",
+   "last_units": 2,
+   "lat": 40.69889,
+   "lng": -111.85302,
+   "name": "Joshua Tree",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.joshuatreeapts.com/",
+   "url_from": "guess"
+  },
+  "karveonbroadway": {
+   "discover_checked": "2026-12-10T00:57:50.259205+00:00",
+   "lat": 40.763923,
+   "lng": -111.881374,
+   "name": "Karve on Broadway",
+   "origins": [
+    "osm",
+    "zillow"
+   ]
+  },
+  "kathleenrobinsonhuntsmanapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891514+00:00",
+   "lat": 40.76197,
+   "lng": -111.880788,
+   "name": "Kathleen Robinson Huntsman Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "ladymadonna": {
+   "discover_checked": "2026-12-10T00:58:03.366801+00:00",
+   "lat": 40.75777,
+   "lng": -111.87615,
+   "name": "Lady Madonna",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "lattice": {
+   "discover_checked": "2026-12-10T00:57:50.259414+00:00",
+   "lat": 40.75542,
+   "lng": -111.89427,
+   "name": "Lattice",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "lebankeapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259193+00:00",
+   "lat": 40.703906,
+   "lng": -111.886191,
+   "name": "Le Banke Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "lebankeapartmentsii": {
+   "discover_checked": "2026-12-10T00:57:50.259155+00:00",
+   "lat": 40.701678,
+   "lng": -111.885064,
+   "name": "Le Banke Apartments II",
+   "origins": [
+    "osm"
+   ]
+  },
+  "legacyvillageofsugarhouse": {
+   "discover_checked": "2026-12-10T00:57:50.259067+00:00",
+   "lat": 40.722931,
+   "lng": -111.856632,
+   "name": "Legacy Village of Sugarhouse",
+   "origins": [
+    "osm"
+   ]
+  },
+  "lexingtonvillageoldfarmcondominium": {
+   "lat": 40.680722,
+   "lng": -111.874286,
+   "name": "Lexington Village Old Farm Condominium",
+   "origins": [
+    "osm"
+   ]
+  },
+  "libertyblvd": {
+   "lat": 40.759596,
+   "lng": -111.87022,
+   "name": "Liberty BLVD",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.libertyblvd.com/",
+   "url_from": "osm"
+  },
+  "libertyblvdapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626765+00:00",
+   "lat": 40.75925,
+   "lng": -111.87069,
+   "name": "Liberty Blvd Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "libertycitywalkapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690018+00:00",
+   "lat": 40.764613,
+   "lng": -111.882986,
+   "name": "Liberty Citywalk Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "libertymetroapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259384+00:00",
+   "lat": 40.757112,
+   "lng": -111.884845,
+   "name": "Liberty Metro Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "libertymidtownapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891524+00:00",
+   "lat": 40.764149,
+   "lng": -111.882034,
+   "name": "Liberty Midtown Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "libertysquare": {
+   "discover_checked": "2026-12-10T00:57:50.259353+00:00",
+   "lat": 40.758984,
+   "lng": -111.87288,
+   "name": "Liberty Square",
+   "origins": [
+    "osm"
+   ]
+  },
+  "libertyvillageapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690053+00:00",
+   "lat": 40.724354,
+   "lng": -111.862016,
+   "name": "Liberty Village Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "librarysquarecondo": {
+   "lat": 40.761077,
+   "lng": -111.884084,
+   "name": "Library Square Condo",
+   "origins": [
+    "osm"
+   ]
+  },
+  "librarysquarecondominiums": {
+   "lat": 40.758219,
+   "lng": -111.884433,
+   "name": "Library Square Condominiums",
+   "origins": [
+    "osm"
+   ]
+  },
+  "lincolncourtyard": {
+   "discover_checked": "2026-12-10T00:57:25.690185+00:00",
+   "lat": 40.748754,
+   "lng": -111.864277,
+   "name": "Lincoln Courtyard",
+   "origins": [
+    "osm"
+   ]
+  },
+  "lincolntowersapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690065+00:00",
+   "lat": 40.726176,
+   "lng": -111.863622,
+   "name": "Lincoln Towers Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "lisaannapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690165+00:00",
+   "lat": 40.728355,
+   "lng": -111.856463,
+   "name": "Lisa Ann Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "lotusgallacher": {
+   "discover_checked": "2026-12-10T00:57:50.626570+00:00",
+   "lat": 40.7226,
+   "lng": -111.87092,
+   "name": "Lotus Gallacher",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "lowellapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891418+00:00",
+   "lat": 40.752529,
+   "lng": -111.886423,
+   "name": "Lowell Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "madisonviewapartments": {
+   "discover_checked": "2026-12-10T00:58:03.366940+00:00",
+   "lat": 40.77322,
+   "lng": -111.87999,
+   "name": "Madison View Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "madsenapartments": {
+   "discover_checked": "2026-12-10T00:57:10.279477+00:00",
+   "lat": 40.72572,
+   "lng": -111.859416,
+   "name": "Madsen Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "magnussenapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690029+00:00",
+   "lat": 40.711594,
+   "lng": -111.879218,
+   "name": "Magnussen Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "marketstreetplace": {
+   "discover_checked": "2026-12-10T00:57:10.279482+00:00",
+   "lat": 40.767494,
+   "lng": -111.866569,
+   "name": "Market Street Place",
+   "origins": [
+    "osm"
+   ]
+  },
+  "martinmanorapartments": {
+   "lat": 40.728811,
+   "lng": -111.855646,
+   "name": "Martin Manor Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "maven777": {
+   "discover_checked": "2026-12-10T00:57:50.626828+00:00",
+   "lat": 40.75231,
+   "lng": -111.88489,
+   "name": "Maven 777",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "maven945": {
+   "discover_checked": "2026-12-10T00:57:50.626824+00:00",
+   "lat": 40.74853,
+   "lng": -111.89949,
+   "name": "Maven 945",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "meadowbrookmillcreekapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259520+00:00",
+   "lat": 40.68671,
+   "lng": -111.8914,
+   "name": "Meadowbrook Millcreek Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "meldrumhouse": {
+   "discover_checked": "2026-12-10T00:57:25.690123+00:00",
+   "lat": 40.764766,
+   "lng": -111.853424,
+   "name": "Meldrum House",
+   "origins": [
+    "osm"
+   ]
+  },
+  "milagro": {
+   "discover_checked": "2026-12-10T00:58:03.366903+00:00",
+   "lat": 40.76484,
+   "lng": -111.89822,
+   "name": "Milagro",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "millcreekstationapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259174+00:00",
+   "lat": 40.701232,
+   "lng": -111.898211,
+   "name": "Millcreek Station Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "millhaus": {
+   "discover_checked": "2026-12-10T00:57:50.259445+00:00",
+   "last_scraped": "2026-12-10T00:58:16.428763+00:00",
+   "last_units": 42,
+   "lat": 40.70242,
+   "lng": -111.85331,
+   "name": "Millhaus",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "funnel",
+    "rentcafe",
+    "sightmap",
+    "wordpress"
+   ],
+   "url": "https://livemillhaus.com/",
+   "url_from": "guess"
+  },
+  "modabonneville": {
+   "lat": 40.763697,
+   "lng": -111.877614,
+   "name": "Moda Bonneville",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.the-bonneville.com/",
+   "url_from": "osm"
+  },
+  "modagranaryplace": {
+   "lat": 40.754704,
+   "lng": -111.899008,
+   "name": "MODA Granary Place",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.granaryplace.com",
+   "url_from": "osm"
+  },
+  "modahighlandparktownhomes": {
+   "discover_checked": "2026-12-10T00:57:50.259396+00:00",
+   "lat": 40.709056,
+   "lng": -111.85341,
+   "name": "Moda Highland Park Town Homes",
+   "origins": [
+    "osm"
+   ]
+  },
+  "modanewhouse": {
+   "lat": 40.757974,
+   "lng": -111.875345,
+   "name": "Moda Newhouse",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.newhouse-slc.com/",
+   "url_from": "osm"
+  },
+  "modasline": {
+   "lat": 40.721846,
+   "lng": -111.879235,
+   "name": "MODA S-Line",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.sline-slc.com/",
+   "url_from": "osm"
+  },
+  "monacoapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626468+00:00",
+   "lat": 40.68218,
+   "lng": -111.87881,
+   "name": "Monaco Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "monterey": {
+   "discover_checked": "2026-12-10T00:58:03.366918+00:00",
+   "lat": 40.76549,
+   "lng": -111.85766,
+   "name": "Monterey",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "monterreyapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690205+00:00",
+   "lat": 40.765416,
+   "lng": -111.857722,
+   "name": "Monterrey Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "mountaincourtyardapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259380+00:00",
+   "lat": 40.76156,
+   "lng": -111.88301,
+   "name": "Mountain Courtyard Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "mtaireapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259459+00:00",
+   "lat": 40.69952,
+   "lng": -111.82689,
+   "name": "Mt. Aire Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "mya": {
+   "last_scraped": "2026-12-10T00:58:07.751074+00:00",
+   "last_units": 0,
+   "lat": 40.759712,
+   "lng": -111.880932,
+   "name": "Mya",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "rentcafe",
+    "wordpress"
+   ],
+   "url": "https://www.livingmya.com",
+   "url_from": "osm"
+  },
+  "nelsonchristensenapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259371+00:00",
+   "lat": 40.730952,
+   "lng": -111.890566,
+   "name": "Nelson-Christensen Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "newbroadmoor": {
+   "discover_checked": "2026-12-10T00:57:50.626759+00:00",
+   "last_scraped": "2026-12-10T00:58:22.730867+00:00",
+   "last_units": 2,
+   "lat": 40.76244,
+   "lng": -111.86417,
+   "name": "New Broadmoor",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.thenewbroadmoor.com/",
+   "url_from": "guess"
+  },
+  "newgrandhotel": {
+   "discover_checked": "2026-12-10T00:57:25.689984+00:00",
+   "lat": 40.760962,
+   "lng": -111.890566,
+   "name": "New Grand Hotel",
+   "origins": [
+    "osm"
+   ]
+  },
+  "nexuson9th": {
+   "discover_checked": "2026-12-10T00:57:50.259076+00:00",
+   "lat": 40.749381,
+   "lng": -111.8642,
+   "name": "Nexus On 9th",
+   "origins": [
+    "osm"
+   ]
+  },
+  "northparkapts": {
+   "discover_checked": "2026-12-10T00:57:26.891447+00:00",
+   "lat": 40.756554,
+   "lng": -111.876342,
+   "name": "North Park Apts",
+   "origins": [
+    "osm"
+   ]
+  },
+  "oneburton": {
+   "discover_checked": "2026-12-10T00:57:50.259340+00:00",
+   "last_scraped": "2026-12-10T00:58:13.510992+00:00",
+   "last_units": 0,
+   "lat": 40.719047,
+   "lng": -111.891789,
+   "name": "One Burton",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "funnel",
+    "rentcafe",
+    "sightmap"
+   ],
+   "url": "https://oneburton.com/",
+   "url_from": "guess"
+  },
+  "onenine": {
+   "discover_checked": "2026-12-10T00:57:10.505694+00:00",
+   "lat": 40.767644,
+   "lng": -111.86577,
+   "name": "One & Nine",
+   "origins": [
+    "osm"
+   ]
+  },
+  "oxfordplaceapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891528+00:00",
+   "lat": 40.763287,
+   "lng": -111.881186,
+   "name": "Oxford Place Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "palladioapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259441+00:00",
+   "lat": 40.76173,
+   "lng": -111.89777,
+   "name": "Palladio Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "parkavenueapartments": {
+   "lat": 40.720561,
+   "lng": -111.85681,
+   "name": "Park Avenue Apartments",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "url": "https://www.liveatparkaveapts.com/",
+   "url_from": "osm"
+  },
+  "parklaneseniorliving": {
+   "lat": 40.766732,
+   "lng": -111.871668,
+   "name": "Park Lane Senior Living",
+   "origins": [
+    "osm"
+   ]
+  },
+  "parkstakeapartments": {
+   "discover_checked": "2026-12-10T00:57:10.279437+00:00",
+   "lat": 40.75309,
+   "lng": -111.867703,
+   "name": "Park Stake Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "parkviewlofts": {
+   "discover_checked": "2026-12-10T00:58:03.366907+00:00",
+   "last_scraped": "2026-12-10T00:58:24.002399+00:00",
+   "last_units": 0,
+   "lat": 40.76105,
+   "lng": -111.89858,
+   "name": "Parkview Lofts",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "appfolio"
+   ],
+   "url": "https://www.liveparkviewlofts.com/",
+   "url_from": "guess"
+  },
+  "parkvue": {
+   "discover_checked": "2026-12-10T00:57:50.626507+00:00",
+   "last_scraped": "2026-12-10T00:58:18.502162+00:00",
+   "last_units": 0,
+   "lat": 40.73816,
+   "lng": -111.89529,
+   "name": "Park Vue",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "funnel",
+    "rentcafe",
+    "sightmap",
+    "wordpress"
+   ],
+   "url": "https://www.parkvueslc.com/",
+   "url_from": "guess"
+  },
+  "parrishapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690177+00:00",
+   "lat": 40.739741,
+   "lng": -111.859332,
+   "name": "Parrish Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "paxton365": {
+   "discover_checked": "2026-12-10T00:57:50.259179+00:00",
+   "lat": 40.743211,
+   "lng": -111.901402,
+   "name": "Paxton 365",
+   "origins": [
+    "osm"
+   ]
+  },
+  "peterpan": {
+   "discover_checked": "2026-12-10T00:57:26.891489+00:00",
+   "lat": 40.763201,
+   "lng": -111.878179,
+   "name": "Peter Pan",
+   "origins": [
+    "osm"
+   ]
+  },
+  "phillipsplazaseniorhousingapartments": {
+   "lat": 40.754955,
+   "lng": -111.883161,
+   "name": "Phillips Plaza Senior Housing Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "pierpontbyurbana": {
+   "discover_checked": "2026-12-10T00:58:03.366924+00:00",
+   "lat": 40.76365,
+   "lng": -111.90012,
+   "name": "Pierpont By Urbana",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "pinecoveapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690209+00:00",
+   "lat": 40.768525,
+   "lng": -111.855059,
+   "name": "Pine Cove Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "postdistrictresidences": {
+   "discover_checked": "2026-12-10T00:57:50.626693+00:00",
+   "lat": 40.75698,
+   "lng": -111.89996,
+   "name": "Post District Residences",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "prana": {
+   "last_scraped": "2026-12-10T00:58:07.582640+00:00",
+   "last_units": 1,
+   "lat": 40.751564,
+   "lng": -111.89868,
+   "name": "Prana",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.prana-apts.com",
+   "url_from": "osm"
+  },
+  "prestonhollow": {
+   "discover_checked": "2026-12-10T00:57:50.259498+00:00",
+   "last_scraped": "2026-12-10T00:58:16.449158+00:00",
+   "last_units": 0,
+   "lat": 40.68274,
+   "lng": -111.88325,
+   "name": "Preston Hollow",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "entrata"
+   ],
+   "url": "https://www.prestonhollowapts.com/",
+   "url_from": "guess"
+  },
+  "quattro": {
+   "discover_checked": "2026-12-10T00:57:50.259197+00:00",
+   "last_scraped": "2026-12-10T00:58:09.869999+00:00",
+   "last_units": 0,
+   "lat": 40.761086,
+   "lng": -111.879103,
+   "name": "Quattro",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "url": "https://livequattro.com/",
+   "url_from": "guess"
+  },
+  "regencyapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626516+00:00",
+   "lat": 40.722,
+   "lng": -111.885,
+   "name": "Regency Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "regiussquareapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626745+00:00",
+   "last_scraped": "2026-12-10T00:58:23.115371+00:00",
+   "last_units": 0,
+   "lat": 40.76831,
+   "lng": -111.87376,
+   "name": "Regius Square Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "rentcafe",
+    "sightmap"
+   ],
+   "url": "https://www.regiussquare.com/",
+   "url_from": "guess"
+  },
+  "renewontemple": {
+   "discover_checked": "2026-12-10T00:57:50.626704+00:00",
+   "lat": 40.76965,
+   "lng": -111.884,
+   "name": "ReNew on Temple",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "riverrock": {
+   "discover_checked": "2026-12-10T00:57:50.259165+00:00",
+   "lat": 40.753045,
+   "lng": -111.881073,
+   "name": "River Rock",
+   "origins": [
+    "osm"
+   ]
+  },
+  "rockwaycommons": {
+   "discover_checked": "2026-12-10T00:57:50.626769+00:00",
+   "last_scraped": "2026-12-10T00:58:22.629500+00:00",
+   "last_units": 2,
+   "lat": 40.76345,
+   "lng": -111.86761,
+   "name": "Rockway Commons",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.rockwaycommons.com/",
+   "url_from": "guess"
+  },
+  "romneyplaza": {
+   "lat": 40.750217,
+   "lng": -111.877424,
+   "name": "Romney Plaza",
+   "origins": [
+    "osm"
+   ]
+  },
+  "row17": {
+   "discover_checked": "2026-12-10T00:57:50.259358+00:00",
+   "lat": 40.733771,
+   "lng": -111.892121,
+   "name": "Row 17",
+   "origins": [
+    "osm"
+   ]
+  },
+  "saintjosephvillaapartments": {
+   "lat": 40.728087,
+   "lng": -111.879208,
+   "name": "Saint Joseph Villa Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "saltflatsliving": {
+   "discover_checked": "2026-12-10T00:57:50.626739+00:00",
+   "last_scraped": "2026-12-10T00:58:21.243483+00:00",
+   "last_units": 0,
+   "lat": 40.7676,
+   "lng": -111.87801,
+   "name": "Salt Flats Living",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "wordpress"
+   ],
+   "url": "https://saltslc.com/",
+   "url_from": "guess"
+  },
+  "saltlakecityhighriseseniorhousing": {
+   "lat": 40.727355,
+   "lng": -111.886154,
+   "name": "Salt Lake City High Rise - Senior Housing",
+   "origins": [
+    "osm"
+   ]
+  },
+  "saltlakecostumeapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690168+00:00",
+   "lat": 40.73326,
+   "lng": -111.859386,
+   "name": "Salt Lake Costume Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "seasonsatlibrarysquare": {
+   "discover_checked": "2026-12-10T00:57:25.690059+00:00",
+   "lat": 40.757987,
+   "lng": -111.881981,
+   "name": "Seasons at Library Square",
+   "origins": [
+    "osm",
+    "zillow"
+   ]
+  },
+  "seven02": {
+   "last_scraped": "2026-12-10T00:58:14.928551+00:00",
+   "last_units": 13,
+   "lat": 40.753552,
+   "lng": -111.891866,
+   "name": "Seven02",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.seveno2main.com/",
+   "url_from": "osm"
+  },
+  "seven02main": {
+   "discover_checked": "2026-12-10T00:57:50.626681+00:00",
+   "last_scraped": "2026-12-10T00:58:20.475112+00:00",
+   "last_units": 13,
+   "lat": 40.75353,
+   "lng": -111.89191,
+   "name": "Seven 02 Main",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.seveno2main.com",
+   "url_from": "guess"
+  },
+  "shalarapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690104+00:00",
+   "lat": 40.758149,
+   "lng": -111.858394,
+   "name": "Sha Lar Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "sherrykayeapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690157+00:00",
+   "lat": 40.726611,
+   "lng": -111.85637,
+   "name": "Sherry Kaye Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "slate": {
+   "last_scraped": "2026-12-10T00:58:09.919493+00:00",
+   "last_units": 0,
+   "lat": 40.749293,
+   "lng": -111.897849,
+   "name": "Slate",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "url": "https://slatesaltlake.com/",
+   "url_from": "osm"
+  },
+  "sloane": {
+   "last_scraped": "2026-12-10T00:58:09.894392+00:00",
+   "last_units": 0,
+   "lat": 40.752357,
+   "lng": -111.897263,
+   "name": "Sloane",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "url": "https://sloanesaltlake.com/",
+   "url_from": "osm"
+  },
+  "smithapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259022+00:00",
+   "lat": 40.764236,
+   "lng": -111.882959,
+   "name": "Smith Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "sola37": {
+   "discover_checked": "2026-12-10T00:57:26.891500+00:00",
+   "lat": 40.759628,
+   "lng": -111.879144,
+   "name": "Sola 37",
+   "origins": [
+    "osm"
+   ]
+  },
+  "sophieapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259230+00:00",
+   "lat": 40.748987,
+   "lng": -111.896519,
+   "name": "Sophie Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "southlakevilla": {
+   "discover_checked": "2026-12-10T00:57:10.505711+00:00",
+   "lat": 40.702763,
+   "lng": -111.88625,
+   "name": "South Lake Villa",
+   "origins": [
+    "osm"
+   ]
+  },
+  "stationfivetownhomes": {
+   "last_scraped": "2026-12-10T00:58:07.759624+00:00",
+   "last_units": 1,
+   "lat": 40.721822,
+   "lng": -111.877922,
+   "name": "Station Five Townhomes",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.stationfivetownhomes.com/",
+   "url_from": "osm"
+  },
+  "sterlingheightsapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690172+00:00",
+   "lat": 40.726098,
+   "lng": -111.858556,
+   "name": "Sterling Heights Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "stmarksmillcreek": {
+   "discover_checked": "2026-12-10T00:57:50.259149+00:00",
+   "lat": 40.704141,
+   "lng": -111.878554,
+   "name": "St. Mark's Millcreek",
+   "origins": [
+    "osm"
+   ]
+  },
+  "stmarkstower": {
+   "discover_checked": "2026-12-10T00:57:26.891443+00:00",
+   "lat": 40.755517,
+   "lng": -111.883168,
+   "name": "St. Mark's Tower",
+   "origins": [
+    "osm"
+   ]
+  },
+  "stonewall": {
+   "discover_checked": "2026-12-10T00:58:03.366839+00:00",
+   "lat": 40.75695,
+   "lng": -111.86719,
+   "name": "Stonewall",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "strata99townhomes": {
+   "last_scraped": "2026-12-10T00:58:06.292722+00:00",
+   "last_units": 0,
+   "lat": 40.722649,
+   "lng": -111.889725,
+   "name": "Strata99 Townhomes",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "rentcafe"
+   ],
+   "url": "https://www.strata99townhomes.com/",
+   "url_from": "osm"
+  },
+  "stratton": {
+   "discover_checked": "2026-12-10T00:57:50.626811+00:00",
+   "last_scraped": "2026-12-10T00:58:24.720636+00:00",
+   "last_units": 0,
+   "lat": 40.76799,
+   "lng": -111.8789,
+   "name": "Stratton",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.strattonapts.com/",
+   "url_from": "guess"
+  },
+  "streetcarflats": {
+   "discover_checked": "2026-12-10T00:57:50.259225+00:00",
+   "lat": 40.72315,
+   "lng": -111.865003,
+   "name": "Streetcar Flats",
+   "origins": [
+    "osm",
+    "zillow"
+   ]
+  },
+  "sugarflats": {
+   "discover_checked": "2026-12-10T00:57:50.626575+00:00",
+   "last_scraped": "2026-12-10T00:58:19.516578+00:00",
+   "last_units": 0,
+   "lat": 40.72413,
+   "lng": -111.86155,
+   "name": "Sugar Flats",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "g5",
+    "knock",
+    "rentcafe",
+    "sightmap"
+   ],
+   "url": "https://www.sugarflats.com/",
+   "url_from": "guess"
+  },
+  "sugarmontapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259275+00:00",
+   "lat": 40.723252,
+   "lng": -111.860479,
+   "name": "Sugarmont Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "sugarmontapartmentstownhomes": {
+   "discover_checked": "2026-12-10T00:57:50.626602+00:00",
+   "lat": 40.72321,
+   "lng": -111.86063,
+   "name": "Sugarmont Apartments & Townhomes",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "summitviewapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259130+00:00",
+   "lat": 40.686755,
+   "lng": -111.861035,
+   "name": "Summit View Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "sundance": {
+   "discover_checked": "2026-12-10T00:57:50.626799+00:00",
+   "last_scraped": "2026-12-10T00:58:22.618134+00:00",
+   "last_units": 0,
+   "lat": 40.75886,
+   "lng": -111.85862,
+   "name": "Sundance",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "squarespace"
+   ],
+   "url": "https://www.liveatsundance.com/",
+   "url_from": "guess"
+  },
+  "sur17townhomes": {
+   "lat": 40.733069,
+   "lng": -111.902035,
+   "name": "SUR17 Townhomes",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.gosur17.com/",
+   "url_from": "osm"
+  },
+  "taylorgardensapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259302+00:00",
+   "last_scraped": "2026-12-10T00:58:11.470227+00:00",
+   "last_units": 0,
+   "lat": 40.731443,
+   "lng": -111.895387,
+   "name": "Taylor Gardens Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "realpage",
+    "wordpress"
+   ],
+   "url": "https://taylorgardensapts.com/",
+   "url_from": "guess"
+  },
+  "taylorspringsapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259295+00:00",
+   "last_scraped": "2026-12-10T00:58:11.255718+00:00",
+   "last_units": 0,
+   "lat": 40.730863,
+   "lng": -111.895395,
+   "name": "Taylor Springs Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "realpage",
+    "wordpress"
+   ],
+   "url": "https://taylorspringsapts.com/",
+   "url_from": "guess"
+  },
+  "tenfifteenapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259117+00:00",
+   "lat": 40.746889,
+   "lng": -111.896557,
+   "name": "TenFifteen Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "the500": {
+   "discover_checked": "2026-12-10T00:57:50.259210+00:00",
+   "lat": 40.697021,
+   "lng": -111.878448,
+   "name": "The 500",
+   "origins": [
+    "osm"
+   ]
+  },
+  "the500townhomes": {
+   "discover_checked": "2026-12-10T00:57:50.626456+00:00",
+   "lat": 40.697,
+   "lng": -111.87851,
+   "name": "The 500 Townhomes",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "theacadia": {
+   "discover_checked": "2026-12-10T00:57:25.690128+00:00",
+   "last_scraped": "2026-12-10T00:58:04.085336+00:00",
+   "last_units": 0,
+   "lat": 40.752878,
+   "lng": -111.865829,
+   "name": "The Acadia",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "appfolio"
+   ],
+   "url": "https://www.theacadiaapts.com/",
+   "url_from": "guess"
+  },
+  "theazleeapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259509+00:00",
+   "lat": 40.69602,
+   "lng": -111.88407,
+   "name": "The Azlee Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "thebonnevilleapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626775+00:00",
+   "last_scraped": "2026-12-10T00:58:21.580980+00:00",
+   "last_units": 0,
+   "lat": 40.7636,
+   "lng": -111.87704,
+   "name": "The Bonneville Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "wordpress"
+   ],
+   "url": "https://bonneville.com/",
+   "url_from": "guess"
+  },
+  "thecharli": {
+   "discover_checked": "2026-12-10T00:57:50.259434+00:00",
+   "last_scraped": "2026-12-10T00:58:17.961168+00:00",
+   "last_units": 5,
+   "lat": 40.75267,
+   "lng": -111.89188,
+   "name": "The Charli",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.thecharlislc.com/",
+   "url_from": "guess"
+  },
+  "thecitizen": {
+   "last_scraped": "2026-12-10T00:58:14.273950+00:00",
+   "last_units": 0,
+   "lat": 40.757931,
+   "lng": -111.878845,
+   "name": "The Citizen",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "sightmap",
+    "wordpress"
+   ],
+   "url": "https://thecitizenslc.com",
+   "url_from": "osm"
+  },
+  "thecristofer": {
+   "discover_checked": "2026-12-10T00:57:25.690108+00:00",
+   "lat": 40.760015,
+   "lng": -111.857228,
+   "name": "The Cristofer",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thedewitt": {
+   "lat": 40.761698,
+   "lng": -111.877272,
+   "name": "The DeWitt",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "url": "https://www.thedewittslc.com/",
+   "url_from": "osm"
+  },
+  "theessex": {
+   "last_scraped": "2026-12-10T00:58:05.345781+00:00",
+   "last_units": 0,
+   "lat": 40.761785,
+   "lng": -111.874726,
+   "name": "The Essex",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "url": "https://www.liveattheessex.com/",
+   "url_from": "osm"
+  },
+  "thefranklynapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626483+00:00",
+   "lat": 40.68322,
+   "lng": -111.86642,
+   "name": "The Franklyn Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "thefshack": {
+   "discover_checked": "2026-12-10T00:57:25.690120+00:00",
+   "lat": 40.759876,
+   "lng": -111.863444,
+   "name": "The F Shack",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thegallacher": {
+   "discover_checked": "2026-12-10T00:57:50.259215+00:00",
+   "lat": 40.722504,
+   "lng": -111.870713,
+   "name": "The Gallacher",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thehardison": {
+   "discover_checked": "2026-12-10T00:57:50.259465+00:00",
+   "lat": 40.76902,
+   "lng": -111.8774,
+   "name": "The Hardison",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "theharper": {
+   "discover_checked": "2026-12-10T00:57:50.626725+00:00",
+   "last_scraped": "2026-12-10T00:58:22.067024+00:00",
+   "last_units": 2,
+   "lat": 40.76811,
+   "lng": -111.86701,
+   "name": "The Harper",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.theharperslc.com/",
+   "url_from": "guess"
+  },
+  "thehendrey": {
+   "last_scraped": "2026-12-10T00:58:04.275285+00:00",
+   "last_units": 0,
+   "lat": 40.754641,
+   "lng": -111.900707,
+   "name": "The Hendrey",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "funnel",
+    "rentcafe",
+    "sightmap",
+    "wordpress"
+   ],
+   "url": "https://www.thehendrey.com/",
+   "url_from": "osm"
+  },
+  "thehillcrest": {
+   "discover_checked": "2026-12-10T00:57:50.626697+00:00",
+   "last_scraped": "2026-12-10T00:58:21.446321+00:00",
+   "last_units": 3,
+   "lat": 40.77095,
+   "lng": -111.8842,
+   "name": "The Hillcrest",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.thehillcrestslc.com/",
+   "url_from": "guess"
+  },
+  "thehillside": {
+   "discover_checked": "2026-12-10T00:57:12.164910+00:00",
+   "lat": 40.764732,
+   "lng": -111.854331,
+   "name": "The Hillside",
+   "origins": [
+    "osm"
+   ]
+  },
+  "theivyplace": {
+   "discover_checked": "2026-12-10T00:57:25.690116+00:00",
+   "lat": 40.764735,
+   "lng": -111.859998,
+   "name": "The Ivy Place",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thejoshuatree": {
+   "discover_checked": "2026-12-10T00:57:50.259326+00:00",
+   "last_scraped": "2026-12-10T00:58:12.950793+00:00",
+   "last_units": 2,
+   "lat": 40.698679,
+   "lng": -111.852905,
+   "name": "The Joshua Tree",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.joshuatreeapts.com/",
+   "url_from": "guess"
+  },
+  "thejude": {
+   "discover_checked": "2026-12-10T00:58:03.366885+00:00",
+   "lat": 40.76598,
+   "lng": -111.882,
+   "name": "The Jude",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "thelaurelatmillcreek": {
+   "discover_checked": "2026-12-10T00:57:50.259234+00:00",
+   "lat": 40.687621,
+   "lng": -111.868646,
+   "name": "The Laurel at Millcreek",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thelaurelatmillcreek55": {
+   "discover_checked": "2026-12-10T00:57:50.626452+00:00",
+   "lat": 40.68764,
+   "lng": -111.86862,
+   "name": "The Laurel at Millcreek (55+)",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "thelinq": {
+   "discover_checked": "2026-12-10T00:57:25.690182+00:00",
+   "lat": 40.737485,
+   "lng": -111.859973,
+   "name": "The LINQ",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thelinqatsugarhouse": {
+   "discover_checked": "2026-12-10T00:57:50.626614+00:00",
+   "lat": 40.73748,
+   "lng": -111.86007,
+   "name": "The LINQ at Sugarhouse",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "thelotus": {
+   "discover_checked": "2026-12-10T00:58:03.366850+00:00",
+   "last_scraped": "2026-12-10T00:58:23.460008+00:00",
+   "last_units": 0,
+   "lat": 40.76904,
+   "lng": -111.88123,
+   "name": "The Lotus",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "wordpress"
+   ],
+   "url": "https://www.lotussaltlakecity.com/",
+   "url_from": "guess"
+  },
+  "themarqtownhomes": {
+   "last_scraped": "2026-12-10T00:58:14.621340+00:00",
+   "last_units": 2,
+   "lat": 40.746069,
+   "lng": -111.903245,
+   "name": "The Marq Townhomes",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.themarqutah.com",
+   "url_from": "osm"
+  },
+  "themayfair": {
+   "discover_checked": "2026-12-10T00:57:26.891411+00:00",
+   "lat": 40.757339,
+   "lng": -111.877277,
+   "name": "The Mayfair",
+   "origins": [
+    "osm"
+   ]
+  },
+  "themercerdowntown": {
+   "lat": 40.762446,
+   "lng": -111.875033,
+   "name": "The Mercer Downtown",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.themercerdowntown.com",
+   "url_from": "osm"
+  },
+  "themichelangelo": {
+   "discover_checked": "2026-12-10T00:57:26.891505+00:00",
+   "lat": 40.767567,
+   "lng": -111.871913,
+   "name": "The Michelangelo",
+   "origins": [
+    "osm"
+   ]
+  },
+  "themorton": {
+   "discover_checked": "2026-12-10T00:57:50.259135+00:00",
+   "lat": 40.763797,
+   "lng": -111.884552,
+   "name": "The Morton",
+   "origins": [
+    "osm",
+    "zillow"
+   ]
+  },
+  "thenestatriogrande": {
+   "discover_checked": "2026-12-10T00:57:50.259469+00:00",
+   "lat": 40.7611,
+   "lng": -111.90447,
+   "name": "The Nest at Rio Grande",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "theoaksattrolleyapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891431+00:00",
+   "lat": 40.754477,
+   "lng": -111.874789,
+   "name": "The Oaks At Trolley Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "theolive": {
+   "discover_checked": "2026-12-10T00:57:50.259419+00:00",
+   "last_scraped": "2026-12-10T00:58:17.899618+00:00",
+   "last_units": 5,
+   "lat": 40.76308,
+   "lng": -111.90207,
+   "name": "The Olive",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.theoliveslc.com/",
+   "url_from": "guess"
+  },
+  "thepreservecondominiums": {
+   "lat": 40.757335,
+   "lng": -111.864287,
+   "name": "The Preserve Condominiums",
+   "origins": [
+    "osm"
+   ]
+  },
+  "theramp": {
+   "last_scraped": "2026-12-10T00:58:10.826653+00:00",
+   "last_units": 0,
+   "lat": 40.748031,
+   "lng": -111.898643,
+   "name": "The Ramp",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "realpage",
+    "wordpress"
+   ],
+   "url": "https://therampapts.com/",
+   "url_from": "osm"
+  },
+  "theresidencesatsugaralley": {
+   "lat": 40.723665,
+   "lng": -111.859836,
+   "name": "The Residences At Sugar Alley",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.sugaralley.com/",
+   "url_from": "osm"
+  },
+  "therichmondapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626449+00:00",
+   "lat": 40.704,
+   "lng": -111.85455,
+   "name": "The Richmond Apartments",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "theritzclassic": {
+   "discover_checked": "2026-12-10T00:57:50.626528+00:00",
+   "last_scraped": "2026-12-10T00:58:19.203839+00:00",
+   "last_units": 0,
+   "lat": 40.72159,
+   "lng": -111.88683,
+   "name": "The Ritz Classic",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "rentcafe"
+   ],
+   "url": "https://www.theritzclassic.com/",
+   "url_from": "guess"
+  },
+  "theritzclassicapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259140+00:00",
+   "last_scraped": "2026-12-10T00:58:06.208901+00:00",
+   "last_units": 0,
+   "lat": 40.721759,
+   "lng": -111.886239,
+   "name": "The Ritz Classic Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "rentcafe"
+   ],
+   "url": "https://www.theritzclassic.com/",
+   "url_from": "guess"
+  },
+  "therue": {
+   "discover_checked": "2026-12-10T00:57:50.626806+00:00",
+   "lat": 40.75344,
+   "lng": -111.86562,
+   "name": "The Rue",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "thesourceonsouthtemple": {
+   "discover_checked": "2026-12-10T00:57:50.259430+00:00",
+   "lat": 40.76934,
+   "lng": -111.88076,
+   "name": "The Source on South Temple",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "thestackapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259400+00:00",
+   "lat": 40.702287,
+   "lng": -111.860489,
+   "name": "The Stack Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thestansbury": {
+   "discover_checked": "2026-12-10T00:57:25.690086+00:00",
+   "lat": 40.764614,
+   "lng": -111.870528,
+   "name": "The Stansbury",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thesummit": {
+   "discover_checked": "2026-12-10T00:57:25.689942+00:00",
+   "lat": 40.758885,
+   "lng": -111.854682,
+   "name": "The Summit",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thevueatsugarhouse": {
+   "discover_checked": "2026-12-10T00:57:25.689975+00:00",
+   "lat": 40.724592,
+   "lng": -111.860186,
+   "name": "The Vue At Sugar House",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thewells": {
+   "discover_checked": "2026-12-10T00:57:50.259080+00:00",
+   "last_scraped": "2026-12-10T00:58:05.196486+00:00",
+   "last_units": 0,
+   "lat": 40.741212,
+   "lng": -111.877171,
+   "name": "The Wells",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "squarespace"
+   ],
+   "url": "https://thewellsslc.com/",
+   "url_from": "guess"
+  },
+  "thewesterly": {
+   "discover_checked": "2026-12-10T00:57:50.626444+00:00",
+   "lat": 40.70034,
+   "lng": -111.85373,
+   "name": "The Westerly",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "thewhitney": {
+   "discover_checked": "2026-12-10T00:57:50.626499+00:00",
+   "last_scraped": "2026-12-10T00:58:19.891316+00:00",
+   "last_units": 0,
+   "lat": 40.73759,
+   "lng": -111.90171,
+   "name": "The Whitney",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "engrain",
+    "funnel",
+    "rentcafe",
+    "sightmap",
+    "wordpress"
+   ],
+   "url": "https://www.thewhitneyslc.com/",
+   "url_from": "guess"
+  },
+  "thewhitneyapartments": {
+   "last_scraped": "2026-12-10T00:58:15.641380+00:00",
+   "last_units": 0,
+   "lat": 40.73758,
+   "lng": -111.901701,
+   "name": "The Whitney Apartments",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "engrain",
+    "funnel",
+    "rentcafe",
+    "sightmap",
+    "wordpress"
+   ],
+   "url": "https://thewhitneyslc.com",
+   "url_from": "osm"
+  },
+  "thewindsor": {
+   "discover_checked": "2026-12-10T00:57:25.690070+00:00",
+   "last_scraped": "2026-12-10T00:58:03.464127+00:00",
+   "last_units": 0,
+   "lat": 40.756726,
+   "lng": -111.86661,
+   "name": "The Windsor",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [],
+   "url": "https://windsorslc.com/",
+   "url_from": "guess"
+  },
+  "thewoodruff": {
+   "discover_checked": "2026-12-10T00:57:50.259052+00:00",
+   "lat": 40.764018,
+   "lng": -111.884862,
+   "name": "The Woodruff",
+   "origins": [
+    "osm"
+   ]
+  },
+  "thezeller": {
+   "discover_checked": "2026-12-10T00:57:50.626543+00:00",
+   "lat": 40.72213,
+   "lng": -111.88238,
+   "name": "The Zeller",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "thezellerapartments": {
+   "lat": 40.721879,
+   "lng": -111.881166,
+   "name": "The Zeller Apartments",
+   "origins": [
+    "osm"
+   ],
+   "url": "https://www.liveatthezeller.com/",
+   "url_from": "osm"
+  },
+  "towersonmain": {
+   "last_scraped": "2026-12-10T00:58:13.173875+00:00",
+   "last_units": 0,
+   "lat": 40.730663,
+   "lng": -111.891876,
+   "name": "Towers on Main",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "knock"
+   ],
+   "url": "https://towersonmainapts.com",
+   "url_from": "osm"
+  },
+  "townegateapartments": {
+   "discover_checked": "2026-12-10T00:57:50.259362+00:00",
+   "lat": 40.738413,
+   "lng": -111.895407,
+   "name": "Townegate Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "townhomesatmountainridge": {
+   "discover_checked": "2026-12-10T00:57:50.259492+00:00",
+   "lat": 40.69369,
+   "lng": -111.8835,
+   "name": "Townhomes at Mountain Ridge",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "townhousecourt": {
+   "discover_checked": "2026-12-10T00:57:50.259188+00:00",
+   "lat": 40.702239,
+   "lng": -111.886218,
+   "name": "Townhouse Court",
+   "origins": [
+    "osm"
+   ]
+  },
+  "traditionpointe": {
+   "lat": 40.738939,
+   "lng": -111.894802,
+   "name": "Tradition Pointe",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "url": "https://www.traditionpointe.com/",
+   "url_from": "osm"
+  },
+  "trailheadhousing": {
+   "discover_checked": "2026-12-10T00:57:50.259219+00:00",
+   "lat": 40.762478,
+   "lng": -111.836807,
+   "name": "Trailhead Housing",
+   "origins": [
+    "osm"
+   ]
+  },
+  "trentonapartments": {
+   "discover_checked": "2026-12-10T00:57:26.891534+00:00",
+   "lat": 40.766808,
+   "lng": -111.87527,
+   "name": "Trenton Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "trolleyplace": {
+   "discover_checked": "2026-12-10T00:57:26.891427+00:00",
+   "lat": 40.757754,
+   "lng": -111.877593,
+   "name": "Trolley Place",
+   "origins": [
+    "osm"
+   ]
+  },
+  "turnberryapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626429+00:00",
+   "last_scraped": "2026-12-10T00:58:17.284391+00:00",
+   "last_units": 0,
+   "lat": 40.67592,
+   "lng": -111.85246,
+   "name": "Turnberry Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "entrata"
+   ],
+   "url": "https://www.turnberryapts.com/",
+   "url_from": "guess"
+  },
+  "twentyones": {
+   "discover_checked": "2026-12-10T00:57:50.259405+00:00",
+   "last_scraped": "2026-12-10T00:58:16.326069+00:00",
+   "last_units": 0,
+   "lat": 40.725911,
+   "lng": -111.829815,
+   "name": "TwentyOnes",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.twentyonesapts.com/",
+   "url_from": "guess"
+  },
+  "twopinescondminiums": {
+   "discover_checked": "2026-12-10T00:57:50.259317+00:00",
+   "lat": 40.730416,
+   "lng": -111.893249,
+   "name": "Two Pines Condminiums",
+   "origins": [
+    "osm"
+   ]
+  },
+  "twotrees": {
+   "discover_checked": "2026-12-10T00:57:50.259486+00:00",
+   "lat": 40.75117,
+   "lng": -111.89633,
+   "name": "Two Trees",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "universityheightscondominiums": {
+   "lat": 40.766527,
+   "lng": -111.854439,
+   "name": "University Heights Condominiums",
+   "origins": [
+    "osm"
+   ]
+  },
+  "universityviewapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690112+00:00",
+   "lat": 40.76137,
+   "lng": -111.857238,
+   "name": "University View Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "urbanaoneleventh": {
+   "discover_checked": "2026-12-10T00:57:10.279471+00:00",
+   "lat": 40.726897,
+   "lng": -111.8598,
+   "name": "Urbana on Eleventh",
+   "origins": [
+    "osm"
+   ]
+  },
+  "urbie": {
+   "discover_checked": "2026-12-10T00:58:03.366914+00:00",
+   "lat": 40.76107,
+   "lng": -111.86373,
+   "name": "Urbie",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "urbieapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690091+00:00",
+   "lat": 40.761019,
+   "lng": -111.863738,
+   "name": "Urbie Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "valleyvillaapartments": {
+   "lat": 40.729394,
+   "lng": -111.891652,
+   "name": "Valley Villa Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "valorapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690136+00:00",
+   "lat": 40.753734,
+   "lng": -111.870312,
+   "name": "Valor Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "valorhousebldg20": {
+   "discover_checked": "2026-12-10T00:57:25.690095+00:00",
+   "lat": 40.753751,
+   "lng": -111.841513,
+   "name": "Valor House (Bldg 20)",
+   "origins": [
+    "osm"
+   ]
+  },
+  "veloontheboulevard": {
+   "discover_checked": "2026-12-10T00:57:50.626781+00:00",
+   "last_scraped": "2026-12-10T00:58:24.613985+00:00",
+   "last_units": 0,
+   "lat": 40.7601,
+   "lng": -111.87791,
+   "name": "Velo on the Boulevard",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "rentcafe"
+   ],
+   "url": "https://www.veloontheboulevard.com/",
+   "url_from": "guess"
+  },
+  "viaapartments": {
+   "discover_checked": "2026-12-10T00:57:50.626357+00:00",
+   "last_scraped": "2026-12-10T00:58:16.656155+00:00",
+   "last_units": 0,
+   "lat": 40.68852,
+   "lng": -111.89431,
+   "name": "Via Apartments",
+   "origins": [
+    "zillow"
+   ],
+   "platforms": [
+    "wordpress"
+   ],
+   "url": "https://www.viautah.com/",
+   "url_from": "guess"
+  },
+  "victoriahouseeighth": {
+   "discover_checked": "2026-12-10T00:57:26.891435+00:00",
+   "lat": 40.752446,
+   "lng": -111.871897,
+   "name": "Victoria House Eighth",
+   "origins": [
+    "osm"
+   ]
+  },
+  "victoryheights": {
+   "discover_checked": "2026-12-10T00:57:50.626792+00:00",
+   "lat": 40.76678,
+   "lng": -111.86024,
+   "name": "Victory Heights",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "villadarviapartments": {
+   "discover_checked": "2026-12-10T00:57:25.690160+00:00",
+   "lat": 40.728575,
+   "lng": -111.855678,
+   "name": "Villa Darvi Apartments",
+   "origins": [
+    "osm"
+   ]
+  },
+  "vloontheboulevard": {
+   "last_scraped": "2026-12-10T00:58:07.605162+00:00",
+   "last_units": 0,
+   "lat": 40.760105,
+   "lng": -111.877879,
+   "name": "V\u00e9lo on the Boulevard",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "rentcafe"
+   ],
+   "url": "https://www.veloontheboulevard.com/",
+   "url_from": "osm"
+  },
+  "wasatchmanor": {
+   "lat": 40.757625,
+   "lng": -111.884951,
+   "name": "Wasatch Manor",
+   "origins": [
+    "osm"
+   ]
+  },
+  "wasatchtowers": {
+   "discover_checked": "2026-12-10T00:57:25.690198+00:00",
+   "last_scraped": "2026-12-10T00:58:03.590322+00:00",
+   "last_units": 0,
+   "lat": 40.765473,
+   "lng": -111.855652,
+   "name": "Wasatch Towers",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "squarespace"
+   ],
+   "url": "https://www.wasatchtowers.com/",
+   "url_from": "guess"
+  },
+  "washingtonflats": {
+   "last_scraped": "2026-12-10T00:58:15.534767+00:00",
+   "last_units": 0,
+   "lat": 40.748443,
+   "lng": -111.898642,
+   "name": "Washington Flats",
+   "origins": [
+    "osm"
+   ],
+   "platforms": [
+    "entrata",
+    "knock",
+    "realpage",
+    "wordpress"
+   ],
+   "url": "https://washington-flats.com/",
+   "url_from": "osm"
+  },
+  "wentworth": {
+   "discover_checked": "2026-12-10T00:57:25.690140+00:00",
+   "lat": 40.700275,
+   "lng": -111.838144,
+   "name": "Wentworth",
+   "origins": [
+    "osm"
+   ]
+  },
+  "whitepines": {
+   "discover_checked": "2026-12-10T00:57:50.259525+00:00",
+   "lat": 40.69423,
+   "lng": -111.88325,
+   "name": "White Pines",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "wilmingtonflats": {
+   "discover_checked": "2026-12-10T00:57:25.690036+00:00",
+   "last_scraped": "2026-12-10T00:58:04.937692+00:00",
+   "last_units": 4,
+   "lat": 40.72363,
+   "lng": -111.856102,
+   "name": "Wilmington Flats",
+   "origins": [
+    "osm",
+    "zillow"
+   ],
+   "platforms": [
+    "realpage"
+   ],
+   "url": "https://www.wilmingtonflats.com/",
+   "url_from": "guess"
+  },
+  "woodsideatholladay": {
+   "discover_checked": "2026-12-10T00:57:50.259184+00:00",
+   "lat": 40.683009,
+   "lng": -111.842394,
+   "name": "Woodside at Holladay",
+   "origins": [
+    "osm",
+    "zillow"
+   ]
+  },
+  "woodwinds": {
+   "discover_checked": "2026-12-10T00:57:50.626558+00:00",
+   "lat": 40.71983,
+   "lng": -111.88541,
+   "name": "Woodwinds",
+   "origins": [
+    "zillow"
+   ]
+  },
+  "x15sunsetviewapartments": {
+   "discover_checked": "2026-12-10T00:58:03.366934+00:00",
+   "lat": 40.76155,
+   "lng": -111.85905,
+   "name": "X15-Sunset View Apartments",
+   "origins": [
+    "zillow"
+   ]
+  }
+ }
+}
