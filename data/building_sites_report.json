@@ -1,5 +1,5 @@
 {
- "run": "2026-12-10T15:17:25.475899+00:00",
+ "run": "2026-12-11T15:10:19.898757+00:00",
  "sites": [
   {
    "name": "Millhaus",
@@ -161,19 +161,6 @@
    ]
   },
   {
-   "name": "Joshua Tree",
-   "url": "https://www.joshuatreeapts.com/",
-   "units": 2,
-   "pages": [
-    "https://www.joshuatreeapts.com/",
-    "https://www.joshuatreeapts.com/floor-plans",
-    "https://www.joshuatreeapts.com/apartment-search"
-   ],
-   "platforms": [
-    "realpage"
-   ]
-  },
-  {
    "name": "New Broadmoor",
    "url": "https://www.thenewbroadmoor.com/",
    "units": 2,
@@ -204,19 +191,6 @@
    "pages": [
     "https://www.theharperslc.com/",
     "https://www.theharperslc.com/floorplans"
-   ],
-   "platforms": [
-    "realpage"
-   ]
-  },
-  {
-   "name": "The Joshua Tree",
-   "url": "https://www.joshuatreeapts.com/",
-   "units": 2,
-   "pages": [
-    "https://www.joshuatreeapts.com/",
-    "https://www.joshuatreeapts.com/floor-plans",
-    "https://www.joshuatreeapts.com/apartment-search"
    ],
    "platforms": [
     "realpage"
@@ -467,7 +441,7 @@
       "WebSite"
      ],
      "price_snippets": [
-      " Classic 1 1 Bedroom 1 Bathroom Schedule Tour Starting from $1,426 Schedule Tour Learn More Classic 2 2 Be",
+      " Classic 1 1 Bedroom 1 Bathroom Schedule Tour Starting from $1,433 Schedule Tour Learn More Classic 2 2 Be",
       "drooms 2 Bathrooms Schedule Tour Starting from $1,979 Schedule Tour Learn More Modern 2 2 Bed",
       "rooms 2 Bathrooms Schedule Tour Starting from $2,149 Schedule Tour Learn More Paragon 2 Plus",
       " 2 Bedrooms 2 Bathrooms Schedule Tour Starting from $3,275 Schedule Tour Learn More Classic 3 3 Be",
@@ -692,7 +666,7 @@
       "ath 616 sq. ft. $1,699.78 /mo* Only 1 left! 12 months ",
       "$1,531 Base Rent Virtual Tour View Floor Plan ",
       "A1 1 bed 1 bath 733 - 855 sq. ft. $1,508.78 - ",
-      "$1,646.78 /mo* 14 months "
+      "$1,653.78 /mo* 15 months "
      ]
     }
    ]
@@ -1237,7 +1211,6 @@
       "/js/session.js",
       "https://ai-chat-frontend.lea.ai/api/embed",
       "https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.x.x/dist/alpine.min.js",
-      "https://www.googletagmanager.com/gtag/js",
       "https://www.marketapts.com/js/schedule-widget.js",
       "https://www.marketapts.com/js/schedule.js"
      ],
@@ -1256,14 +1229,14 @@
       "SpeakableSpecification"
      ],
      "price_snippets": [
-      "OMS ALL 1 BATHROOM 2 BATHROOM MOVE IN DATE PRICE RANGE Min: $1150 Max: ",
-      "$2644 Reset Filters Big Cottonwood ONE BEDROO",
-      "M, ONE BATHROOM 775 SQUARE FEET Starting from $ 1,150 SHOW - 3 Units Available UNIT #D103 ",
-      "$1150.00 October 31, 2026 APPLY View Floorpla",
-      "n UNIT #F315 $1199.00 December 31, 2026 APPLY View Floorpl",
-      "an UNIT #G115 $1329.00 December 31, 2026 APPLY View Floorpl",
-      "ood ONE BEDROOM, ONE BATHROOM 695 SQUARE FEET Starting from $ 1,529 SHOW - 2 Units Available UNIT #E310 ",
-      "$1529.00 January 31, 2027 APPLY View Floorpla"
+      "OMS ALL 1 BATHROOM 2 BATHROOM MOVE IN DATE PRICE RANGE Min: $1210 Max: ",
+      "$1725 Reset Filters Big Cottonwood ONE BEDROO",
+      "M, ONE BATHROOM 775 SQUARE FEET Starting from $ 1,330 SHOW - 3 Units Available UNIT #D103 ",
+      "$1330.00 October 31, 2026 APPLY View Floorpla",
+      "n UNIT #F315 $1280.00 December 31, 2026 APPLY View Floorpl",
+      "an UNIT #G115 $1350.00 December 31, 2026 APPLY View Floorpl",
+      "ood ONE BEDROOM, ONE BATHROOM 695 SQUARE FEET Starting from $ 1,210 SHOW - 3 Units Available UNIT #E104 ",
+      "$1210.00 December 10, 2026 APPLY View Floorpl"
      ]
     }
    ]
@@ -1550,7 +1523,7 @@
      "iframes": [],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-ae45a4e8a2be466d-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-db091fc1a0a6806b-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "https://assets.calendly.com/assets/external/widget.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/\u2026/website.components.button.visitor.js",
@@ -1653,7 +1626,7 @@
      ],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-ae45a4e8a2be466d-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-db091fc1a0a6806b-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "//use.typekit.net/ik/\u2026.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/\u2026/website.components.button.visitor.js",
@@ -2063,6 +2036,56 @@
    ]
   },
   {
+   "name": "Joshua Tree",
+   "url": "https://www.joshuatreeapts.com/",
+   "units": 0,
+   "pages": [
+    "https://www.joshuatreeapts.com/",
+    "https://www.joshuatreeapts.com/floor-plans",
+    "https://www.joshuatreeapts.com/models"
+   ],
+   "platforms": [
+    "entrata",
+    "realpage",
+    "rentcafe"
+   ],
+   "clues": [
+    {
+     "url": "https://www.joshuatreeapts.com/",
+     "iframes": [],
+     "scripts": [],
+     "jsonld_types": [
+      "ApartmentComplex",
+      "OpeningHoursSpecification",
+      "PostalAddress"
+     ],
+     "price_snippets": []
+    },
+    {
+     "url": "https://www.joshuatreeapts.com/floor-plans",
+     "iframes": [],
+     "scripts": [],
+     "jsonld_types": [
+      "ApartmentComplex",
+      "OpeningHoursSpecification",
+      "PostalAddress"
+     ],
+     "price_snippets": []
+    },
+    {
+     "url": "https://www.joshuatreeapts.com/models",
+     "iframes": [],
+     "scripts": [],
+     "jsonld_types": [
+      "ApartmentComplex",
+      "OpeningHoursSpecification",
+      "PostalAddress"
+     ],
+     "price_snippets": []
+    }
+   ]
+  },
+  {
    "name": "Liberty BLVD",
    "url": "https://www.libertyblvd.com/",
    "units": 0,
@@ -2443,8 +2466,8 @@
      "scripts": [
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/6994/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6994/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [
       "WebSite"
@@ -2460,8 +2483,8 @@
      "scripts": [
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/6994/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6994/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -2598,14 +2621,14 @@
       "Place"
      ],
      "price_snippets": [
-      "ft. Contact Us View Floor Plan S3 Studio 1 bath 534 sq. ft. $1,319.50 /mo* Only 1 left! ",
-      "$1,199 Base Rent View Floor Plan S4 Studio 1 b",
       "ft. Contact Us View Floor Plan S5 Studio 1 bath 556 sq. ft. $1,319.50 /mo* Only 1 left! ",
       "$1,199 Base Rent View Floor Plan S6 Studio 1 b",
       "ft. Contact Us View Floor Plan A01 1 bed 1 bath 640 sq. ft. $1,620.50 /mo* Only 1 left! ",
       "$1,500 Base Rent View Floor Plan A02 1 bed 1 b",
       "ft. Contact Us View Floor Plan A03 1 bed 1 bath 696 sq. ft. $1,620.50 /mo* Only 1 left! ",
-      "$1,500 Base Rent View Floor Plan A04 1 bed 1 b"
+      "$1,500 Base Rent View Floor Plan A04 1 bed 1 b",
+      "ft. Contact Us View Floor Plan A08 1 bed 1 bath 782 sq. ft. $1,620.50 /mo* Only 1 left! ",
+      "$1,500 Base Rent View Floor Plan A09 1 bed 1 b"
      ]
     },
     {
@@ -2637,14 +2660,14 @@
       "Place"
      ],
      "price_snippets": [
-      "ft. Contact Us View Floor Plan S3 Studio 1 bath 534 sq. ft. $1,319.50 /mo* Only 1 left! ",
-      "$1,199 Base Rent View Floor Plan S4 Studio 1 b",
       "ft. Contact Us View Floor Plan S5 Studio 1 bath 556 sq. ft. $1,319.50 /mo* Only 1 left! ",
       "$1,199 Base Rent View Floor Plan S6 Studio 1 b",
       "ft. Contact Us View Floor Plan A01 1 bed 1 bath 640 sq. ft. $1,620.50 /mo* Only 1 left! ",
       "$1,500 Base Rent View Floor Plan A02 1 bed 1 b",
       "ft. Contact Us View Floor Plan A03 1 bed 1 bath 696 sq. ft. $1,620.50 /mo* Only 1 left! ",
-      "$1,500 Base Rent View Floor Plan A04 1 bed 1 b"
+      "$1,500 Base Rent View Floor Plan A04 1 bed 1 b",
+      "ft. Contact Us View Floor Plan A08 1 bed 1 bath 782 sq. ft. $1,620.50 /mo* Only 1 left! ",
+      "$1,500 Base Rent View Floor Plan A09 1 bed 1 b"
      ]
     }
    ]
@@ -2719,8 +2742,82 @@
    "name": "SUR17 Townhomes",
    "url": "https://www.gosur17.com/",
    "units": 0,
-   "pages": [],
-   "error": "unreachable"
+   "pages": [
+    "https://www.gosur17.com/",
+    "https://www.gosur17.com/floor-plans",
+    "https://www.gosur17.com/floor-plans",
+    "https://www.gosur17.com/propsync-floorplans/este",
+    "https://www.gosur17.com/propsync-floorplans/este-with-rooftop"
+   ],
+   "platforms": [
+    "entrata"
+   ],
+   "clues": [
+    {
+     "url": "https://www.gosur17.com/",
+     "iframes": [],
+     "scripts": [
+      "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+      "https://cdn.jsdelivr.net/gh/rfmarcelino/propsync@master/dist/propsync.js",
+      "https://cdn.prod.website-files.com/6afb8666c65b7291bd7c0384/js/sur17.5a2f889d.50ecca89ee85c1fd.js",
+      "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+      "https://www.googletagmanager.com/gtm.js"
+     ],
+     "jsonld_types": [],
+     "price_snippets": [
+      "Soon 2 Bedroom \u2022 2.5 Bathroom 1502 - 1502 Sq Ft Starting at $ 2399 - ",
+      "$ 2399 View Details Available Call For Details",
+      "Soon 2 Bedroom \u2022 2.5 Bathroom 1502 - 1502 Sq Ft Starting at $ 2699 - ",
+      "$ 2699 View Details Available Call For Details",
+      "Soon 2 Bedroom \u2022 1.5 Bathroom 1407 - 1407 Sq Ft Starting at $ 1999 - ",
+      "$ 1999 View Details Designed for You Townhome "
+     ]
+    },
+    {
+     "url": "https://www.gosur17.com/floor-plans",
+     "iframes": [],
+     "scripts": [
+      "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+      "https://cdn.jsdelivr.net/gh/rfmarcelino/propsync@master/dist/propsync.js",
+      "https://cdn.prod.website-files.com/6afb8666c65b7291bd7c0384/js/sur17.62a5c05a.c9507b8c67e0adb8.js",
+      "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+      "https://www.googletagmanager.com/gtm.js"
+     ],
+     "jsonld_types": [],
+     "price_snippets": [
+      "Soon 2 Bedroom \u2022 2.5 Bathroom 1502 - 1502 Sq Ft Starting at $ 2399 - ",
+      "$ 2399 View Details Available Call For Details",
+      "Soon 2 Bedroom \u2022 1.5 Bathroom 1407 - 1407 Sq Ft Starting at $ 1999 - ",
+      "$ 1999 View Details Available Call For Details",
+      "Soon 2 Bedroom \u2022 2.5 Bathroom 1502 - 1502 Sq Ft Starting at $ 2699 - ",
+      "$ 2699 View Details Available Call For Details",
+      "Soon 2 Bedroom \u2022 1.5 Bathroom 1407 - 1407 Sq Ft Starting at $ 2399 - ",
+      "$ 2399 View Details Thoughtfully Designed Town"
+     ]
+    },
+    {
+     "url": "https://www.gosur17.com/floor-plans",
+     "iframes": [],
+     "scripts": [
+      "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+      "https://cdn.jsdelivr.net/gh/rfmarcelino/propsync@master/dist/propsync.js",
+      "https://cdn.prod.website-files.com/6afb8666c65b7291bd7c0384/js/sur17.62a5c05a.c9507b8c67e0adb8.js",
+      "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+      "https://www.googletagmanager.com/gtm.js"
+     ],
+     "jsonld_types": [],
+     "price_snippets": [
+      "Soon 2 Bedroom \u2022 2.5 Bathroom 1502 - 1502 Sq Ft Starting at $ 2399 - ",
+      "$ 2399 View Details Available Call For Details",
+      "Soon 2 Bedroom \u2022 1.5 Bathroom 1407 - 1407 Sq Ft Starting at $ 1999 - ",
+      "$ 1999 View Details Available Call For Details",
+      "Soon 2 Bedroom \u2022 2.5 Bathroom 1502 - 1502 Sq Ft Starting at $ 2699 - ",
+      "$ 2699 View Details Available Call For Details",
+      "Soon 2 Bedroom \u2022 1.5 Bathroom 1407 - 1407 Sq Ft Starting at $ 2399 - ",
+      "$ 2399 View Details Thoughtfully Designed Town"
+     ]
+    }
+   ]
   },
   {
    "name": "Salt Flats Living",
@@ -2900,7 +2997,9 @@
       "QuantitativeValue",
       "ReserveAction"
      ],
-     "price_snippets": []
+     "price_snippets": [
+      "y community! See representative for more details. Get Up to $3,798 in Move-In Deals + More Incentives! Fin"
+     ]
     },
     {
      "url": "https://sloanesaltlake.com/floorplans/",
@@ -3287,11 +3386,11 @@
      "url": "https://www.theacadiaapts.com/",
      "iframes": [],
      "scripts": [
-      "/hwj36ctlrx-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
+      "/qzn74mdkpb-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/6994/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6994/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -3303,8 +3402,8 @@
       "/qzn74mdkpb-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/6994/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6994/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -3555,14 +3654,14 @@
       "PostalAddress"
      ],
      "price_snippets": [
-      "t Us View Floorplan 1 Bed - 1 Bath 1 bed 1 bath 626 sq. ft. $1,686.78 - ",
-      "$1,829.78 /mo* 11 months ",
-      "$1,508 - ",
-      "$1,651 Base Rent * Total Monthly Leasing Price",
-      " View Floorplan 2 Bed - 2 Bath 2 bed 2 bath 942 sq. ft. $2,227.78 - ",
-      "$2,428.78 /mo* Only 3 left! 12 months ",
-      "$2,049 - ",
-      "$2,250 Base Rent * Total Monthly Leasing Price"
+      "t Us View Floorplan 1 Bed - 1 Bath 1 bed 1 bath 626 sq. ft. $1,644.78 - ",
+      "$1,783.78 /mo* 11 months ",
+      "$1,466 - ",
+      "$1,605 Base Rent * Total Monthly Leasing Price",
+      " View Floorplan 2 Bed - 2 Bath 2 bed 2 bath 942 sq. ft. $2,167.78 - ",
+      "$2,362.78 /mo* Only 3 left! 12 months ",
+      "$1,989 - ",
+      "$2,184 Base Rent * Total Monthly Leasing Price"
      ]
     }
    ]
@@ -3655,6 +3754,56 @@
       "oday See Available Units Verve $1813 /mo 1 Bed | 1 Bath | 656 SF Available T",
       "oday See Available Units Moxie $1565 /mo 1 Bed | 1 Bath | 672 SF Available T"
      ]
+    }
+   ]
+  },
+  {
+   "name": "The Joshua Tree",
+   "url": "https://www.joshuatreeapts.com/",
+   "units": 0,
+   "pages": [
+    "https://www.joshuatreeapts.com/",
+    "https://www.joshuatreeapts.com/floor-plans",
+    "https://www.joshuatreeapts.com/models"
+   ],
+   "platforms": [
+    "entrata",
+    "realpage",
+    "rentcafe"
+   ],
+   "clues": [
+    {
+     "url": "https://www.joshuatreeapts.com/",
+     "iframes": [],
+     "scripts": [],
+     "jsonld_types": [
+      "ApartmentComplex",
+      "OpeningHoursSpecification",
+      "PostalAddress"
+     ],
+     "price_snippets": []
+    },
+    {
+     "url": "https://www.joshuatreeapts.com/floor-plans",
+     "iframes": [],
+     "scripts": [],
+     "jsonld_types": [
+      "ApartmentComplex",
+      "OpeningHoursSpecification",
+      "PostalAddress"
+     ],
+     "price_snippets": []
+    },
+    {
+     "url": "https://www.joshuatreeapts.com/models",
+     "iframes": [],
+     "scripts": [],
+     "jsonld_types": [
+      "ApartmentComplex",
+      "OpeningHoursSpecification",
+      "PostalAddress"
+     ],
+     "price_snippets": []
     }
    ]
   },
@@ -4935,7 +5084,7 @@
       "a Tour View on map Schedule a Tour | apply # 436 $1,305 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 119 $1,315 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 409 $1,344 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 519 $1,391 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 519 $1,384 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 411 $1,402 12/12/26 12/12/26 apply Schedule a Tour"
      ]
     }
