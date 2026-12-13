@@ -1,5 +1,5 @@
 {
- "run": "2026-12-12T14:50:10.822490+00:00",
+ "run": "2026-12-13T14:46:46.025140+00:00",
  "sites": [
   {
    "name": "Millhaus",
@@ -4920,8 +4920,8 @@
      ],
      "jsonld_types": [],
      "price_snippets": [
-      "le Studio A 0 Bedroom 1 Bathroom 349 - 371 SqFt Starting at $ 1316 - ",
-      "$ 1399 This is some text inside of a div block",
+      "le Studio A 0 Bedroom 1 Bathroom 349 - 349 SqFt Starting at $ 1316 - ",
+      "$ 1386 This is some text inside of a div block",
       "le Studio B 0 Bedroom 1 Bathroom 330 - 330 SqFt Starting at $ 1215 - ",
       "$ 1299 This is some text inside of a div block"
      ]
@@ -4941,8 +4941,8 @@
      ],
      "jsonld_types": [],
      "price_snippets": [
-      "le Studio A 0 Bedroom 1 Bathroom 349 - 371 SqFt Starting at $ 1316 - ",
-      "$ 1399 This is some text inside of a div block",
+      "le Studio A 0 Bedroom 1 Bathroom 349 - 349 SqFt Starting at $ 1316 - ",
+      "$ 1386 This is some text inside of a div block",
       "le Studio B 0 Bedroom 1 Bathroom 330 - 330 SqFt Starting at $ 1215 - ",
       "$ 1299 This is some text inside of a div block",
       "le Studio C 0 Bedroom 1 Bathroom 349 - 349 SqFt Starting at $ 1351 - ",
@@ -4963,7 +4963,7 @@
      "jsonld_types": [],
      "price_snippets": [
       "our Make a Payment Back to Floor Plans Studio A Starting at $ 1316 - ",
-      "$ 1399 0 Bed 1 Bath 349 - 371 Square Feet Chec"
+      "$ 1386 0 Bed 1 Bath 349 - 349 Square Feet Chec"
      ]
     }
    ]
@@ -5000,8 +5000,8 @@
      ],
      "jsonld_types": [],
      "price_snippets": [
-      "le Studio A 0 Bedroom 1 Bathroom 349 - 371 SqFt Starting at $ 1316 - ",
-      "$ 1399 This is some text inside of a div block",
+      "le Studio A 0 Bedroom 1 Bathroom 349 - 349 SqFt Starting at $ 1316 - ",
+      "$ 1386 This is some text inside of a div block",
       "le Studio B 0 Bedroom 1 Bathroom 330 - 330 SqFt Starting at $ 1215 - ",
       "$ 1299 This is some text inside of a div block"
      ]
@@ -5021,8 +5021,8 @@
      ],
      "jsonld_types": [],
      "price_snippets": [
-      "le Studio A 0 Bedroom 1 Bathroom 349 - 371 SqFt Starting at $ 1316 - ",
-      "$ 1399 This is some text inside of a div block",
+      "le Studio A 0 Bedroom 1 Bathroom 349 - 349 SqFt Starting at $ 1316 - ",
+      "$ 1386 This is some text inside of a div block",
       "le Studio B 0 Bedroom 1 Bathroom 330 - 330 SqFt Starting at $ 1215 - ",
       "$ 1299 This is some text inside of a div block",
       "le Studio C 0 Bedroom 1 Bathroom 349 - 349 SqFt Starting at $ 1351 - ",
@@ -5043,7 +5043,7 @@
      "jsonld_types": [],
      "price_snippets": [
       "our Make a Payment Back to Floor Plans Studio A Starting at $ 1316 - ",
-      "$ 1399 0 Bed 1 Bath 349 - 371 Square Feet Chec"
+      "$ 1386 0 Bed 1 Bath 349 - 349 Square Feet Chec"
      ]
     }
    ]
@@ -5103,7 +5103,7 @@
       "a Tour View on map Schedule a Tour | apply # 436 $1,305 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 119 $1,315 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 409 $1,344 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 519 $1,378 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 519 $1,371 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 411 $1,402 Available Available Now apply Schedule "
      ]
     }
