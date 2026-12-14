@@ -1,5 +1,5 @@
 {
- "run": "2026-12-13T14:46:46.025140+00:00",
+ "run": "2026-12-14T15:23:39.884615+00:00",
  "sites": [
   {
    "name": "Millhaus",
@@ -520,10 +520,12 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-CyOBStF0.js"
+      "/assets/index-Q_ez9gtR.js"
      ],
      "jsonld_types": [
+      "Answer",
       "BreadcrumbList",
+      "FAQPage",
       "FloorPlan",
       "GeoCoordinates",
       "ListItem",
@@ -532,6 +534,7 @@
       "Organization",
       "PostalAddress",
       "QuantitativeValue",
+      "Question",
       "WebPage",
       "WebSite"
      ],
@@ -543,7 +546,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-CyOBStF0.js"
+      "/assets/index-Q_ez9gtR.js"
      ],
      "jsonld_types": [
       "BreadcrumbList",
@@ -568,7 +571,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-CyOBStF0.js"
+      "/assets/index-Q_ez9gtR.js"
      ],
      "jsonld_types": [
       "BreadcrumbList",
@@ -659,9 +662,9 @@
       "PostalAddress"
      ],
      "price_snippets": [
-      ". Virtual Tour View Floor Plan S1 Studio 1 bath 481 sq. ft. $1,541.78 - ",
+      ". Virtual Tour View Floor Plan S1 Studio 1 bath 481 sq. ft. $1,537.78 - ",
       "$1,584.78 /mo* 13 months ",
-      "$1,373 - ",
+      "$1,369 - ",
       "$1,416 Base Rent View Floor Plan S2 Studio 1 b",
       "ath 616 sq. ft. $1,699.78 /mo* Only 1 left! 12 months ",
       "$1,531 Base Rent Virtual Tour View Floor Plan ",
@@ -1443,70 +1446,8 @@
    "name": "Haven on Highland",
    "url": "https://www.havenonhighland.com",
    "units": 0,
-   "pages": [
-    "https://www.havenonhighland.com/",
-    "https://www.havenonhighland.com/floor-plans",
-    "https://www.havenonhighland.com/floor-plans?bedroom=two",
-    "https://www.havenonhighland.com/floor-plans?bedroom=three"
-   ],
-   "platforms": [
-    "entrata",
-    "rentcafe"
-   ],
-   "clues": [
-    {
-     "url": "https://www.havenonhighland.com/",
-     "iframes": [],
-     "scripts": [
-      "/dnc17plhbz-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
-      "https://app.repli360.com/admin/rrac-website-script/\u2026",
-      "https://cdn.userway.org/widget.js",
-      "https://leads.multihub.io/leadcapture.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/\u2026.min.js",
-      "https://use.fontawesome.com/ea1f8a8a29.js"
-     ],
-     "jsonld_types": [
-      "GeoCoordinates",
-      "OpeningHoursSpecification",
-      "WebSite"
-     ],
-     "price_snippets": []
-    },
-    {
-     "url": "https://www.havenonhighland.com/floor-plans",
-     "iframes": [],
-     "scripts": [
-      "/rvt89kxmgp-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
-      "https://app.repli360.com/admin/rrac-website-script/\u2026",
-      "https://cdn.userway.org/widget.js",
-      "https://leads.multihub.io/leadcapture.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/\u2026.min.js",
-      "https://use.fontawesome.com/ea1f8a8a29.js"
-     ],
-     "jsonld_types": [],
-     "price_snippets": []
-    },
-    {
-     "url": "https://www.havenonhighland.com/floor-plans",
-     "iframes": [],
-     "scripts": [
-      "/rvt89kxmgp-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
-      "https://app.repli360.com/admin/rrac-website-script/\u2026",
-      "https://cdn.userway.org/widget.js",
-      "https://leads.multihub.io/leadcapture.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/\u2026.min.js",
-      "https://use.fontawesome.com/ea1f8a8a29.js"
-     ],
-     "jsonld_types": [],
-     "price_snippets": []
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "Indigo Apartments",
@@ -1559,54 +1500,8 @@
    "name": "Irving Heights Apartments",
    "url": "https://www.myurbanhive.com/",
    "units": 0,
-   "pages": [
-    "https://www.myurbanhive.com/",
-    "https://www.myurbanhive.com/blue-mason-apartments",
-    "https://www.myurbanhive.com/vacancies"
-   ],
-   "platforms": [
-    "appfolio"
-   ],
-   "clues": [
-    {
-     "url": "https://www.myurbanhive.com/",
-     "iframes": [],
-     "scripts": [
-      "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [
-      "WebSite"
-     ],
-     "price_snippets": []
-    },
-    {
-     "url": "https://www.myurbanhive.com/blue-mason-apartments",
-     "iframes": [],
-     "scripts": [
-      "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [],
-     "price_snippets": []
-    },
-    {
-     "url": "https://www.myurbanhive.com/vacancies",
-     "iframes": [],
-     "scripts": [
-      "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [],
-     "price_snippets": []
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "Ivory University House",
@@ -2378,29 +2273,11 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "https://cdn.rawgit.com/muicss/loadjs/3.5.5/dist/loadjs.min.js",
       "https://code.jquery.com/jquery-3.7.1.min.js",
       "https://integrations.funnelleasing.com/dni/v1/dni.js",
       "https://integrations.funnelleasing.com/gen-ai-chatbot/v1/funnel-gen-ai-chat.js",
       "https://integrations.nestio.com/contact-widget/v1/integration.js",
-      "https://www.google.com/recaptcha/api.js",
-      "https://www.parkvueslc.com/wp-content/plugins/contact-form-7/modules/recaptcha/index.js",
-      "https://www.parkvueslc.com/wp-content/plugins/mmc-gallery/public/dist/scripts/\u2026.js",
-      "https://www.parkvueslc.com/wp-content/plugins/mmc-location-map/public/dist/scripts/\u2026.js",
-      "https://www.parkvueslc.com/wp-content/plugins/mmc-specials/public/dist/scripts/\u2026.js",
-      "https://www.parkvueslc.com/wp-content/plugins/module5/assets/fpajax.js",
-      "https://www.parkvueslc.com/wp-content/plugins/module5/assets/module5.js",
-      "https://www.parkvueslc.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/main.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/mmc/sliders.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/slick.min.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/wow-init.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/wow.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/dist/scripts/jquery.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/dist/scripts/main.js",
-      "https://www.parkvueslc.com/wp-includes/js/backbone.min.js",
-      "https://www.parkvueslc.com/wp-includes/js/dist/vendor/wp-polyfill.min.js",
-      "https://www.parkvueslc.com/wp-includes/js/underscore.min.js"
+      "https://www.parkvueslc.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"
      ],
      "jsonld_types": [
       "BreadcrumbList",
@@ -2471,102 +2348,15 @@
    "name": "Parkview Lofts",
    "url": "https://www.liveparkviewlofts.com/",
    "units": 0,
-   "pages": [
-    "https://www.liveparkviewlofts.com/",
-    "https://www.liveparkviewlofts.com/availability"
-   ],
-   "platforms": [
-    "appfolio"
-   ],
-   "clues": [
-    {
-     "url": "https://www.liveparkviewlofts.com/",
-     "iframes": [],
-     "scripts": [
-      "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [
-      "WebSite"
-     ],
-     "price_snippets": [
-      "995 - $1795 Welcome to Parkview Lofts, where contem",
-      "995 - $1795 SECURITY DEPOSIT: "
-     ]
-    },
-    {
-     "url": "https://www.liveparkviewlofts.com/availability",
-     "iframes": [],
-     "scripts": [
-      "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [],
-     "price_snippets": []
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "Preston Hollow",
    "url": "https://www.prestonhollowapts.com/",
    "units": 0,
-   "pages": [
-    "https://www.prestonhollowapts.com/",
-    "https://www.prestonhollowapts.com/floor-plans"
-   ],
-   "platforms": [
-    "entrata"
-   ],
-   "clues": [
-    {
-     "url": "https://www.prestonhollowapts.com/",
-     "iframes": [],
-     "scripts": [
-      "/hwj36ctlrx-745f8e01/o7XAIPLQoTFWtgCEKwDtl1nCF5I",
-      "https://ai-chat-frontend.lea.ai/api/embed",
-      "https://app.repli360.com/public/admin/rrac-website-script/\u2026",
-      "https://leads.multihub.io/leadcapture.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [
-      "AggregateRating",
-      "GeoCoordinates",
-      "LocationFeatureSpecification",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "Rating",
-      "Review",
-      "WebSite"
-     ],
-     "price_snippets": []
-    },
-    {
-     "url": "https://www.prestonhollowapts.com/floor-plans",
-     "iframes": [],
-     "scripts": [
-      "/qzn74mdkpb-745f8e01/o7XAIPLQoTFWtgCEKwDtl1nCF5I",
-      "https://ai-chat-frontend.lea.ai/api/embed",
-      "https://app.repli360.com/public/admin/rrac-website-script/\u2026",
-      "https://leads.multihub.io/leadcapture.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [
-      "GeoCoordinates",
-      "OpeningHoursSpecification",
-      "PostalAddress"
-     ],
-     "price_snippets": []
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "Quattro",
@@ -3064,61 +2854,8 @@
    "name": "Strata99 Townhomes",
    "url": "https://www.strata99townhomes.com/",
    "units": 0,
-   "pages": [
-    "https://www.strata99townhomes.com/",
-    "https://www.strata99townhomes.com/floor-plans"
-   ],
-   "platforms": [
-    "entrata",
-    "rentcafe"
-   ],
-   "clues": [
-    {
-     "url": "https://www.strata99townhomes.com/",
-     "iframes": [],
-     "scripts": [
-      "/_dm/s/rt/smart/helpers.js",
-      "/_dm/s/rt/smart/popup.js",
-      "/_dm/s/rt/smart/timeRangeConditionService.js",
-      "/_dm/s/rt/smart/userVisitsConditionService.js",
-      "/hwj36ctlrx-f9776daa/1qHpcMnz63P4JtwSDbXQFabFMg",
-      "https://app.repli360.com/admin/rrac-website-script/\u2026",
-      "https://cdn.userway.org/widget.js",
-      "https://leads.multihub.io/leadcapture.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/libs/rrule/2.8.1/rrule.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [
-      "GeoCoordinates",
-      "LocationFeatureSpecification",
-      "OpeningHoursSpecification",
-      "WebSite"
-     ],
-     "price_snippets": []
-    },
-    {
-     "url": "https://www.strata99townhomes.com/floor-plans",
-     "iframes": [],
-     "scripts": [
-      "/_dm/s/rt/smart/helpers.js",
-      "/_dm/s/rt/smart/popup.js",
-      "/_dm/s/rt/smart/timeRangeConditionService.js",
-      "/_dm/s/rt/smart/userVisitsConditionService.js",
-      "/qzn74mdkpb-f9776daa/1qHpcMnz63P4JtwSDbXQFabFMg",
-      "https://app.repli360.com/admin/rrac-website-script/\u2026",
-      "https://cdn.userway.org/widget.js",
-      "https://leads.multihub.io/leadcapture.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/libs/rrule/2.8.1/rrule.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [],
-     "price_snippets": []
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "Stratton",
@@ -3393,41 +3130,8 @@
    "name": "The Acadia",
    "url": "https://www.theacadiaapts.com/",
    "units": 0,
-   "pages": [
-    "https://www.theacadiaapts.com/",
-    "https://www.theacadiaapts.com/floor-plans"
-   ],
-   "platforms": [
-    "appfolio"
-   ],
-   "clues": [
-    {
-     "url": "https://www.theacadiaapts.com/",
-     "iframes": [],
-     "scripts": [
-      "/hwj36ctlrx-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
-      "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [],
-     "price_snippets": []
-    },
-    {
-     "url": "https://www.theacadiaapts.com/floor-plans",
-     "iframes": [],
-     "scripts": [
-      "/rvt89kxmgp-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
-      "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7001/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [],
-     "price_snippets": []
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "The Bonneville Apartments",
@@ -4495,61 +4199,8 @@
    "name": "Turnberry Apartments",
    "url": "https://www.turnberryapts.com/",
    "units": 0,
-   "pages": [
-    "https://www.turnberryapts.com/",
-    "https://www.turnberryapts.com/floor-plans"
-   ],
-   "platforms": [
-    "entrata"
-   ],
-   "clues": [
-    {
-     "url": "https://www.turnberryapts.com/",
-     "iframes": [],
-     "scripts": [
-      "/rvt89kxmgp-12acda18/JeSaj7O9rtpnKhfzP7Fvd1wL1dI",
-      "https://ai-chat-frontend.lea.ai/api/embed",
-      "https://app.repli360.com/admin/rrac-website-script/\u2026",
-      "https://leads.multihub.io/leadcapture.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [
-      "AggregateRating",
-      "GeoCoordinates",
-      "LocationFeatureSpecification",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "QuantitativeValue",
-      "Rating",
-      "Review",
-      "WebSite"
-     ],
-     "price_snippets": []
-    },
-    {
-     "url": "https://www.turnberryapts.com/floor-plans",
-     "iframes": [],
-     "scripts": [
-      "/hwj36ctlrx-12acda18/JeSaj7O9rtpnKhfzP7Fvd1wL1dI",
-      "https://ai-chat-frontend.lea.ai/api/embed",
-      "https://app.repli360.com/admin/rrac-website-script/\u2026",
-      "https://leads.multihub.io/leadcapture.js",
-      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/6988/_dm/s/rt/dist/scripts/\u2026.min.js"
-     ],
-     "jsonld_types": [
-      "GeoCoordinates",
-      "OpeningHoursSpecification",
-      "PostalAddress",
-      "QuantitativeValue"
-     ],
-     "price_snippets": []
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "TwentyOnes",
@@ -5103,7 +4754,7 @@
       "a Tour View on map Schedule a Tour | apply # 436 $1,305 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 119 $1,315 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 409 $1,344 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 519 $1,371 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 519 $1,365 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 411 $1,402 Available Available Now apply Schedule "
      ]
     }
