@@ -1,5 +1,5 @@
 {
- "run": "2026-12-18T14:14:41.276942+00:00",
+ "run": "2026-12-19T14:02:55.207550+00:00",
  "sites": [
   {
    "name": "Millhaus",
@@ -428,14 +428,14 @@
       "WebSite"
      ],
      "price_snippets": [
-      " Classic 1 1 Bedroom 1 Bathroom Schedule Tour Starting from $1,408 Schedule Tour Learn More Modern 1 1 Bed",
+      "nature Studio Studio 1 Bathroom Schedule Tour Starting from $1,463 Schedule Tour Learn More Classic 1 1 Be",
+      "droom 1 Bathroom Schedule Tour Starting from $1,408 Schedule Tour Learn More Modern 1 1 Bed",
       "room 1 Bathroom Schedule Tour Starting from $1,433 Schedule Tour Learn More Classic 1 Plus",
       " 1 Bedroom 1 Bathroom Schedule Tour Starting from $1,558 Schedule Tour Learn More Classic 2 2 Be",
       "drooms 2 Bathrooms Schedule Tour Starting from $1,882 Schedule Tour Learn More Modern 2 2 Bed",
       "rooms 2 Bathrooms Schedule Tour Starting from $2,052 Schedule Tour Learn More Paragon 2 Plus",
       " 2 Bedrooms 2 Bathrooms Schedule Tour Starting from $3,160 Schedule Tour Learn More Signature 3 3 ",
-      "Bedrooms 2 Bathrooms Schedule Tour Starting from $2,950 Schedule Tour Learn More Classic 3 3 Be",
-      "drooms 2 Bathrooms Schedule Tour Starting from $2,995 Schedule Tour Learn More Avia 330 East "
+      "Bedrooms 2 Bathrooms Schedule Tour Starting from $2,950 Schedule Tour Learn More Classic 3 3 Be"
      ]
     },
     {
@@ -651,12 +651,12 @@
       "PostalAddress"
      ],
      "price_snippets": [
-      ". Virtual Tour View Floor Plan S1 Studio 1 bath 481 sq. ft. $1,541.78 - ",
-      "$1,584.78 /mo* 13 months ",
-      "$1,373 - ",
-      "$1,416 Base Rent View Floor Plan S2 Studio 1 b",
-      "ath 616 sq. ft. $1,699.78 /mo* Only 1 left! 12 months ",
-      "$1,531 Base Rent Virtual Tour View Floor Plan ",
+      ". Virtual Tour View Floor Plan S1 Studio 1 bath 481 sq. ft. $1,471.78 - ",
+      "$1,514.78 /mo* 13 months ",
+      "$1,303 - ",
+      "$1,346 Base Rent View Floor Plan S2 Studio 1 b",
+      "ath 616 sq. ft. $1,629.78 /mo* Only 1 left! 12 months ",
+      "$1,461 Base Rent Virtual Tour View Floor Plan ",
       "A1 1 bed 1 bath 733 - 855 sq. ft. $1,518.78 - ",
       "$1,640.78 /mo* 14 months "
      ]
@@ -1651,7 +1651,7 @@
      ],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-466e5ee26d658f10-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "//use.typekit.net/ik/\u2026.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.code/\u2026/website.components.code.visitor.js",
@@ -2422,7 +2422,7 @@
       "about:blank",
       "https://sightmap.com/embed/jlw0qdj9p2y",
       "about:blank",
-      "https://www.canva.com/design/DAGNYtuyM_w/qd7yh0eVcrQO71jeEhG4Sg/view"
+      "https://www.canva.com/design/DAHblEnEpQI/yTZ8YrQgMtmFFJh3R0oZ9w/view"
      ],
      "scripts": [
       "https://code.jquery.com/jquery-3.7.1.min.js",
@@ -2473,7 +2473,8 @@
    "url": "https://www.liveparkviewlofts.com/",
    "units": 0,
    "pages": [
-    "https://www.liveparkviewlofts.com/"
+    "https://www.liveparkviewlofts.com/",
+    "https://www.liveparkviewlofts.com/availability"
    ],
    "platforms": [
     "appfolio"
@@ -2485,8 +2486,8 @@
      "scripts": [
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [
       "WebSite"
@@ -2495,6 +2496,18 @@
       "995 - $1795 Welcome to Parkview Lofts, where contem",
       "995 - $1795 SECURITY DEPOSIT: "
      ]
+    },
+    {
+     "url": "https://www.liveparkviewlofts.com/availability",
+     "iframes": [],
+     "scripts": [
+      "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
+      "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
+     ],
+     "jsonld_types": [],
+     "price_snippets": []
     }
    ]
   },
@@ -2623,19 +2636,19 @@
       "ItemList",
       "ListItem",
       "LocationFeatureSpecification",
-      "MediaObject",
       "OpeningHoursSpecification",
-      "Place"
+      "Place",
+      "PostalAddress"
      ],
      "price_snippets": [
       "ft. Contact Us View Floor Plan A01 1 bed 1 bath 640 sq. ft. $1,620.50 /mo* Only 1 left! ",
       "$1,500 Base Rent View Floor Plan A02 1 bed 1 b",
       "ft. Contact Us View Floor Plan A03 1 bed 1 bath 696 sq. ft. $1,620.50 /mo* Only 1 left! ",
       "$1,500 Base Rent View Floor Plan A04 1 bed 1 b",
-      "ft. Contact Us View Floor Plan A08 1 bed 1 bath 782 sq. ft. $1,620.50 /mo* Only 1 left! ",
-      "$1,500 Base Rent View Floor Plan A09 1 bed 1 b",
       "ft. Contact Us View Floor Plan B01 2 bed 2 bath 960 sq. ft. $2,220.50 /mo* Only 3 left! ",
-      "$2,100 Base Rent View Floor Plan B02 2 bed 2 b"
+      "$2,100 Base Rent View Floor Plan B02 2 bed 2 b",
+      "ath 978 sq. ft. $2,220.50 /mo* Only 2 left! ",
+      "$2,100 Base Rent View Floor Plan B03 2 bed 2 b"
      ]
     },
     {
@@ -2662,19 +2675,19 @@
       "ItemList",
       "ListItem",
       "LocationFeatureSpecification",
-      "MediaObject",
       "OpeningHoursSpecification",
-      "Place"
+      "Place",
+      "PostalAddress"
      ],
      "price_snippets": [
       "ft. Contact Us View Floor Plan A01 1 bed 1 bath 640 sq. ft. $1,620.50 /mo* Only 1 left! ",
       "$1,500 Base Rent View Floor Plan A02 1 bed 1 b",
       "ft. Contact Us View Floor Plan A03 1 bed 1 bath 696 sq. ft. $1,620.50 /mo* Only 1 left! ",
       "$1,500 Base Rent View Floor Plan A04 1 bed 1 b",
-      "ft. Contact Us View Floor Plan A08 1 bed 1 bath 782 sq. ft. $1,620.50 /mo* Only 1 left! ",
-      "$1,500 Base Rent View Floor Plan A09 1 bed 1 b",
       "ft. Contact Us View Floor Plan B01 2 bed 2 bath 960 sq. ft. $2,220.50 /mo* Only 3 left! ",
-      "$2,100 Base Rent View Floor Plan B02 2 bed 2 b"
+      "$2,100 Base Rent View Floor Plan B02 2 bed 2 b",
+      "ath 978 sq. ft. $2,220.50 /mo* Only 2 left! ",
+      "$2,100 Base Rent View Floor Plan B03 2 bed 2 b"
      ]
     }
    ]
@@ -2917,7 +2930,9 @@
       "QuantitativeValue",
       "ReserveAction"
      ],
-     "price_snippets": []
+     "price_snippets": [
+      " more details. No Rent Until March 2027! Plus an additional $1,000 rent credit on select floor plans! Cont"
+     ]
     },
     {
      "url": "https://slatesaltlake.com/floorplans/",
@@ -2957,7 +2972,7 @@
       "ft. Starting at $1,349 Only 2 left! View Floorplan S1 Studio 1",
       " Us View Floorplan S2 Studio 1 bath 346 sq. ft. Starting at $1,129 View Floorplan S3 Studio 1 bath 366 sq.",
       " Us View Floorplan S4 Studio 1 bath 398 sq. ft. Starting at $1,184 Only 1 left! View Floorplan S5 Studio 1",
-      "t Us View Floorplan A2 1 bed 1 bath 452 sq. ft. Starting at $1,254 Only 1 left! Virtual Tour View Floorpla"
+      "t Us View Floorplan B2 2 bed 2 bath 886 sq. ft. Starting at $1,914 Only 1 left! View Floorplan B4 2 bed 2 "
      ]
     }
    ]
@@ -3266,7 +3281,7 @@
      "iframes": [],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-c5d12c892d5c919f-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/\u2026/website.components.button.visitor.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.form/\u2026/website.components.form.visitor.js",
@@ -3393,11 +3408,11 @@
      "url": "https://www.theacadiaapts.com/",
      "iframes": [],
      "scripts": [
-      "/rvt89kxmgp-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
+      "/hwj36ctlrx-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -3406,11 +3421,11 @@
      "url": "https://www.theacadiaapts.com/floor-plans",
      "iframes": [],
      "scripts": [
-      "/hwj36ctlrx-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
+      "/qzn74mdkpb-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -3661,10 +3676,10 @@
       "PostalAddress"
      ],
      "price_snippets": [
-      "t Us View Floorplan 1 Bed - 1 Bath 1 bed 1 bath 626 sq. ft. $1,627.78 - ",
-      "$1,765.78 /mo* 13 months ",
-      "$1,449 - ",
-      "$1,587 Base Rent * Total Monthly Leasing Price",
+      "t Us View Floorplan 1 Bed - 1 Bath 1 bed 1 bath 626 sq. ft. $1,587.78 - ",
+      "$1,721.78 /mo* 11 months ",
+      "$1,409 - ",
+      "$1,543 Base Rent * Total Monthly Leasing Price",
       " View Floorplan 2 Bed - 2 Bath 2 bed 2 bath 942 sq. ft. $2,204.78 - ",
       "$2,403.78 /mo* Only 3 left! 12 months ",
       "$2,026 - ",
@@ -3785,7 +3800,6 @@
      "jsonld_types": [
       "ApartmentComplex",
       "FloorPlan",
-      "LocationFeatureSpecification",
       "OpeningHoursSpecification",
       "PostalAddress",
       "QuantitativeValue"
@@ -3799,7 +3813,6 @@
      "jsonld_types": [
       "ApartmentComplex",
       "FloorPlan",
-      "LocationFeatureSpecification",
       "OpeningHoursSpecification",
       "PostalAddress",
       "QuantitativeValue"
@@ -3884,9 +3897,11 @@
       "https://www.google.com/maps"
      ],
      "scripts": [
-      "/app-7c5f1a448671359a875f.js",
+      "/app-141681dc8a1f30459ced.js",
       "/framework-628f38720eef5fdd2abe.js",
       "/\u2026.js",
+      "https://cdn.complyauto.com/cookiebanner/banner.js",
+      "https://cdn.complyauto.com/cookiebanner/banner/\u2026/blocker.js",
       "https://pageview.activengage.com/js/pageview.min.js"
      ],
      "jsonld_types": [],
@@ -4103,7 +4118,7 @@
      "iframes": [],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-466e5ee26d658f10-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "//use.typekit.net/ik/\u2026.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/\u2026/website.components.html.visitor.js",
@@ -4135,7 +4150,7 @@
      "iframes": [],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-c5d12c892d5c919f-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "//use.typekit.net/ik/\u2026.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/\u2026/website.components.button.visitor.js",
@@ -4211,9 +4226,9 @@
      "price_snippets": [
       "ured Floor Plans Audrey 1 Bed | 1 Bath | 549 SF Starting at $1,299 Lucille 2 Bed | 2 Bath | 904 SF Startin",
       "g at $1,999 Crosby 2 Bed | 2 Bath | 900 SF Starting",
-      " at $2,114 Greer 2 Bed | 1 Bath | 788 SF Starting ",
-      "at $1,799 Bette 2 Bed | 2 Bath | 904 SF Starting ",
-      "at $1,999 Frank 1 Bed | 1 Bath | 632 SF Starting ",
+      " at $2,114 Bette 2 Bed | 2 Bath | 904 SF Starting ",
+      "at $1,999 Greer 2 Bed | 1 Bath | 788 SF Starting ",
+      "at $1,799 Frank 1 Bed | 1 Bath | 632 SF Starting ",
       "at $1,499 View Floor Plans Apply Today Wrapped in"
      ]
     },
@@ -4249,14 +4264,14 @@
       "WebSite"
      ],
      "price_snippets": [
-      " Ginger Studio | 1 Bath | 416 SF Available Mon, Feb 1, 2027 $1214 /MO 1 Available Fred Studio | 1 Bath | ",
+      " Ginger Studio | 1 Bath | 416 SF Available Mon, Feb 1, 2027 $1214 /MO 1 Available Clark 1 Bed | 1 Bath | ",
+      "417 SF Available Mon, Feb 1, 2027 $1274 /MO 1 Available Fred Studio | 1 Bath | ",
       "520 SF Available Mon, Feb 1, 2027 $1249 /MO 2 Available Audrey 1 Bed | 1 Bath |",
       " 549 SF Available Today $1299 /MO 35 Available Liz 1 Bed | 1 Bath | 6",
       "30 SF Available Mon, Feb 1, 2027 $1524 /MO 1 Available Frank 1 Bed | 1 Bath | ",
       "632 SF Available Fri, Jan 1, 2027 $1499 /MO 4 Available Dean 1 Bed | 1 Bath | 6",
       "52 SF Available Today $1524 /MO 3 Available Greer 2 Bed | 1 Bath | ",
-      "788 SF Available Today $1799 /MO 5 Available Wayne 2 Bed | 2 Bath | ",
-      "808 SF Available Today $1899 /MO 1 Available Crosby 2 Bed | 2 Bath |"
+      "788 SF Available Today $1799 /MO 4 Available Wayne 2 Bed | 2 Bath | "
      ]
     },
     {
@@ -4354,9 +4369,9 @@
      "price_snippets": [
       "ured Floor Plans Audrey 1 Bed | 1 Bath | 549 SF Starting at $1,299 Lucille 2 Bed | 2 Bath | 904 SF Startin",
       "g at $1,999 Crosby 2 Bed | 2 Bath | 900 SF Starting",
-      " at $2,114 Greer 2 Bed | 1 Bath | 788 SF Starting ",
-      "at $1,799 Bette 2 Bed | 2 Bath | 904 SF Starting ",
-      "at $1,999 Frank 1 Bed | 1 Bath | 632 SF Starting ",
+      " at $2,114 Bette 2 Bed | 2 Bath | 904 SF Starting ",
+      "at $1,999 Greer 2 Bed | 1 Bath | 788 SF Starting ",
+      "at $1,799 Frank 1 Bed | 1 Bath | 632 SF Starting ",
       "at $1,499 View Floor Plans Apply Today Wrapped in"
      ]
     },
@@ -4392,14 +4407,14 @@
       "WebSite"
      ],
      "price_snippets": [
-      " Ginger Studio | 1 Bath | 416 SF Available Mon, Feb 1, 2027 $1214 /MO 1 Available Fred Studio | 1 Bath | ",
+      " Ginger Studio | 1 Bath | 416 SF Available Mon, Feb 1, 2027 $1214 /MO 1 Available Clark 1 Bed | 1 Bath | ",
+      "417 SF Available Mon, Feb 1, 2027 $1274 /MO 1 Available Fred Studio | 1 Bath | ",
       "520 SF Available Mon, Feb 1, 2027 $1249 /MO 2 Available Audrey 1 Bed | 1 Bath |",
       " 549 SF Available Today $1299 /MO 35 Available Liz 1 Bed | 1 Bath | 6",
       "30 SF Available Mon, Feb 1, 2027 $1524 /MO 1 Available Frank 1 Bed | 1 Bath | ",
       "632 SF Available Fri, Jan 1, 2027 $1499 /MO 4 Available Dean 1 Bed | 1 Bath | 6",
       "52 SF Available Today $1524 /MO 3 Available Greer 2 Bed | 1 Bath | ",
-      "788 SF Available Today $1799 /MO 5 Available Wayne 2 Bed | 2 Bath | ",
-      "808 SF Available Today $1899 /MO 1 Available Crosby 2 Bed | 2 Bath |"
+      "788 SF Available Today $1799 /MO 4 Available Wayne 2 Bed | 2 Bath | "
      ]
     },
     {
@@ -4841,7 +4856,7 @@
      "iframes": [],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-466e5ee26d658f10-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/\u2026/website.components.html.visitor.js",
       "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/scripts/site-bundle.\u2026.js"
@@ -5144,7 +5159,7 @@
       "a Tour View on map Schedule a Tour | apply # 436 $1,308 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 119 $1,318 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 409 $1,347 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 519 $1,365 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 519 $1,361 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 411 $1,405 Available Available Now apply Schedule "
      ]
     }
