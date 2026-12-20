@@ -1,5 +1,5 @@
 {
- "run": "2026-12-19T14:02:55.207550+00:00",
+ "run": "2026-12-20T14:13:37.361183+00:00",
  "sites": [
   {
    "name": "Millhaus",
@@ -1450,13 +1450,13 @@
      "url": "https://www.havenonhighland.com/",
      "iframes": [],
      "scripts": [
-      "/hwj36ctlrx-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
+      "/fyb52nqswd-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://cdn.userway.org/widget.js",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/\u2026.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js",
       "https://use.fontawesome.com/ea1f8a8a29.js"
      ],
      "jsonld_types": [
@@ -1470,13 +1470,13 @@
      "url": "https://www.havenonhighland.com/floor-plans",
      "iframes": [],
      "scripts": [
-      "/rvt89kxmgp-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
+      "/fyb52nqswd-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://cdn.userway.org/widget.js",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/\u2026.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js",
       "https://use.fontawesome.com/ea1f8a8a29.js"
      ],
      "jsonld_types": [],
@@ -1486,13 +1486,13 @@
      "url": "https://www.havenonhighland.com/floor-plans",
      "iframes": [],
      "scripts": [
-      "/rvt89kxmgp-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
+      "/fyb52nqswd-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://cdn.userway.org/widget.js",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/\u2026.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js",
       "https://use.fontawesome.com/ea1f8a8a29.js"
      ],
      "jsonld_types": [],
@@ -2892,176 +2892,15 @@
    "name": "Slate",
    "url": "https://slatesaltlake.com/",
    "units": 0,
-   "pages": [
-    "https://slatesaltlake.com/",
-    "https://slatesaltlake.com/floorplans/"
-   ],
-   "platforms": [
-    "engrain",
-    "sightmap"
-   ],
-   "clues": [
-    {
-     "url": "https://slatesaltlake.com/",
-     "iframes": [
-      "https://www.googletagmanager.com/ns.html"
-     ],
-     "scripts": [
-      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
-      "/cookie-banner/cookie-banner.js",
-      "/jonah-data-layer/jdl.js",
-      "https://slatesaltlake.com/views/site/js/dist/scripts.min.js",
-      "https://www.googletagmanager.com/gtag/js"
-     ],
-     "jsonld_types": [
-      "Action",
-      "CommunicateAction",
-      "EntryPoint",
-      "FindAction",
-      "FloorPlan",
-      "GeoCoordinates",
-      "ImageObject",
-      "LocationFeatureSpecification",
-      "OpeningHoursSpecification",
-      "Place",
-      "PostalAddress",
-      "PriceSpecification",
-      "PropertyValue",
-      "QuantitativeValue",
-      "ReserveAction"
-     ],
-     "price_snippets": [
-      " more details. No Rent Until March 2027! Plus an additional $1,000 rent credit on select floor plans! Cont"
-     ]
-    },
-    {
-     "url": "https://slatesaltlake.com/floorplans/",
-     "iframes": [
-      "https://www.googletagmanager.com/ns.html"
-     ],
-     "scripts": [
-      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
-      "/cookie-banner/cookie-banner.js",
-      "/fp-assets/js/app.js",
-      "/jonah-data-layer/jdl.js",
-      "https://slatesaltlake.com/views/site/js/dist/scripts.min.js",
-      "https://www.googletagmanager.com/gtag/js"
-     ],
-     "jsonld_types": [
-      "Apartment",
-      "CollectionPage",
-      "CommunicateAction",
-      "EntryPoint",
-      "FindAction",
-      "FloorPlan",
-      "GeoCoordinates",
-      "ImageObject",
-      "ItemList",
-      "ListItem",
-      "LocationFeatureSpecification",
-      "MediaObject",
-      "OpeningHoursSpecification",
-      "Place",
-      "PostalAddress"
-     ],
-     "price_snippets": [
-      "Tour View Floorplan A4 1 bed 1 bath 463 sq. ft. Starting at $1,269 View Floorplan A6 1 bed 1 bath 476 sq. ",
-      "ft. Starting at $1,344 Only 3 left! View Floorplan A12 1 bed 1",
-      " bath 786 sq. ft. Starting at $1,840 Only 1 left! View Floorplan B3 2 bed 2 ",
-      "Tour View Floorplan A3 1 bed 1 bath 456 sq. ft. Starting at $1,314 View Floorplan A5 1 bed 1 bath 467 sq. ",
-      "ft. Starting at $1,349 Only 2 left! View Floorplan S1 Studio 1",
-      " Us View Floorplan S2 Studio 1 bath 346 sq. ft. Starting at $1,129 View Floorplan S3 Studio 1 bath 366 sq.",
-      " Us View Floorplan S4 Studio 1 bath 398 sq. ft. Starting at $1,184 Only 1 left! View Floorplan S5 Studio 1",
-      "t Us View Floorplan B2 2 bed 2 bath 886 sq. ft. Starting at $1,914 Only 1 left! View Floorplan B4 2 bed 2 "
-     ]
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "Sloane",
    "url": "https://sloanesaltlake.com/",
    "units": 0,
-   "pages": [
-    "https://sloanesaltlake.com/",
-    "https://sloanesaltlake.com/floorplans/"
-   ],
-   "platforms": [
-    "engrain",
-    "sightmap"
-   ],
-   "clues": [
-    {
-     "url": "https://sloanesaltlake.com/",
-     "iframes": [
-      "https://www.googletagmanager.com/ns.html"
-     ],
-     "scripts": [
-      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
-      "/cookie-banner/cookie-banner.js",
-      "/jonah-data-layer/jdl.js",
-      "https://sloanesaltlake.com/views/site/js/dist/scripts.min.js",
-      "https://www.googletagmanager.com/gtag/js"
-     ],
-     "jsonld_types": [
-      "Action",
-      "CommunicateAction",
-      "EntryPoint",
-      "FindAction",
-      "FloorPlan",
-      "GeoCoordinates",
-      "ImageObject",
-      "LocationFeatureSpecification",
-      "OpeningHoursSpecification",
-      "Place",
-      "PostalAddress",
-      "PriceSpecification",
-      "PropertyValue",
-      "QuantitativeValue",
-      "ReserveAction"
-     ],
-     "price_snippets": [
-      "y community! See representative for more details. Get Up to $3,798 in Move-In Deals + More Incentives! Fin"
-     ]
-    },
-    {
-     "url": "https://sloanesaltlake.com/floorplans/",
-     "iframes": [
-      "https://www.googletagmanager.com/ns.html"
-     ],
-     "scripts": [
-      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
-      "/cookie-banner/cookie-banner.js",
-      "/fp-assets/js/app.js",
-      "/jonah-data-layer/jdl.js",
-      "https://sloanesaltlake.com/views/site/js/dist/scripts.min.js",
-      "https://www.googletagmanager.com/gtag/js"
-     ],
-     "jsonld_types": [
-      "Apartment",
-      "CollectionPage",
-      "CommunicateAction",
-      "EntryPoint",
-      "FindAction",
-      "FloorPlan",
-      "GeoCoordinates",
-      "ImageObject",
-      "ItemList",
-      "ListItem",
-      "LocationFeatureSpecification",
-      "MediaObject",
-      "OpeningHoursSpecification",
-      "Place",
-      "PostalAddress"
-     ],
-     "price_snippets": [
-      "act Us View Floorplan A4 1 bed 1 bath 652 sq. ft. Base Rent $1,625 Only 1 left! View Floorplan B1 2 bed 2 ",
-      "bath 896 sq. ft. Base Rent $1,899 Only 1 left! Virtual Tour View Floorpla",
-      "n A2 1 bed 1 bath 489 sq. ft. Base Rent $1,314 Only 1 left! Virtual Tour View Floorpla",
-      "n A3 1 bed 1 bath 527 sq. ft. Base Rent $1,314 Only 3 left! View Floorplan S2 Studio 1",
-      " bath 493 sq. ft. Base Rent $1,114 Only 1 left! View Floorplan S3 Studio 1"
-     ]
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "Strata99 Townhomes",
@@ -3800,6 +3639,7 @@
      "jsonld_types": [
       "ApartmentComplex",
       "FloorPlan",
+      "LocationFeatureSpecification",
       "OpeningHoursSpecification",
       "PostalAddress",
       "QuantitativeValue"
@@ -3813,6 +3653,7 @@
      "jsonld_types": [
       "ApartmentComplex",
       "FloorPlan",
+      "LocationFeatureSpecification",
       "OpeningHoursSpecification",
       "PostalAddress",
       "QuantitativeValue"
