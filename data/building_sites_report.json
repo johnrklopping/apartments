@@ -1,5 +1,5 @@
 {
- "run": "2026-12-21T14:26:20.691143+00:00",
+ "run": "2026-12-22T14:23:49.877167+00:00",
  "sites": [
   {
    "name": "Millhaus",
@@ -62,6 +62,19 @@
    ]
   },
   {
+   "name": "The Olive",
+   "url": "https://www.theoliveslc.com/",
+   "units": 6,
+   "pages": [
+    "https://www.theoliveslc.com/",
+    "https://www.theoliveslc.com/salt-lake-city-ut/floorplans",
+    "https://www.theoliveslc.com/salt-lake-city-ut/floorplans"
+   ],
+   "platforms": [
+    "realpage"
+   ]
+  },
+  {
    "name": "Wilmington Flats",
    "url": "https://www.wilmingtonflats.com/",
    "units": 5,
@@ -81,19 +94,6 @@
     "https://www.thecharlislc.com/",
     "https://www.thecharlislc.com/salt-lake-city-ut/floorplans",
     "https://www.thecharlislc.com/salt-lake-city-ut/floorplans"
-   ],
-   "platforms": [
-    "realpage"
-   ]
-  },
-  {
-   "name": "The Olive",
-   "url": "https://www.theoliveslc.com/",
-   "units": 4,
-   "pages": [
-    "https://www.theoliveslc.com/",
-    "https://www.theoliveslc.com/salt-lake-city-ut/floorplans",
-    "https://www.theoliveslc.com/salt-lake-city-ut/floorplans"
    ],
    "platforms": [
     "realpage"
@@ -428,7 +428,7 @@
       "WebSite"
      ],
      "price_snippets": [
-      "nature Studio Studio 1 Bathroom Schedule Tour Starting from $1,463 Schedule Tour Learn More Classic 1 1 Be",
+      "nature Studio Studio 1 Bathroom Schedule Tour Starting from $1,297 Schedule Tour Learn More Classic 1 1 Be",
       "droom 1 Bathroom Schedule Tour Starting from $1,408 Schedule Tour Learn More Modern 1 1 Bed",
       "room 1 Bathroom Schedule Tour Starting from $1,433 Schedule Tour Learn More Classic 1 Plus",
       " 1 Bedroom 1 Bathroom Schedule Tour Starting from $1,558 Schedule Tour Learn More Classic 2 2 Be",
@@ -667,78 +667,8 @@
    "name": "Bookbinder",
    "url": "https://bookbinderslc.com/",
    "units": 0,
-   "pages": [
-    "https://bookbinderslc.com/",
-    "https://bookbinderslc.com/floor-plans/"
-   ],
-   "platforms": [
-    "knock",
-    "realpage",
-    "wordpress"
-   ],
-   "clues": [
-    {
-     "url": "https://bookbinderslc.com/",
-     "iframes": [
-      "https://www.google.com/maps/d/embed"
-     ],
-     "scripts": [
-      " https://www.googletagmanager.com/gtag/js",
-      "//www.googletagmanager.com/gtag/js",
-      "https://bookbinderslc.com/wp-content/plugins/accessibility-plugin-onetap-pro/assets/js/hotkeys.js",
-      "https://bookbinderslc.com/wp-content/plugins/divi-social-plus/scripts/frontend-bundle.min.js",
-      "https://bookbinderslc.com/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.min.js",
-      "https://bookbinderslc.com/wp-content/plugins/popups-for-divi/scripts/front.min.js",
-      "https://bookbinderslc.com/wp-content/plugins/popups-for-divi/scripts/ie-compat.min.js",
-      "https://bookbinderslc.com/wp-content/plugins/pressidium-cookie-consent/public/block-scripts.js",
-      "https://bookbinderslc.com/wp-content/plugins/pressidium-cookie-consent/public/bundle.client.js",
-      "https://bookbinderslc.com/wp-content/plugins/pressidium-cookie-consent/public/consent-mode.js",
-      "https://bookbinderslc.com/wp-content/themes/Divi/core/admin/js/common.js",
-      "https://bookbinderslc.com/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.fitvids.js",
-      "https://bookbinderslc.com/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/magnific-popup.js",
-      "https://bookbinderslc.com/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/salvattore.js",
-      "https://bookbinderslc.com/wp-content/themes/Divi/js/scripts.min.js",
-      "https://bookbinderslc.com/wp-includes/js/jquery/jquery-migrate.min.js",
-      "https://bookbinderslc.com/wp-includes/js/jquery/jquery.min.js",
-      "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.js",
-      "https://static.cloudflareinsights.com/beacon.min.js/\u2026"
-     ],
-     "jsonld_types": [],
-     "price_snippets": []
-    },
-    {
-     "url": "https://bookbinderslc.com/floor-plans/",
-     "iframes": [
-      "https://www.google.com/maps/d/embed"
-     ],
-     "scripts": [
-      " https://www.googletagmanager.com/gtag/js",
-      "//www.googletagmanager.com/gtag/js",
-      "https://bookbinderslc.com/wp-content/plugins/accessibility-plugin-onetap-pro/assets/js/hotkeys.js",
-      "https://bookbinderslc.com/wp-content/plugins/divi-social-plus/scripts/frontend-bundle.min.js",
-      "https://bookbinderslc.com/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.min.js",
-      "https://bookbinderslc.com/wp-content/plugins/popups-for-divi/scripts/front.min.js",
-      "https://bookbinderslc.com/wp-content/plugins/popups-for-divi/scripts/ie-compat.min.js",
-      "https://bookbinderslc.com/wp-content/plugins/pressidium-cookie-consent/public/block-scripts.js",
-      "https://bookbinderslc.com/wp-content/plugins/pressidium-cookie-consent/public/bundle.client.js",
-      "https://bookbinderslc.com/wp-content/plugins/pressidium-cookie-consent/public/consent-mode.js",
-      "https://bookbinderslc.com/wp-content/themes/Divi/core/admin/js/common.js",
-      "https://bookbinderslc.com/wp-content/themes/Divi/includes/builder/feature/dynamic-assets/assets/js/jquery.fitvids.js",
-      "https://bookbinderslc.com/wp-content/themes/Divi/js/scripts.min.js",
-      "https://bookbinderslc.com/wp-includes/js/jquery/jquery-migrate.min.js",
-      "https://bookbinderslc.com/wp-includes/js/jquery/jquery.min.js",
-      "https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.js",
-      "https://static.cloudflareinsights.com/beacon.min.js/\u2026"
-     ],
-     "jsonld_types": [],
-     "price_snippets": [
-      "500 OAC $1,109 per month LEARN MORE InLine Urban STUDI",
-      "500 OAC $1,139+ per month LEARN MORE Parallel Sq Feet:",
-      "500 OAC $1,179+ per month LEARN MORE 1\u00d71 A Sq Feet: 44",
-      "500 OAC $1,249 per month LEARN MORE *Pricing and avail"
-     ]
-    }
-   ]
+   "pages": [],
+   "error": "unreachable"
   },
   {
    "name": "Brick Lofts",
@@ -1450,13 +1380,13 @@
      "url": "https://www.havenonhighland.com/",
      "iframes": [],
      "scripts": [
-      "/fyb52nqswd-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
+      "/qzn74mdkpb-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://cdn.userway.org/widget.js",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7021/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7021/_dm/s/rt/dist/scripts/\u2026.min.js",
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/\u2026.min.js",
       "https://use.fontawesome.com/ea1f8a8a29.js"
      ],
      "jsonld_types": [
@@ -1470,13 +1400,13 @@
      "url": "https://www.havenonhighland.com/floor-plans",
      "iframes": [],
      "scripts": [
-      "/fyb52nqswd-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
+      "/dnc17plhbz-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://cdn.userway.org/widget.js",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7021/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7021/_dm/s/rt/dist/scripts/\u2026.min.js",
+      "https://static.cdn-website.com/mnlt/production/7029/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7029/_dm/s/rt/dist/scripts/\u2026.min.js",
       "https://use.fontawesome.com/ea1f8a8a29.js"
      ],
      "jsonld_types": [],
@@ -1486,13 +1416,13 @@
      "url": "https://www.havenonhighland.com/floor-plans",
      "iframes": [],
      "scripts": [
-      "/fyb52nqswd-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
+      "/dnc17plhbz-4144f5c8/-F8v0ROyFWxSiB7qbQPy1q4VUEc",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://cdn.userway.org/widget.js",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7021/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7021/_dm/s/rt/dist/scripts/\u2026.min.js",
+      "https://static.cdn-website.com/mnlt/production/7029/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7029/_dm/s/rt/dist/scripts/\u2026.min.js",
       "https://use.fontawesome.com/ea1f8a8a29.js"
      ],
      "jsonld_types": [],
@@ -1566,8 +1496,8 @@
      "scripts": [
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [
       "WebSite"
@@ -1580,8 +1510,8 @@
      "scripts": [
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -1592,8 +1522,8 @@
      "scripts": [
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -1651,7 +1581,7 @@
      ],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-f3166989223d360d-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "//use.typekit.net/ik/\u2026.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.code/\u2026/website.components.code.visitor.js",
@@ -2066,10 +1996,10 @@
       "PostalAddress"
      ],
      "price_snippets": [
-      "Bed | 1 Bath | 548 Sq. Ft. Est. Total Monthly Leasing Price $1,664.50/mo* 1 bedroom, 1 bathroom 1 Bed | 1 ",
-      "Bath | 762 Sq. Ft. Est. Total Monthly Leasing Price $1,772.50/mo* 2 bedroom, 1 bathroom 2 Beds | 1",
-      " Bath | 767 Sq. Ft. Est. Total Monthly Leasing Price $1,934.50/mo* 4 Available Units 2 bedroom, 1 b",
-      "eds | 1 Bath | 934 Sq. Ft. Est. Total Monthly Leasing Price $2,031.50/mo* 1 Available Unit Your Home Betwe"
+      "Bed | 1 Bath | 548 Sq. Ft. Est. Total Monthly Leasing Price $1,699.50/mo* 1 bedroom, 1 bathroom 1 Bed | 1 ",
+      "Bath | 762 Sq. Ft. Est. Total Monthly Leasing Price $1,807.50/mo* 2 bedroom, 1 bathroom 2 Beds | 1",
+      " Bath | 767 Sq. Ft. Est. Total Monthly Leasing Price $1,969.50/mo* 4 Available Units 2 bedroom, 1 b",
+      "eds | 1 Bath | 934 Sq. Ft. Est. Total Monthly Leasing Price $2,066.50/mo* 1 Available Unit Your Home Betwe"
      ]
     },
     {
@@ -2379,11 +2309,29 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
+      "https://cdn.rawgit.com/muicss/loadjs/3.5.5/dist/loadjs.min.js",
       "https://code.jquery.com/jquery-3.7.1.min.js",
       "https://integrations.funnelleasing.com/dni/v1/dni.js",
       "https://integrations.funnelleasing.com/gen-ai-chatbot/v1/funnel-gen-ai-chat.js",
       "https://integrations.nestio.com/contact-widget/v1/integration.js",
-      "https://www.parkvueslc.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"
+      "https://www.google.com/recaptcha/api.js",
+      "https://www.parkvueslc.com/wp-content/plugins/contact-form-7/modules/recaptcha/index.js",
+      "https://www.parkvueslc.com/wp-content/plugins/mmc-gallery/public/dist/scripts/\u2026.js",
+      "https://www.parkvueslc.com/wp-content/plugins/mmc-location-map/public/dist/scripts/\u2026.js",
+      "https://www.parkvueslc.com/wp-content/plugins/mmc-specials/public/dist/scripts/\u2026.js",
+      "https://www.parkvueslc.com/wp-content/plugins/module5/assets/fpajax.js",
+      "https://www.parkvueslc.com/wp-content/plugins/module5/assets/module5.js",
+      "https://www.parkvueslc.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/main.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/mmc/sliders.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/slick.min.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/wow-init.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/wow.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/dist/scripts/jquery.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/dist/scripts/main.js",
+      "https://www.parkvueslc.com/wp-includes/js/backbone.min.js",
+      "https://www.parkvueslc.com/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "https://www.parkvueslc.com/wp-includes/js/underscore.min.js"
      ],
      "jsonld_types": [
       "BreadcrumbList",
@@ -2468,8 +2416,8 @@
      "scripts": [
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [
       "WebSite"
@@ -2485,8 +2433,8 @@
      "scripts": [
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -2954,7 +2902,7 @@
       "ft. Starting at $1,349 Only 2 left! View Floorplan S1 Studio 1",
       " Us View Floorplan S2 Studio 1 bath 346 sq. ft. Starting at $1,129 View Floorplan S3 Studio 1 bath 366 sq.",
       " Us View Floorplan S4 Studio 1 bath 398 sq. ft. Starting at $1,184 Only 1 left! View Floorplan S5 Studio 1",
-      "t Us View Floorplan B2 2 bed 2 bath 886 sq. ft. Starting at $1,914 Only 1 left! View Floorplan B4 2 bed 2 "
+      "t Us View Floorplan A1 1 bed 1 bath 447 sq. ft. Starting at $1,329 Only 1 left! View Floorplan A2 1 bed 1 "
      ]
     }
    ]
@@ -3264,7 +3212,7 @@
      "iframes": [],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-f3166989223d360d-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/\u2026/website.components.button.visitor.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.form/\u2026/website.components.form.visitor.js",
@@ -3391,11 +3339,11 @@
      "url": "https://www.theacadiaapts.com/",
      "iframes": [],
      "scripts": [
-      "/hwj36ctlrx-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
+      "/rvt89kxmgp-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7029/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7029/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -3404,11 +3352,11 @@
      "url": "https://www.theacadiaapts.com/floor-plans",
      "iframes": [],
      "scripts": [
-      "/qzn74mdkpb-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
+      "/hwj36ctlrx-4a3be173/4Bh7yoVs5uVPdXVj3f1_ayrUzyec1Q",
       "https://cdn.appfoliowebsites.com/sites/resources/js/appfolio-global-scripts.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7017/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7027/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -3660,9 +3608,9 @@
      ],
      "price_snippets": [
       "t Us View Floorplan 1 Bed - 1 Bath 1 bed 1 bath 626 sq. ft. $1,587.78 - ",
-      "$1,721.78 /mo* 11 months ",
+      "$1,718.78 /mo* 11 months ",
       "$1,409 - ",
-      "$1,543 Base Rent * Total Monthly Leasing Price",
+      "$1,540 Base Rent * Total Monthly Leasing Price",
       " View Floorplan 2 Bed - 2 Bath 2 bed 2 bath 942 sq. ft. $2,204.78 - ",
       "$2,403.78 /mo* Only 3 left! 12 months ",
       "$2,026 - ",
@@ -3783,6 +3731,7 @@
      "jsonld_types": [
       "ApartmentComplex",
       "FloorPlan",
+      "LocationFeatureSpecification",
       "OpeningHoursSpecification",
       "PostalAddress",
       "QuantitativeValue"
@@ -3796,6 +3745,7 @@
      "jsonld_types": [
       "ApartmentComplex",
       "FloorPlan",
+      "LocationFeatureSpecification",
       "OpeningHoursSpecification",
       "PostalAddress",
       "QuantitativeValue"
@@ -3842,10 +3792,10 @@
       "PostalAddress"
      ],
      "price_snippets": [
-      "Bed | 1 Bath | 548 Sq. Ft. Est. Total Monthly Leasing Price $1,664.50/mo* 1 bedroom, 1 bathroom 1 Bed | 1 ",
-      "Bath | 762 Sq. Ft. Est. Total Monthly Leasing Price $1,772.50/mo* 2 bedroom, 1 bathroom 2 Beds | 1",
-      " Bath | 767 Sq. Ft. Est. Total Monthly Leasing Price $1,934.50/mo* 4 Available Units 2 bedroom, 1 b",
-      "eds | 1 Bath | 934 Sq. Ft. Est. Total Monthly Leasing Price $2,031.50/mo* 1 Available Unit Your Home Betwe"
+      "Bed | 1 Bath | 548 Sq. Ft. Est. Total Monthly Leasing Price $1,699.50/mo* 1 bedroom, 1 bathroom 1 Bed | 1 ",
+      "Bath | 762 Sq. Ft. Est. Total Monthly Leasing Price $1,807.50/mo* 2 bedroom, 1 bathroom 2 Beds | 1",
+      " Bath | 767 Sq. Ft. Est. Total Monthly Leasing Price $1,969.50/mo* 4 Available Units 2 bedroom, 1 b",
+      "eds | 1 Bath | 934 Sq. Ft. Est. Total Monthly Leasing Price $2,066.50/mo* 1 Available Unit Your Home Betwe"
      ]
     },
     {
@@ -4002,7 +3952,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-BySG8nnJ.js"
+      "/assets/index-CLd-E3p1.js"
      ],
      "jsonld_types": [
       "GeoCoordinates",
@@ -4020,7 +3970,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-BySG8nnJ.js"
+      "/assets/index-CLd-E3p1.js"
      ],
      "jsonld_types": [
       "GeoCoordinates",
@@ -4052,7 +4002,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-BySG8nnJ.js"
+      "/assets/index-CLd-E3p1.js"
      ],
      "jsonld_types": [
       "GeoCoordinates",
@@ -4070,7 +4020,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-BySG8nnJ.js"
+      "/assets/index-CLd-E3p1.js"
      ],
      "jsonld_types": [
       "GeoCoordinates",
@@ -4101,7 +4051,7 @@
      "iframes": [],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-f3166989223d360d-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "//use.typekit.net/ik/\u2026.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/\u2026/website.components.html.visitor.js",
@@ -4133,7 +4083,7 @@
      "iframes": [],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-f3166989223d360d-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "//use.typekit.net/ik/\u2026.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.button/\u2026/website.components.button.visitor.js",
@@ -4253,7 +4203,7 @@
       " 549 SF Available Today $1299 /MO 35 Available Liz 1 Bed | 1 Bath | 6",
       "30 SF Available Mon, Feb 1, 2027 $1524 /MO 1 Available Frank 1 Bed | 1 Bath | ",
       "632 SF Available Fri, Jan 1, 2027 $1499 /MO 4 Available Dean 1 Bed | 1 Bath | 6",
-      "52 SF Available Today $1524 /MO 3 Available Greer 2 Bed | 1 Bath | ",
+      "52 SF Available Fri, Jan 1, 2027 $1524 /MO 2 Available Greer 2 Bed | 1 Bath | ",
       "788 SF Available Today $1799 /MO 4 Available Wayne 2 Bed | 2 Bath | "
      ]
     },
@@ -4396,7 +4346,7 @@
       " 549 SF Available Today $1299 /MO 35 Available Liz 1 Bed | 1 Bath | 6",
       "30 SF Available Mon, Feb 1, 2027 $1524 /MO 1 Available Frank 1 Bed | 1 Bath | ",
       "632 SF Available Fri, Jan 1, 2027 $1499 /MO 4 Available Dean 1 Bed | 1 Bath | 6",
-      "52 SF Available Today $1524 /MO 3 Available Greer 2 Bed | 1 Bath | ",
+      "52 SF Available Fri, Jan 1, 2027 $1524 /MO 2 Available Greer 2 Bed | 1 Bath | ",
       "788 SF Available Today $1799 /MO 4 Available Wayne 2 Bed | 2 Bath | "
      ]
     },
@@ -4839,13 +4789,12 @@
      "iframes": [],
      "scripts": [
       "//assets.squarespace.com/@sqs/polyfiller/1.7.7/modern.js",
-      "//assets.squarespace.com/universal/scripts-compressed/common-8f001c66aab7e9b9-min.en-US.js",
+      "//assets.squarespace.com/universal/scripts-compressed/common-f3166989223d360d-min.en-US.js",
       "//assets.squarespace.com/universal/scripts-compressed/\u2026.en-US.js",
       "https://definitions.sqspcdn.com/website-component-definition/static-assets/website.components.html/\u2026/website.components.html.visitor.js",
       "https://static1.squarespace.com/static/vta/5c5a519771c10ba3470d8101/scripts/site-bundle.\u2026.js"
      ],
      "jsonld_types": [
-      "LocalBusiness",
       "WebSite"
      ],
      "price_snippets": []
@@ -5137,13 +5086,13 @@
      "jsonld_types": [],
      "price_snippets": [
       "edroom Two Bedroom S1 0 Bedroom | 1.0 Bathroom Starting at: $1308 Sqft: 537 Photos S1 537 Sqft 1.0 Bath 0",
-      "iew map view Unit Starting at Available Date Location # 511 $1,361 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 311 $1,308 Available Available Now apply Schedule ",
+      "iew map view Unit Starting at Available Date Location # 311 $1,308 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 436 $1,308 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 119 $1,318 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 409 $1,347 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 519 $1,361 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 411 $1,405 Available Available Now apply Schedule "
+      "a Tour View on map Schedule a Tour | apply # 411 $1,405 Available Available Now apply Schedule ",
+      "ule a Tour | apply A1 1 Bedroom | 1.0 Bathroom Starting at: $1459 Sqft: 697 A2 1 Bedroom | 1.0 Bathroom S"
      ]
     }
    ]
