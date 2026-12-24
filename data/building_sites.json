@@ -1,7 +1,7 @@
 {
  "sites": {
   "2100apartments": {
-   "last_scraped": "2026-12-23T14:24:40.533444+00:00",
+   "last_scraped": "2026-12-24T14:22:53.319466+00:00",
    "last_units": 0,
    "lat": 40.726936,
    "lng": -111.897841,
@@ -65,7 +65,7 @@
    ]
   },
   "aqui355": {
-   "last_scraped": "2026-12-23T14:24:39.593986+00:00",
+   "last_scraped": "2026-12-24T14:22:52.240888+00:00",
    "last_units": 0,
    "lat": 40.761399,
    "lng": -111.879137,
@@ -83,7 +83,7 @@
   },
   "aqui355apartments": {
    "discover_checked": "2026-12-10T00:57:50.259479+00:00",
-   "last_scraped": "2026-12-23T14:24:39.604103+00:00",
+   "last_scraped": "2026-12-24T14:22:52.241817+00:00",
    "last_units": 0,
    "lat": 40.76139,
    "lng": -111.87927,
@@ -146,7 +146,7 @@
    ]
   },
   "avia": {
-   "last_scraped": "2026-12-23T14:24:39.386455+00:00",
+   "last_scraped": "2026-12-24T14:22:51.855064+00:00",
    "last_units": 0,
    "lat": 40.76016,
    "lng": -111.881766,
@@ -208,7 +208,7 @@
   },
   "benalbert": {
    "discover_checked": "2026-12-10T00:57:50.626752+00:00",
-   "last_scraped": "2026-12-23T14:24:39.810753+00:00",
+   "last_scraped": "2026-12-24T14:22:52.804043+00:00",
    "last_units": 2,
    "lat": 40.76631,
    "lng": -111.87731,
@@ -224,7 +224,7 @@
   },
   "benalbertapartments": {
    "discover_checked": "2026-12-10T00:57:26.891459+00:00",
-   "last_scraped": "2026-12-23T14:24:39.925591+00:00",
+   "last_scraped": "2026-12-24T14:22:52.807843+00:00",
    "last_units": 2,
    "lat": 40.766323,
    "lng": -111.877195,
@@ -258,7 +258,7 @@
   },
   "blairstreetapartments": {
    "discover_checked": "2026-12-10T00:57:50.626548+00:00",
-   "last_scraped": "2026-12-23T14:24:39.007720+00:00",
+   "last_scraped": "2026-12-24T14:22:52.337263+00:00",
    "last_units": 0,
    "lat": 40.70929,
    "lng": -111.88106,
@@ -273,7 +273,7 @@
    "url_from": "guess"
   },
   "block44": {
-   "last_scraped": "2026-12-23T14:24:37.662731+00:00",
+   "last_scraped": "2026-12-24T14:22:51.980522+00:00",
    "last_units": 0,
    "lat": 40.761065,
    "lng": -111.880613,
@@ -282,7 +282,10 @@
     "osm",
     "zillow"
    ],
-   "platforms": [],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
    "url": "https://www.liveatblock44.com/",
    "url_from": "osm"
   },
@@ -332,7 +335,7 @@
    ]
   },
   "bricklofts": {
-   "last_scraped": "2026-12-23T14:24:38.710184+00:00",
+   "last_scraped": "2026-12-24T14:22:52.681875+00:00",
    "last_units": 0,
    "lat": 40.703568,
    "lng": -111.852725,
@@ -355,7 +358,7 @@
    ]
   },
   "brickyardapartments": {
-   "last_scraped": "2026-12-23T14:24:44.627307+00:00",
+   "last_scraped": "2026-12-24T14:22:58.435740+00:00",
    "last_units": 0,
    "lat": 40.701268,
    "lng": -111.860612,
@@ -388,7 +391,7 @@
   },
   "brixresidences": {
    "discover_checked": "2026-12-10T00:57:50.626669+00:00",
-   "last_scraped": "2026-12-23T14:24:43.192199+00:00",
+   "last_scraped": "2026-12-24T14:22:57.241008+00:00",
    "last_units": 8,
    "lat": 40.76028,
    "lng": -111.89803,
@@ -470,7 +473,7 @@
   },
   "canyoncommons": {
    "discover_checked": "2026-12-10T00:57:50.626473+00:00",
-   "last_scraped": "2026-12-23T14:24:41.513156+00:00",
+   "last_scraped": "2026-12-24T14:22:54.415182+00:00",
    "last_units": 2,
    "lat": 40.67632,
    "lng": -111.84277,
@@ -485,7 +488,7 @@
    "url_from": "guess"
   },
   "capitolhomesapartments": {
-   "last_scraped": "2026-12-23T14:24:42.950051+00:00",
+   "last_scraped": "2026-12-24T14:22:54.990832+00:00",
    "last_units": 0,
    "lat": 40.732241,
    "lng": -111.887735,
@@ -503,7 +506,7 @@
   },
   "capitolreefapartments": {
    "discover_checked": "2026-12-10T00:57:50.626732+00:00",
-   "last_scraped": "2026-12-23T14:24:39.762361+00:00",
+   "last_scraped": "2026-12-24T14:22:52.942393+00:00",
    "last_units": 0,
    "lat": 40.76646,
    "lng": -111.86865,
@@ -580,7 +583,7 @@
   },
   "conniejeanapartments": {
    "discover_checked": "2026-12-10T00:57:50.626419+00:00",
-   "last_scraped": "2026-12-23T14:24:42.510259+00:00",
+   "last_scraped": "2026-12-24T14:22:55.279712+00:00",
    "last_units": 0,
    "lat": 40.70835,
    "lng": -111.88589,
@@ -672,7 +675,7 @@
   },
   "eastbrook": {
    "discover_checked": "2026-12-10T00:57:25.690145+00:00",
-   "last_scraped": "2026-12-23T14:24:42.866208+00:00",
+   "last_scraped": "2026-12-24T14:22:55.855674+00:00",
    "last_units": 0,
    "lat": 40.700221,
    "lng": -111.84214,
@@ -742,7 +745,7 @@
    "url_from": "osm"
   },
   "encore": {
-   "last_scraped": "2026-12-23T14:24:40.952862+00:00",
+   "last_scraped": "2026-12-24T14:22:54.259689+00:00",
    "last_units": 0,
    "lat": 40.761211,
    "lng": -111.877573,
@@ -770,7 +773,7 @@
   },
   "foothillplace": {
    "discover_checked": "2026-12-10T00:57:50.626619+00:00",
-   "last_scraped": "2026-12-23T14:24:41.968925+00:00",
+   "last_scraped": "2026-12-24T14:22:56.675204+00:00",
    "last_units": 0,
    "lat": 40.72107,
    "lng": -111.81316,
@@ -832,7 +835,7 @@
   },
   "gardenlofts": {
    "discover_checked": "2026-12-10T00:57:25.689989+00:00",
-   "last_scraped": "2026-12-23T14:24:41.176251+00:00",
+   "last_scraped": "2026-12-24T14:22:54.671423+00:00",
    "last_units": 0,
    "lat": 40.757185,
    "lng": -111.895409,
@@ -910,7 +913,7 @@
   },
   "greenprintatthetrax": {
    "discover_checked": "2026-12-10T00:57:50.259286+00:00",
-   "last_scraped": "2026-12-23T14:24:45.254026+00:00",
+   "last_scraped": "2026-12-24T14:22:57.295179+00:00",
    "last_units": 0,
    "lat": 40.750772,
    "lng": -111.897291,
@@ -930,7 +933,7 @@
   },
   "greenprintatwesttemple": {
    "discover_checked": "2026-12-10T00:57:50.626713+00:00",
-   "last_scraped": "2026-12-23T14:24:45.271294+00:00",
+   "last_scraped": "2026-12-24T14:22:57.512848+00:00",
    "last_units": 0,
    "lat": 40.75075,
    "lng": -111.89431,
@@ -976,7 +979,7 @@
   },
   "havenonhighland": {
    "discover_checked": "2026-12-10T00:57:50.626491+00:00",
-   "last_scraped": "2026-12-23T14:24:44.312451+00:00",
+   "last_scraped": "2026-12-24T14:22:57.557870+00:00",
    "last_units": 0,
    "lat": 40.69115,
    "lng": -111.8475,
@@ -1010,7 +1013,7 @@
   },
   "highlandatsugarhouse": {
    "discover_checked": "2026-12-10T00:57:50.626655+00:00",
-   "last_scraped": "2026-12-23T14:24:45.319534+00:00",
+   "last_scraped": "2026-12-24T14:22:58.274270+00:00",
    "last_units": 2,
    "lat": 40.72702,
    "lng": -111.82989,
@@ -1053,7 +1056,7 @@
   },
   "indigoapartments": {
    "discover_checked": "2026-12-10T00:57:50.626843+00:00",
-   "last_scraped": "2026-12-23T14:24:43.410942+00:00",
+   "last_scraped": "2026-12-24T14:22:56.125514+00:00",
    "last_units": 0,
    "lat": 40.75107,
    "lng": -111.87909,
@@ -1069,7 +1072,7 @@
   },
   "irvingheightsapartments": {
    "discover_checked": "2026-12-10T00:57:25.690151+00:00",
-   "last_scraped": "2026-12-23T14:24:44.510998+00:00",
+   "last_scraped": "2026-12-24T14:22:58.420465+00:00",
    "last_units": 0,
    "lat": 40.727395,
    "lng": -111.856463,
@@ -1105,7 +1108,7 @@
   },
   "ivoryuniversityhouse": {
    "discover_checked": "2026-12-10T00:57:50.259333+00:00",
-   "last_scraped": "2026-12-23T14:24:44.186582+00:00",
+   "last_scraped": "2026-12-24T14:22:58.412834+00:00",
    "last_units": 0,
    "lat": 40.760951,
    "lng": -111.835991,
@@ -1121,7 +1124,7 @@
   },
   "izzy": {
    "discover_checked": "2026-12-10T00:57:50.626563+00:00",
-   "last_scraped": "2026-12-23T14:24:47.151022+00:00",
+   "last_scraped": "2026-12-24T14:23:01.941894+00:00",
    "last_units": 0,
    "lat": 40.72572,
    "lng": -111.87541,
@@ -1140,7 +1143,7 @@
   },
   "izzyapartments": {
    "discover_checked": "2026-12-10T00:57:50.259242+00:00",
-   "last_scraped": "2026-12-23T14:24:47.846710+00:00",
+   "last_scraped": "2026-12-24T14:23:01.578174+00:00",
    "last_units": 0,
    "lat": 40.725725,
    "lng": -111.8754,
@@ -1168,7 +1171,7 @@
   },
   "jeffersoncircleapartments": {
    "discover_checked": "2026-12-10T00:57:50.259310+00:00",
-   "last_scraped": "2026-12-23T14:24:45.764182+00:00",
+   "last_scraped": "2026-12-24T14:22:58.573944+00:00",
    "last_units": 0,
    "lat": 40.732227,
    "lng": -111.895818,
@@ -1186,7 +1189,7 @@
   },
   "jeffersonschoolapartments": {
    "discover_checked": "2026-12-10T00:57:50.626837+00:00",
-   "last_scraped": "2026-12-23T14:24:48.141594+00:00",
+   "last_scraped": "2026-12-24T14:23:00.170173+00:00",
    "last_units": 0,
    "lat": 40.74577,
    "lng": -111.89356,
@@ -1204,7 +1207,7 @@
   },
   "joshuatree": {
    "discover_checked": "2026-12-10T00:57:50.626437+00:00",
-   "last_scraped": "2026-12-23T14:24:48.049448+00:00",
+   "last_scraped": "2026-12-24T14:23:01.321461+00:00",
    "last_units": 0,
    "lat": 40.69889,
    "lng": -111.85302,
@@ -1517,7 +1520,7 @@
   },
   "millhaus": {
    "discover_checked": "2026-12-10T00:57:50.259445+00:00",
-   "last_scraped": "2026-12-23T14:24:47.516724+00:00",
+   "last_scraped": "2026-12-24T14:23:01.253549+00:00",
    "last_units": 42,
    "lat": 40.70242,
    "lng": -111.85331,
@@ -1630,7 +1633,7 @@
    ]
   },
   "mya": {
-   "last_scraped": "2026-12-23T14:24:46.848186+00:00",
+   "last_scraped": "2026-12-24T14:23:00.493633+00:00",
    "last_units": 0,
    "lat": 40.759712,
    "lng": -111.880932,
@@ -1657,7 +1660,7 @@
   },
   "newbroadmoor": {
    "discover_checked": "2026-12-10T00:57:50.626759+00:00",
-   "last_scraped": "2026-12-23T14:24:48.684746+00:00",
+   "last_scraped": "2026-12-24T14:23:01.485318+00:00",
    "last_units": 2,
    "lat": 40.76244,
    "lng": -111.86417,
@@ -1700,7 +1703,7 @@
   },
   "oneburton": {
    "discover_checked": "2026-12-10T00:57:50.259340+00:00",
-   "last_scraped": "2026-12-23T14:24:45.907928+00:00",
+   "last_scraped": "2026-12-24T14:23:00.579616+00:00",
    "last_units": 0,
    "lat": 40.719047,
    "lng": -111.891789,
@@ -1709,7 +1712,12 @@
     "osm",
     "zillow"
    ],
-   "platforms": [],
+   "platforms": [
+    "engrain",
+    "funnel",
+    "rentcafe",
+    "sightmap"
+   ],
    "url": "https://oneburton.com/",
    "url_from": "guess"
   },
@@ -1770,7 +1778,7 @@
   },
   "parkviewlofts": {
    "discover_checked": "2026-12-10T00:58:03.366907+00:00",
-   "last_scraped": "2026-12-23T14:24:46.851436+00:00",
+   "last_scraped": "2026-12-24T14:23:01.729430+00:00",
    "last_units": 0,
    "lat": 40.76105,
    "lng": -111.89858,
@@ -1786,7 +1794,7 @@
   },
   "parkvue": {
    "discover_checked": "2026-12-10T00:57:50.626507+00:00",
-   "last_scraped": "2026-12-23T14:24:49.749670+00:00",
+   "last_scraped": "2026-12-24T14:23:01.684761+00:00",
    "last_units": 0,
    "lat": 40.73816,
    "lng": -111.89529,
@@ -1867,8 +1875,8 @@
    ]
   },
   "prana": {
-   "last_scraped": "2026-12-23T14:24:49.654555+00:00",
-   "last_units": 1,
+   "last_scraped": "2026-12-24T14:23:01.880896+00:00",
+   "last_units": 0,
    "lat": 40.751564,
    "lng": -111.89868,
    "name": "Prana",
@@ -1883,7 +1891,7 @@
   },
   "prestonhollow": {
    "discover_checked": "2026-12-10T00:57:50.259498+00:00",
-   "last_scraped": "2026-12-23T14:24:48.173082+00:00",
+   "last_scraped": "2026-12-24T14:23:02.532215+00:00",
    "last_units": 0,
    "lat": 40.68274,
    "lng": -111.88325,
@@ -1899,7 +1907,7 @@
   },
   "quattro": {
    "discover_checked": "2026-12-10T00:57:50.259197+00:00",
-   "last_scraped": "2026-12-23T14:24:47.902977+00:00",
+   "last_scraped": "2026-12-24T14:23:04.874143+00:00",
    "last_units": 0,
    "lat": 40.761086,
    "lng": -111.879103,
@@ -1908,7 +1916,10 @@
     "osm",
     "zillow"
    ],
-   "platforms": [],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
    "url": "https://livequattro.com/",
    "url_from": "guess"
   },
@@ -1923,7 +1934,7 @@
   },
   "regiussquareapartments": {
    "discover_checked": "2026-12-10T00:57:50.626745+00:00",
-   "last_scraped": "2026-12-23T14:24:50.548443+00:00",
+   "last_scraped": "2026-12-24T14:23:04.662083+00:00",
    "last_units": 0,
    "lat": 40.76831,
    "lng": -111.87376,
@@ -1959,7 +1970,7 @@
   },
   "rockwaycommons": {
    "discover_checked": "2026-12-10T00:57:50.626769+00:00",
-   "last_scraped": "2026-12-23T14:24:52.487965+00:00",
+   "last_scraped": "2026-12-24T14:23:06.331651+00:00",
    "last_units": 2,
    "lat": 40.76345,
    "lng": -111.86761,
@@ -2000,7 +2011,7 @@
   },
   "saltflatsliving": {
    "discover_checked": "2026-12-10T00:57:50.626739+00:00",
-   "last_scraped": "2026-12-23T14:24:49.430714+00:00",
+   "last_scraped": "2026-12-24T14:23:06.110414+00:00",
    "last_units": 0,
    "lat": 40.7676,
    "lng": -111.87801,
@@ -2008,7 +2019,9 @@
    "origins": [
     "zillow"
    ],
-   "platforms": [],
+   "platforms": [
+    "wordpress"
+   ],
    "url": "https://saltslc.com/",
    "url_from": "guess"
   },
@@ -2040,7 +2053,7 @@
    ]
   },
   "seven02": {
-   "last_scraped": "2026-12-23T14:24:49.587775+00:00",
+   "last_scraped": "2026-12-24T14:23:04.734408+00:00",
    "last_units": 13,
    "lat": 40.753552,
    "lng": -111.891866,
@@ -2056,7 +2069,7 @@
   },
   "seven02main": {
    "discover_checked": "2026-12-10T00:57:50.626681+00:00",
-   "last_scraped": "2026-12-23T14:24:49.541898+00:00",
+   "last_scraped": "2026-12-24T14:23:04.813826+00:00",
    "last_units": 13,
    "lat": 40.75353,
    "lng": -111.89191,
@@ -2089,7 +2102,7 @@
    ]
   },
   "slate": {
-   "last_scraped": "2026-12-23T14:24:48.851388+00:00",
+   "last_scraped": "2026-12-24T14:23:03.677816+00:00",
    "last_units": 0,
    "lat": 40.749293,
    "lng": -111.897849,
@@ -2098,12 +2111,15 @@
     "osm",
     "zillow"
    ],
-   "platforms": [],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
    "url": "https://slatesaltlake.com/",
    "url_from": "osm"
   },
   "sloane": {
-   "last_scraped": "2026-12-23T14:24:49.043552+00:00",
+   "last_scraped": "2026-12-24T14:23:05.590572+00:00",
    "last_units": 0,
    "lat": 40.752357,
    "lng": -111.897263,
@@ -2112,7 +2128,10 @@
     "osm",
     "zillow"
    ],
-   "platforms": [],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
    "url": "https://sloanesaltlake.com/",
    "url_from": "osm"
   },
@@ -2153,7 +2172,7 @@
    ]
   },
   "stationfivetownhomes": {
-   "last_scraped": "2026-12-23T14:24:51.176614+00:00",
+   "last_scraped": "2026-12-24T14:23:06.003024+00:00",
    "last_units": 1,
    "lat": 40.721822,
    "lng": -111.877922,
@@ -2204,7 +2223,7 @@
    ]
   },
   "strata99townhomes": {
-   "last_scraped": "2026-12-23T14:24:50.434663+00:00",
+   "last_scraped": "2026-12-24T14:23:05.804616+00:00",
    "last_units": 0,
    "lat": 40.722649,
    "lng": -111.889725,
@@ -2222,7 +2241,7 @@
   },
   "stratton": {
    "discover_checked": "2026-12-10T00:57:50.626811+00:00",
-   "last_scraped": "2026-12-23T14:24:51.822487+00:00",
+   "last_scraped": "2026-12-24T14:23:07.098926+00:00",
    "last_units": 0,
    "lat": 40.76799,
    "lng": -111.8789,
@@ -2248,7 +2267,7 @@
   },
   "sugarflats": {
    "discover_checked": "2026-12-10T00:57:50.626575+00:00",
-   "last_scraped": "2026-12-23T14:24:50.452716+00:00",
+   "last_scraped": "2026-12-24T14:23:05.772742+00:00",
    "last_units": 0,
    "lat": 40.72413,
    "lng": -111.86155,
@@ -2294,7 +2313,7 @@
   },
   "sundance": {
    "discover_checked": "2026-12-10T00:57:50.626799+00:00",
-   "last_scraped": "2026-12-23T14:24:49.920714+00:00",
+   "last_scraped": "2026-12-24T14:23:05.366711+00:00",
    "last_units": 0,
    "lat": 40.75886,
    "lng": -111.85862,
@@ -2309,7 +2328,7 @@
    "url_from": "guess"
   },
   "sur17townhomes": {
-   "last_scraped": "2026-12-23T14:24:52.359600+00:00",
+   "last_scraped": "2026-12-24T14:23:08.529545+00:00",
    "last_units": 0,
    "lat": 40.733069,
    "lng": -111.902035,
@@ -2326,7 +2345,7 @@
   },
   "taylorgardensapartments": {
    "discover_checked": "2026-12-10T00:57:50.259302+00:00",
-   "last_scraped": "2026-12-23T14:24:51.139459+00:00",
+   "last_scraped": "2026-12-24T14:23:06.649542+00:00",
    "last_units": 0,
    "lat": 40.731443,
    "lng": -111.895387,
@@ -2345,7 +2364,7 @@
   },
   "taylorspringsapartments": {
    "discover_checked": "2026-12-10T00:57:50.259295+00:00",
-   "last_scraped": "2026-12-23T14:24:51.539204+00:00",
+   "last_scraped": "2026-12-24T14:23:06.891082+00:00",
    "last_units": 0,
    "lat": 40.730863,
    "lng": -111.895395,
@@ -2391,7 +2410,7 @@
   },
   "theacadia": {
    "discover_checked": "2026-12-10T00:57:25.690128+00:00",
-   "last_scraped": "2026-12-23T14:24:51.214391+00:00",
+   "last_scraped": "2026-12-24T14:23:06.829377+00:00",
    "last_units": 0,
    "lat": 40.752878,
    "lng": -111.865829,
@@ -2416,7 +2435,7 @@
   },
   "thebonnevilleapartments": {
    "discover_checked": "2026-12-10T00:57:50.626775+00:00",
-   "last_scraped": "2026-12-23T14:24:50.636775+00:00",
+   "last_scraped": "2026-12-24T14:23:06.170447+00:00",
    "last_units": 0,
    "lat": 40.7636,
    "lng": -111.87704,
@@ -2432,7 +2451,7 @@
   },
   "thecharli": {
    "discover_checked": "2026-12-10T00:57:50.259434+00:00",
-   "last_scraped": "2026-12-23T14:24:54.370259+00:00",
+   "last_scraped": "2026-12-24T14:23:09.954449+00:00",
    "last_units": 4,
    "lat": 40.75267,
    "lng": -111.89188,
@@ -2447,7 +2466,7 @@
    "url_from": "guess"
   },
   "thecitizen": {
-   "last_scraped": "2026-12-23T14:24:52.049720+00:00",
+   "last_scraped": "2026-12-24T14:23:07.240191+00:00",
    "last_units": 0,
    "lat": 40.757931,
    "lng": -111.878845,
@@ -2485,7 +2504,7 @@
    "url_from": "osm"
   },
   "theessex": {
-   "last_scraped": "2026-12-23T14:24:51.354110+00:00",
+   "last_scraped": "2026-12-24T14:23:10.377407+00:00",
    "last_units": 0,
    "lat": 40.761785,
    "lng": -111.874726,
@@ -2493,7 +2512,10 @@
    "origins": [
     "osm"
    ],
-   "platforms": [],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
    "url": "https://www.liveattheessex.com/",
    "url_from": "osm"
   },
@@ -2535,7 +2557,7 @@
   },
   "theharper": {
    "discover_checked": "2026-12-10T00:57:50.626725+00:00",
-   "last_scraped": "2026-12-23T14:24:53.189895+00:00",
+   "last_scraped": "2026-12-24T14:23:08.705646+00:00",
    "last_units": 2,
    "lat": 40.76811,
    "lng": -111.86701,
@@ -2550,7 +2572,7 @@
    "url_from": "guess"
   },
   "thehendrey": {
-   "last_scraped": "2026-12-23T14:24:54.649593+00:00",
+   "last_scraped": "2026-12-24T14:23:09.279567+00:00",
    "last_units": 0,
    "lat": 40.754641,
    "lng": -111.900707,
@@ -2571,7 +2593,7 @@
   },
   "thehillcrest": {
    "discover_checked": "2026-12-10T00:57:50.626697+00:00",
-   "last_scraped": "2026-12-23T14:24:53.404281+00:00",
+   "last_scraped": "2026-12-24T14:23:09.206550+00:00",
    "last_units": 0,
    "lat": 40.77095,
    "lng": -111.8842,
@@ -2607,7 +2629,7 @@
   },
   "thejoshuatree": {
    "discover_checked": "2026-12-10T00:57:50.259326+00:00",
-   "last_scraped": "2026-12-23T14:24:54.920169+00:00",
+   "last_scraped": "2026-12-24T14:23:10.078178+00:00",
    "last_units": 0,
    "lat": 40.698679,
    "lng": -111.852905,
@@ -2670,7 +2692,7 @@
   },
   "thelotus": {
    "discover_checked": "2026-12-10T00:58:03.366850+00:00",
-   "last_scraped": "2026-12-23T14:24:52.265877+00:00",
+   "last_scraped": "2026-12-24T14:23:07.541764+00:00",
    "last_units": 0,
    "lat": 40.76904,
    "lng": -111.88123,
@@ -2685,7 +2707,7 @@
    "url_from": "guess"
   },
   "themarqtownhomes": {
-   "last_scraped": "2026-12-23T14:24:54.305404+00:00",
+   "last_scraped": "2026-12-24T14:23:09.880918+00:00",
    "last_units": 1,
    "lat": 40.746069,
    "lng": -111.903245,
@@ -2757,7 +2779,7 @@
   },
   "theolive": {
    "discover_checked": "2026-12-10T00:57:50.259419+00:00",
-   "last_scraped": "2026-12-23T14:24:55.866244+00:00",
+   "last_scraped": "2026-12-24T14:23:12.375307+00:00",
    "last_units": 6,
    "lat": 40.76308,
    "lng": -111.90207,
@@ -2780,7 +2802,7 @@
    ]
   },
   "theramp": {
-   "last_scraped": "2026-12-23T14:24:55.212635+00:00",
+   "last_scraped": "2026-12-24T14:23:11.570414+00:00",
    "last_units": 0,
    "lat": 40.748031,
    "lng": -111.898643,
@@ -2819,7 +2841,7 @@
   },
   "theritzclassic": {
    "discover_checked": "2026-12-10T00:57:50.626528+00:00",
-   "last_scraped": "2026-12-23T14:24:54.051860+00:00",
+   "last_scraped": "2026-12-24T14:23:10.372478+00:00",
    "last_units": 0,
    "lat": 40.72159,
    "lng": -111.88683,
@@ -2835,7 +2857,7 @@
   },
   "theritzclassicapartments": {
    "discover_checked": "2026-12-10T00:57:50.259140+00:00",
-   "last_scraped": "2026-12-23T14:24:54.161967+00:00",
+   "last_scraped": "2026-12-24T14:23:10.301685+00:00",
    "last_units": 0,
    "lat": 40.721759,
    "lng": -111.886239,
@@ -2905,7 +2927,7 @@
   },
   "thewells": {
    "discover_checked": "2026-12-10T00:57:50.259080+00:00",
-   "last_scraped": "2026-12-23T14:24:55.224869+00:00",
+   "last_scraped": "2026-12-24T14:23:11.144917+00:00",
    "last_units": 0,
    "lat": 40.741212,
    "lng": -111.877171,
@@ -2930,7 +2952,7 @@
   },
   "thewhitney": {
    "discover_checked": "2026-12-10T00:57:50.626499+00:00",
-   "last_scraped": "2026-12-23T14:24:58.893274+00:00",
+   "last_scraped": "2026-12-24T14:23:15.313376+00:00",
    "last_units": 0,
    "lat": 40.73759,
    "lng": -111.90171,
@@ -2949,7 +2971,7 @@
    "url_from": "guess"
   },
   "thewhitneyapartments": {
-   "last_scraped": "2026-12-23T14:24:58.833980+00:00",
+   "last_scraped": "2026-12-24T14:23:15.308377+00:00",
    "last_units": 0,
    "lat": 40.73758,
    "lng": -111.901701,
@@ -2969,7 +2991,7 @@
   },
   "thewindsor": {
    "discover_checked": "2026-12-10T00:57:25.690070+00:00",
-   "last_scraped": "2026-12-23T14:24:54.494927+00:00",
+   "last_scraped": "2026-12-24T14:23:10.741479+00:00",
    "last_units": 0,
    "lat": 40.756726,
    "lng": -111.86661,
@@ -3010,7 +3032,7 @@
    "url_from": "osm"
   },
   "towersonmain": {
-   "last_scraped": "2026-12-23T14:24:54.824956+00:00",
+   "last_scraped": "2026-12-24T14:23:11.542770+00:00",
    "last_units": 0,
    "lat": 40.730663,
    "lng": -111.891876,
@@ -3018,7 +3040,9 @@
    "origins": [
     "osm"
    ],
-   "platforms": [],
+   "platforms": [
+    "knock"
+   ],
    "url": "https://towersonmainapts.com",
    "url_from": "osm"
   },
@@ -3089,7 +3113,7 @@
   },
   "turnberryapartments": {
    "discover_checked": "2026-12-10T00:57:50.626429+00:00",
-   "last_scraped": "2026-12-23T14:24:55.927170+00:00",
+   "last_scraped": "2026-12-24T14:23:11.743545+00:00",
    "last_units": 0,
    "lat": 40.67592,
    "lng": -111.85246,
@@ -3105,7 +3129,7 @@
   },
   "twentyones": {
    "discover_checked": "2026-12-10T00:57:50.259405+00:00",
-   "last_scraped": "2026-12-23T14:24:59.472153+00:00",
+   "last_scraped": "2026-12-24T14:23:13.542788+00:00",
    "last_units": 0,
    "lat": 40.725911,
    "lng": -111.829815,
@@ -3209,7 +3233,7 @@
   },
   "veloontheboulevard": {
    "discover_checked": "2026-12-10T00:57:50.626781+00:00",
-   "last_scraped": "2026-12-23T14:24:57.697069+00:00",
+   "last_scraped": "2026-12-24T14:23:14.141106+00:00",
    "last_units": 0,
    "lat": 40.7601,
    "lng": -111.87791,
@@ -3225,7 +3249,7 @@
   },
   "viaapartments": {
    "discover_checked": "2026-12-10T00:57:50.626357+00:00",
-   "last_scraped": "2026-12-23T14:24:57.114964+00:00",
+   "last_scraped": "2026-12-24T14:23:13.778611+00:00",
    "last_units": 0,
    "lat": 40.68852,
    "lng": -111.89431,
@@ -3267,7 +3291,7 @@
    ]
   },
   "vloontheboulevard": {
-   "last_scraped": "2026-12-23T14:24:57.766627+00:00",
+   "last_scraped": "2026-12-24T14:23:14.597350+00:00",
    "last_units": 0,
    "lat": 40.760105,
    "lng": -111.877879,
@@ -3291,7 +3315,7 @@
   },
   "wasatchtowers": {
    "discover_checked": "2026-12-10T00:57:25.690198+00:00",
-   "last_scraped": "2026-12-23T14:24:56.213864+00:00",
+   "last_scraped": "2026-12-24T14:23:12.041162+00:00",
    "last_units": 0,
    "lat": 40.765473,
    "lng": -111.855652,
@@ -3306,7 +3330,7 @@
    "url_from": "guess"
   },
   "washingtonflats": {
-   "last_scraped": "2026-12-23T14:24:58.879687+00:00",
+   "last_scraped": "2026-12-24T14:23:14.802916+00:00",
    "last_units": 0,
    "lat": 40.748443,
    "lng": -111.898642,
@@ -3343,8 +3367,8 @@
   },
   "wilmingtonflats": {
    "discover_checked": "2026-12-10T00:57:25.690036+00:00",
-   "last_scraped": "2026-12-23T14:24:57.516170+00:00",
-   "last_units": 5,
+   "last_scraped": "2026-12-24T14:23:15.418022+00:00",
+   "last_units": 4,
    "lat": 40.72363,
    "lng": -111.856102,
    "name": "Wilmington Flats",
