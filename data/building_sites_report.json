@@ -1,5 +1,5 @@
 {
- "run": "2026-12-26T14:04:19.959493+00:00",
+ "run": "2026-12-27T14:06:15.296168+00:00",
  "sites": [
   {
    "name": "Millhaus",
@@ -104,7 +104,8 @@
    "url": "https://www.liveatbenalbert.com/",
    "units": 2,
    "pages": [
-    "https://www.liveatbenalbert.com/"
+    "https://www.liveatbenalbert.com/",
+    "https://www.liveatbenalbert.com/floor-plans"
    ],
    "platforms": [
     "realpage"
@@ -496,7 +497,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-Cmxz1L_n.js"
+      "/assets/index-9clvLM5M.js"
      ],
      "jsonld_types": [
       "Answer",
@@ -522,7 +523,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-Cmxz1L_n.js"
+      "/assets/index-9clvLM5M.js"
      ],
      "jsonld_types": [
       "BreadcrumbList",
@@ -547,7 +548,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-Cmxz1L_n.js"
+      "/assets/index-9clvLM5M.js"
      ],
      "jsonld_types": [
       "BreadcrumbList",
@@ -563,7 +564,9 @@
       "QuantitativeValue",
       "WebSite"
      ],
-     "price_snippets": []
+     "price_snippets": [
+      "how to get one month free Apartment 2846 - A01 Live listing $1,149 / month 2 bed \u00b7 1 bath \u00b7 950 SF Availab"
+     ]
     }
    ]
   },
@@ -1109,6 +1112,7 @@
       "/js/session.js",
       "https://ai-chat-frontend.lea.ai/api/embed",
       "https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.x.x/dist/alpine.min.js",
+      "https://www.googletagmanager.com/gtag/js",
       "https://www.marketapts.com/js/schedule-widget.js",
       "https://www.marketapts.com/js/schedule.js"
      ],
@@ -1128,7 +1132,7 @@
      ],
      "price_snippets": [
       "OMS ALL 1 BATHROOM 2 BATHROOM MOVE IN DATE PRICE RANGE Min: $1210 Max: ",
-      "$1755 Reset Filters Big Cottonwood ONE BEDROO",
+      "$1775 Reset Filters Big Cottonwood ONE BEDROO",
       "M, ONE BATHROOM 775 SQUARE FEET Starting from $ 1,375 SHOW - 5 Units Available UNIT #A118 ",
       "$1375.00 November 30, 2026 APPLY View Floorpl",
       "an UNIT #G115 $1350.00 December 31, 2026 APPLY View Floorpl",
@@ -2323,28 +2327,30 @@
      "url": "https://www.parkvueslc.com/floor-plans/",
      "iframes": [
       "https://www.googletagmanager.com/ns.html",
+      "about:blank",
       "https://sightmap.com/embed/jlw0qdj9p2y",
+      "about:blank",
       "https://www.canva.com/design/DAHblEnEpQI/yTZ8YrQgMtmFFJh3R0oZ9w/view"
      ],
      "scripts": [
-      "https://cdn.rawgit.com/muicss/loadjs/3.5.5/dist/loadjs.min.js",
       "https://code.jquery.com/jquery-3.7.1.min.js",
       "https://integrations.funnelleasing.com/dni/v1/dni.js",
       "https://integrations.funnelleasing.com/gen-ai-chatbot/v1/funnel-gen-ai-chat.js",
       "https://integrations.nestio.com/contact-widget/v1/integration.js",
       "https://www.google.com/recaptcha/api.js",
-      "https://www.parkvueslc.com/wp-content/plugins/contact-form-7/modules/recaptcha/index.js",
-      "https://www.parkvueslc.com/wp-content/plugins/mmc-gallery/public/dist/scripts/\u2026.js",
-      "https://www.parkvueslc.com/wp-content/plugins/mmc-location-map/public/dist/scripts/\u2026.js",
-      "https://www.parkvueslc.com/wp-content/plugins/mmc-specials/public/dist/scripts/\u2026.js",
-      "https://www.parkvueslc.com/wp-content/plugins/module5/assets/fpajax.js",
-      "https://www.parkvueslc.com/wp-content/plugins/module5/assets/module5.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/muicss/loadjs/3.5.5/dist/loadjs.min.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/plugins/contact-form-7/modules/recaptcha/index.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/plugins/mmc-gallery/public/dist/scripts/\u2026.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/plugins/mmc-location-map/public/dist/scripts/\u2026.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/plugins/mmc-specials/public/dist/scripts/\u2026.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/plugins/module5/assets/fpajax.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/plugins/module5/assets/module5.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/themes/mmc-sage/assets/scripts/main.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/themes/mmc-sage/assets/scripts/mmc/sliders.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/themes/mmc-sage/assets/scripts/wow-init.js",
+      "https://www.parkvueslc.com/wp-content/cache/min/87/wp-content/themes/mmc-sage/assets/scripts/wow.js",
       "https://www.parkvueslc.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/main.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/mmc/sliders.js",
       "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/slick.min.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/wow-init.js",
-      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/wow.js",
       "https://www.parkvueslc.com/wp-content/themes/mmc-sage/dist/scripts/jquery.js",
       "https://www.parkvueslc.com/wp-content/themes/mmc-sage/dist/scripts/main.js",
       "https://www.parkvueslc.com/wp-includes/js/backbone.min.js",
@@ -3026,14 +3032,14 @@
       "/_dm/s/rt/smart/popup.js",
       "/_dm/s/rt/smart/timeRangeConditionService.js",
       "/_dm/s/rt/smart/userVisitsConditionService.js",
-      "/dnc17plhbz-f9776daa/1qHpcMnz63P4JtwSDbXQFabFMg",
+      "/qzn74mdkpb-f9776daa/1qHpcMnz63P4JtwSDbXQFabFMg",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://cdn.userway.org/widget.js",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
       "https://static.cdn-website.com/libs/rrule/2.8.1/rrule.min.js",
-      "https://static.cdn-website.com/mnlt/production/7009/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7009/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7042/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7042/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [
       "GeoCoordinates",
@@ -3051,14 +3057,14 @@
       "/_dm/s/rt/smart/popup.js",
       "/_dm/s/rt/smart/timeRangeConditionService.js",
       "/_dm/s/rt/smart/userVisitsConditionService.js",
-      "/fyb52nqswd-f9776daa/1qHpcMnz63P4JtwSDbXQFabFMg",
+      "/dnc17plhbz-f9776daa/1qHpcMnz63P4JtwSDbXQFabFMg",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://cdn.userway.org/widget.js",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
       "https://static.cdn-website.com/libs/rrule/2.8.1/rrule.min.js",
-      "https://static.cdn-website.com/mnlt/production/7012/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7012/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7042/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7042/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [],
      "price_snippets": []
@@ -3619,13 +3625,13 @@
      ],
      "price_snippets": [
       "t Us View Floorplan 1 Bed - 1 Bath 1 bed 1 bath 626 sq. ft. $1,548.78 - ",
-      "$1,661.78 /mo* 11 months ",
+      "$1,657.78 /mo* 11 months ",
       "$1,370 - ",
-      "$1,483 Base Rent * Total Monthly Leasing Price",
+      "$1,479 Base Rent * Total Monthly Leasing Price",
       " View Floorplan 2 Bed - 2 Bath 2 bed 2 bath 942 sq. ft. $2,216.78 - ",
-      "$2,416.78 /mo* Only 3 left! 12 months ",
+      "$2,410.78 /mo* Only 3 left! 12 months ",
       "$2,038 - ",
-      "$2,238 Base Rent * Total Monthly Leasing Price"
+      "$2,232 Base Rent * Total Monthly Leasing Price"
      ]
     }
    ]
@@ -3742,6 +3748,7 @@
      "jsonld_types": [
       "ApartmentComplex",
       "FloorPlan",
+      "LocationFeatureSpecification",
       "OpeningHoursSpecification",
       "PostalAddress",
       "QuantitativeValue"
@@ -3755,6 +3762,7 @@
      "jsonld_types": [
       "ApartmentComplex",
       "FloorPlan",
+      "LocationFeatureSpecification",
       "OpeningHoursSpecification",
       "PostalAddress",
       "QuantitativeValue"
@@ -4505,13 +4513,13 @@
      "url": "https://www.turnberryapts.com/",
      "iframes": [],
      "scripts": [
-      "/fyb52nqswd-12acda18/JeSaj7O9rtpnKhfzP7Fvd1wL1dI",
+      "/hwj36ctlrx-12acda18/JeSaj7O9rtpnKhfzP7Fvd1wL1dI",
       "https://ai-chat-frontend.lea.ai/api/embed",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7009/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7009/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7042/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7042/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [
       "AggregateRating",
@@ -4531,13 +4539,13 @@
      "url": "https://www.turnberryapts.com/floor-plans",
      "iframes": [],
      "scripts": [
-      "/fyb52nqswd-12acda18/JeSaj7O9rtpnKhfzP7Fvd1wL1dI",
+      "/hwj36ctlrx-12acda18/JeSaj7O9rtpnKhfzP7Fvd1wL1dI",
       "https://ai-chat-frontend.lea.ai/api/embed",
       "https://app.repli360.com/admin/rrac-website-script/\u2026",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7013/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7042/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7042/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [
       "GeoCoordinates",
@@ -5080,7 +5088,7 @@
       "a Tour View on map Schedule a Tour | apply # 119 $1,318 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 409 $1,347 Available Available Now apply Schedule ",
       "a Tour View on map Schedule a Tour | apply # 519 $1,361 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 411 $1,387 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 411 $1,382 Available Available Now apply Schedule ",
       "ule a Tour | apply A1 1 Bedroom | 1.0 Bathroom Starting at: $1459 Sqft: 697 A2 1 Bedroom | 1.0 Bathroom S"
      ]
     }
