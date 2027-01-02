@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01T14:18:39.469929+00:00",
+ "run": "2027-01-02T14:05:27.484789+00:00",
  "sites": [
   {
    "name": "Millhaus",
@@ -94,18 +94,6 @@
    "pages": [
     "https://www.wilmingtonflats.com/",
     "https://www.wilmingtonflats.com/floor-plans"
-   ],
-   "platforms": [
-    "realpage"
-   ]
-  },
-  {
-   "name": "Ben Albert",
-   "url": "https://www.liveatbenalbert.com/",
-   "units": 2,
-   "pages": [
-    "https://www.liveatbenalbert.com/",
-    "https://www.liveatbenalbert.com/floor-plans"
    ],
    "platforms": [
     "realpage"
@@ -422,7 +410,7 @@
       " 1 Bedroom 1 Bathroom Schedule Tour Starting from $1,558 Schedule Tour Learn More Classic 2 2 Be",
       "drooms 2 Bathrooms Schedule Tour Starting from $1,857 Schedule Tour Learn More Modern 2 2 Bed",
       "rooms 2 Bathrooms Schedule Tour Starting from $2,027 Schedule Tour Learn More Paragon 2 Plus",
-      " 2 Bedrooms 2 Bathrooms Schedule Tour Starting from $2,644 Schedule Tour Learn More Signature 3 3 ",
+      " 2 Bedrooms 2 Bathrooms Schedule Tour Starting from $2,705 Schedule Tour Learn More Signature 3 3 ",
       "Bedrooms 2 Bathrooms Schedule Tour Starting from $2,950 Schedule Tour Learn More Classic 3 3 Be"
      ]
     },
@@ -479,6 +467,13 @@
    ]
   },
   {
+   "name": "Ben Albert",
+   "url": "https://www.liveatbenalbert.com/",
+   "units": 0,
+   "pages": [],
+   "error": "unreachable"
+  },
+  {
    "name": "Blair Street Apartments",
    "url": "https://liveatblairstreet.com/",
    "units": 0,
@@ -497,7 +492,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-CJRsDb2k.js"
+      "/assets/index-ChwTAp3p.js"
      ],
      "jsonld_types": [
       "Answer",
@@ -523,7 +518,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-CJRsDb2k.js"
+      "/assets/index-ChwTAp3p.js"
      ],
      "jsonld_types": [
       "BreadcrumbList",
@@ -548,7 +543,7 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
-      "/assets/index-CJRsDb2k.js"
+      "/assets/index-ChwTAp3p.js"
      ],
      "jsonld_types": [
       "BreadcrumbList",
@@ -574,8 +569,84 @@
    "name": "Block 44",
    "url": "https://www.liveatblock44.com/",
    "units": 0,
-   "pages": [],
-   "error": "unreachable"
+   "pages": [
+    "https://liveatblock44.com/",
+    "https://liveatblock44.com/floorplans/"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "clues": [
+    {
+     "url": "https://liveatblock44.com/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/jonah-data-layer/jdl.js",
+      "https://liveatblock44.com/views/site/js/dist/scripts.min.js"
+     ],
+     "jsonld_types": [
+      "Action",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "LocationFeatureSpecification",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress",
+      "PriceSpecification",
+      "PropertyValue",
+      "QuantitativeValue",
+      "ReserveAction",
+      "VideoObject"
+     ],
+     "price_snippets": []
+    },
+    {
+     "url": "https://liveatblock44.com/floorplans/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/fp-assets/js/app.js",
+      "/jonah-data-layer/jdl.js",
+      "https://liveatblock44.com/views/site/js/dist/scripts.min.js"
+     ],
+     "jsonld_types": [
+      "Apartment",
+      "CollectionPage",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "ImageObject",
+      "ItemList",
+      "ListItem",
+      "LocationFeatureSpecification",
+      "MediaObject",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress"
+     ],
+     "price_snippets": [
+      ". Virtual Tour View Floor Plan S1 Studio 1 bath 481 sq. ft. $1,496.78 - ",
+      "$1,514.78 /mo* 14 months ",
+      "$1,328 - ",
+      "$1,346 Base Rent View Floor Plan S2 Studio 1 b",
+      "ath 616 sq. ft. $1,629.78 /mo* Only 1 left! 12 months ",
+      "$1,461 Base Rent Virtual Tour View Floor Plan ",
+      "A1 1 bed 1 bath 733 - 855 sq. ft. $1,518.78 - ",
+      "$1,649.78 /mo* 14 months "
+     ]
+    }
+   ]
   },
   {
    "name": "Bookbinder",
@@ -2100,8 +2171,92 @@
    "name": "One Burton",
    "url": "https://oneburton.com/",
    "units": 0,
-   "pages": [],
-   "error": "unreachable"
+   "pages": [
+    "https://oneburton.com/",
+    "https://oneburton.com/floorplans/"
+   ],
+   "platforms": [
+    "engrain",
+    "funnel",
+    "rentcafe",
+    "sightmap"
+   ],
+   "clues": [
+    {
+     "url": "https://oneburton.com/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/jonah-data-layer/jdl.js",
+      "https://chat.betterbot.ai/build/bundle.js",
+      "https://integrations.funnelleasing.com/dni/v1/dni.js",
+      "https://integrations.nestio.com/contact-widget/v1/integration.js",
+      "https://oneburton.com/views/site/js/dist/scripts.min.js"
+     ],
+     "jsonld_types": [
+      "Action",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "LocationFeatureSpecification",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress",
+      "PriceSpecification",
+      "PropertyValue",
+      "QuantitativeValue",
+      "ReserveAction",
+      "VideoObject"
+     ],
+     "price_snippets": []
+    },
+    {
+     "url": "https://oneburton.com/floorplans/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/fp-assets/js/app.js",
+      "/jonah-data-layer/jdl.js",
+      "https://chat.betterbot.ai/build/bundle.js",
+      "https://integrations.funnelleasing.com/dni/v1/dni.js",
+      "https://integrations.nestio.com/contact-widget/v1/integration.js",
+      "https://oneburton.com/views/site/js/dist/scripts.min.js"
+     ],
+     "jsonld_types": [
+      "Apartment",
+      "CollectionPage",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "ImageObject",
+      "ItemList",
+      "ListItem",
+      "LocationFeatureSpecification",
+      "MediaObject",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress"
+     ],
+     "price_snippets": [
+      "ve for details. View Floorplan S1 Studio 1 bath 526 sq. ft. $1,374 /mo* Only 1 left! ",
+      "$1,215 Base Rent * Total Monthly Leasing Price",
+      " View Floorplan S2.1 Studio 1 bath 528 sq. ft. $1,599 - ",
+      "$1,789 /mo* ",
+      "$1,440 - ",
+      "$1,630 Base Rent * Total Monthly Leasing Price",
+      " View Floorplan S2 Studio 1 bath 533 sq. ft. $1,554 - ",
+      "$1,744 /mo* "
+     ]
+    }
+   ]
   },
   {
    "name": "Park Avenue Apartments",
@@ -2132,11 +2287,29 @@
       "https://www.googletagmanager.com/ns.html"
      ],
      "scripts": [
+      "https://cdn.rawgit.com/muicss/loadjs/3.5.5/dist/loadjs.min.js",
       "https://code.jquery.com/jquery-3.7.1.min.js",
       "https://integrations.funnelleasing.com/dni/v1/dni.js",
       "https://integrations.funnelleasing.com/gen-ai-chatbot/v1/funnel-gen-ai-chat.js",
       "https://integrations.nestio.com/contact-widget/v1/integration.js",
-      "https://www.parkvueslc.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js"
+      "https://www.google.com/recaptcha/api.js",
+      "https://www.parkvueslc.com/wp-content/plugins/contact-form-7/modules/recaptcha/index.js",
+      "https://www.parkvueslc.com/wp-content/plugins/mmc-gallery/public/dist/scripts/\u2026.js",
+      "https://www.parkvueslc.com/wp-content/plugins/mmc-location-map/public/dist/scripts/\u2026.js",
+      "https://www.parkvueslc.com/wp-content/plugins/mmc-specials/public/dist/scripts/\u2026.js",
+      "https://www.parkvueslc.com/wp-content/plugins/module5/assets/fpajax.js",
+      "https://www.parkvueslc.com/wp-content/plugins/module5/assets/module5.js",
+      "https://www.parkvueslc.com/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/main.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/mmc/sliders.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/slick.min.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/wow-init.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/assets/scripts/wow.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/dist/scripts/jquery.js",
+      "https://www.parkvueslc.com/wp-content/themes/mmc-sage/dist/scripts/main.js",
+      "https://www.parkvueslc.com/wp-includes/js/backbone.min.js",
+      "https://www.parkvueslc.com/wp-includes/js/dist/vendor/wp-polyfill.min.js",
+      "https://www.parkvueslc.com/wp-includes/js/underscore.min.js"
      ],
      "jsonld_types": [
       "BreadcrumbList",
@@ -2324,13 +2497,13 @@
      "url": "https://www.prestonhollowapts.com/",
      "iframes": [],
      "scripts": [
-      "/rvt89kxmgp-745f8e01/o7XAIPLQoTFWtgCEKwDtl1nCF5I",
+      "/qzn74mdkpb-745f8e01/o7XAIPLQoTFWtgCEKwDtl1nCF5I",
       "https://ai-chat-frontend.lea.ai/api/embed",
       "https://app.repli360.com/public/admin/rrac-website-script/\u2026",
       "https://leads.multihub.io/leadcapture.js",
       "https://static.cdn-website.com/libs/jquery/jquery-3.7.0.min.js",
-      "https://static.cdn-website.com/mnlt/production/7034/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
-      "https://static.cdn-website.com/mnlt/production/7034/_dm/s/rt/dist/scripts/\u2026.min.js"
+      "https://static.cdn-website.com/mnlt/production/7060/_dm/s/rt/dist/scripts/d-js-jquery-migrate.min.js",
+      "https://static.cdn-website.com/mnlt/production/7060/_dm/s/rt/dist/scripts/\u2026.min.js"
      ],
      "jsonld_types": [
       "AggregateRating",
@@ -2370,8 +2543,84 @@
    "name": "Quattro",
    "url": "https://livequattro.com/",
    "units": 0,
-   "pages": [],
-   "error": "unreachable"
+   "pages": [
+    "https://livequattro.com/",
+    "https://livequattro.com/floorplans/"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "clues": [
+    {
+     "url": "https://livequattro.com/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/jonah-data-layer/jdl.js",
+      "https://livequattro.com/views/site/js/dist/scripts.min.js"
+     ],
+     "jsonld_types": [
+      "Action",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "ImageObject",
+      "LocationFeatureSpecification",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress",
+      "PriceSpecification",
+      "PropertyValue",
+      "QuantitativeValue",
+      "ReserveAction"
+     ],
+     "price_snippets": []
+    },
+    {
+     "url": "https://livequattro.com/floorplans/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/fp-assets/js/app.js",
+      "/jonah-data-layer/jdl.js",
+      "https://livequattro.com/views/site/js/dist/scripts.min.js"
+     ],
+     "jsonld_types": [
+      "Action",
+      "Apartment",
+      "CollectionPage",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "ImageObject",
+      "ItemList",
+      "ListItem",
+      "LocationFeatureSpecification",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress"
+     ],
+     "price_snippets": [
+      "ft. Contact Us View Floor Plan A03 1 bed 1 bath 696 sq. ft. $1,620.50 /mo* Only 1 left! ",
+      "$1,500 Base Rent View Floor Plan A04 1 bed 1 b",
+      "ft. Contact Us View Floor Plan B01 2 bed 2 bath 960 sq. ft. $2,220.50 /mo* Only 3 left! ",
+      "$2,100 Base Rent View Floor Plan B02 2 bed 2 b",
+      "ath 978 sq. ft. $2,220.50 /mo* Only 2 left! ",
+      "$2,100 Base Rent View Floor Plan B03 2 bed 2 b",
+      "t. Contact Us View Floor Plan B07 2 bed 2 bath 1089 sq. ft. $2,220.50 /mo* Only 1 left! ",
+      "$2,100 Base Rent View Floor Plan B08 2 bed 2 b"
+     ]
+    }
+   ]
   },
   {
    "name": "Regius Square Apartments",
@@ -2554,15 +2803,178 @@
    "name": "Slate",
    "url": "https://slatesaltlake.com/",
    "units": 0,
-   "pages": [],
-   "error": "unreachable"
+   "pages": [
+    "https://slatesaltlake.com/",
+    "https://slatesaltlake.com/floorplans/"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "clues": [
+    {
+     "url": "https://slatesaltlake.com/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/cookie-banner/cookie-banner.js",
+      "/jonah-data-layer/jdl.js",
+      "https://slatesaltlake.com/views/site/js/dist/scripts.min.js",
+      "https://www.googletagmanager.com/gtag/js"
+     ],
+     "jsonld_types": [
+      "Action",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "ImageObject",
+      "LocationFeatureSpecification",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress",
+      "PriceSpecification",
+      "PropertyValue",
+      "QuantitativeValue",
+      "ReserveAction"
+     ],
+     "price_snippets": [
+      " more details. No Rent Until March 2027! Plus an additional $1,000 rent credit on select floor plans! Cont"
+     ]
+    },
+    {
+     "url": "https://slatesaltlake.com/floorplans/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/cookie-banner/cookie-banner.js",
+      "/fp-assets/js/app.js",
+      "/jonah-data-layer/jdl.js",
+      "https://slatesaltlake.com/views/site/js/dist/scripts.min.js",
+      "https://www.googletagmanager.com/gtag/js"
+     ],
+     "jsonld_types": [
+      "Apartment",
+      "CollectionPage",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "ImageObject",
+      "ItemList",
+      "ListItem",
+      "LocationFeatureSpecification",
+      "MediaObject",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress"
+     ],
+     "price_snippets": [
+      "Tour View Floorplan A4 1 bed 1 bath 463 sq. ft. Starting at $1,269 View Floorplan A6 1 bed 1 bath 476 sq. ",
+      "ft. Starting at $1,344 View Floorplan A12 1 bed 1 bath 786 sq.",
+      " ft. Starting at $1,840 Only 1 left! View Floorplan B3 2 bed 2 ",
+      "Tour View Floorplan A3 1 bed 1 bath 456 sq. ft. Starting at $1,314 View Floorplan A5 1 bed 1 bath 467 sq. ",
+      "ft. Starting at $1,349 Only 2 left! View Floorplan S1 Studio 1",
+      " Us View Floorplan S2 Studio 1 bath 346 sq. ft. Starting at $1,129 View Floorplan S3 Studio 1 bath 366 sq.",
+      " Us View Floorplan S4 Studio 1 bath 398 sq. ft. Starting at $1,184 Only 1 left! View Floorplan S5 Studio 1",
+      "t Us View Floorplan A1 1 bed 1 bath 447 sq. ft. Starting at $1,329 Only 1 left! View Floorplan A2 1 bed 1 "
+     ]
+    }
+   ]
   },
   {
    "name": "Sloane",
    "url": "https://sloanesaltlake.com/",
    "units": 0,
-   "pages": [],
-   "error": "unreachable"
+   "pages": [
+    "https://sloanesaltlake.com/",
+    "https://sloanesaltlake.com/floorplans/"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "clues": [
+    {
+     "url": "https://sloanesaltlake.com/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/cookie-banner/cookie-banner.js",
+      "/jonah-data-layer/jdl.js",
+      "https://sloanesaltlake.com/views/site/js/dist/scripts.min.js",
+      "https://www.googletagmanager.com/gtag/js"
+     ],
+     "jsonld_types": [
+      "Action",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "ImageObject",
+      "LocationFeatureSpecification",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress",
+      "PriceSpecification",
+      "PropertyValue",
+      "QuantitativeValue",
+      "ReserveAction"
+     ],
+     "price_snippets": [
+      "y community! See representative for more details. Get Up to $3,798 in Move-In Deals + More Incentives! Fin"
+     ]
+    },
+    {
+     "url": "https://sloanesaltlake.com/floorplans/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/cookie-banner/cookie-banner.js",
+      "/fp-assets/js/app.js",
+      "/jonah-data-layer/jdl.js",
+      "https://sloanesaltlake.com/views/site/js/dist/scripts.min.js",
+      "https://www.googletagmanager.com/gtag/js"
+     ],
+     "jsonld_types": [
+      "Apartment",
+      "CollectionPage",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "ImageObject",
+      "ItemList",
+      "ListItem",
+      "LocationFeatureSpecification",
+      "MediaObject",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress"
+     ],
+     "price_snippets": [
+      "act Us View Floorplan A4 1 bed 1 bath 652 sq. ft. Base Rent $1,625 Only 1 left! View Floorplan B1 2 bed 2 ",
+      "bath 896 sq. ft. Base Rent $1,899 Only 1 left! Virtual Tour View Floorpla",
+      "n A2 1 bed 1 bath 489 sq. ft. Base Rent $1,314 Only 2 left! Virtual Tour View Floorpla",
+      "n A3 1 bed 1 bath 527 sq. ft. Base Rent $1,314 Only 2 left! View Floorplan S2 Studio 1",
+      " bath 493 sq. ft. Base Rent $1,114 Only 1 left! View Floorplan S3 Studio 1",
+      " bath 504 sq. ft. Base Rent $1,114 Only 1 left! View Floorplan A1 1 bed 1 ",
+      "l Tour View Floorplan T1 1 bed 2 bath 966 sq. ft. Base Rent $2,115 Only 1 left! View Floorplan T2 1 bed 2 "
+     ]
+    }
+   ]
   },
   {
    "name": "Strata99 Townhomes",
@@ -3108,8 +3520,84 @@
    "name": "The Essex",
    "url": "https://www.liveattheessex.com/",
    "units": 0,
-   "pages": [],
-   "error": "unreachable"
+   "pages": [
+    "https://liveattheessex.com/",
+    "https://liveattheessex.com/floorplans/"
+   ],
+   "platforms": [
+    "engrain",
+    "sightmap"
+   ],
+   "clues": [
+    {
+     "url": "https://liveattheessex.com/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/jonah-data-layer/jdl.js",
+      "https://liveattheessex.com/views/site/js/dist/scripts.min.js"
+     ],
+     "jsonld_types": [
+      "Action",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "LocationFeatureSpecification",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress",
+      "PriceSpecification",
+      "PropertyValue",
+      "QuantitativeValue",
+      "ReserveAction",
+      "VideoObject"
+     ],
+     "price_snippets": []
+    },
+    {
+     "url": "https://liveattheessex.com/floorplans/",
+     "iframes": [
+      "https://www.googletagmanager.com/ns.html"
+     ],
+     "scripts": [
+      "//cdn.jonahdigital.com/widget/dist/widget.min.js",
+      "/fp-assets/js/app.js",
+      "/jonah-data-layer/jdl.js",
+      "https://liveattheessex.com/views/site/js/dist/scripts.min.js"
+     ],
+     "jsonld_types": [
+      "Apartment",
+      "CollectionPage",
+      "CommunicateAction",
+      "EntryPoint",
+      "FindAction",
+      "FloorPlan",
+      "GeoCoordinates",
+      "ImageObject",
+      "ItemList",
+      "ListItem",
+      "LocationFeatureSpecification",
+      "MediaObject",
+      "OpeningHoursSpecification",
+      "Place",
+      "PostalAddress"
+     ],
+     "price_snippets": [
+      "t Us View Floorplan 1 Bed - 1 Bath 1 bed 1 bath 626 sq. ft. $1,537.78 - ",
+      "$1,615.78 /mo* 13 months ",
+      "$1,359 - ",
+      "$1,437 Base Rent * Total Monthly Leasing Price",
+      " View Floorplan 2 Bed - 2 Bath 2 bed 2 bath 942 sq. ft. $2,327.78 - ",
+      "$2,482.78 /mo* Only 3 left! 13 months ",
+      "$2,149 - ",
+      "$2,304 Base Rent * Total Monthly Leasing Price"
+     ]
+    }
+   ]
   },
   {
    "name": "The Hendrey",
@@ -3209,7 +3697,8 @@
    "url": "https://www.thehillcrestslc.com/",
    "units": 0,
    "pages": [
-    "https://www.thehillcrestslc.com/"
+    "https://www.thehillcrestslc.com/",
+    "https://www.thehillcrestslc.com/models"
    ],
    "platforms": [
     "entrata",
@@ -3219,6 +3708,20 @@
    "clues": [
     {
      "url": "https://www.thehillcrestslc.com/",
+     "iframes": [],
+     "scripts": [],
+     "jsonld_types": [
+      "ApartmentComplex",
+      "FloorPlan",
+      "LocationFeatureSpecification",
+      "OpeningHoursSpecification",
+      "PostalAddress",
+      "QuantitativeValue"
+     ],
+     "price_snippets": []
+    },
+    {
+     "url": "https://www.thehillcrestslc.com/models",
      "iframes": [],
      "scripts": [],
      "jsonld_types": [
@@ -4475,13 +4978,13 @@
      ],
      "jsonld_types": [],
      "price_snippets": [
-      "edroom Two Bedroom S1 0 Bedroom | 1.0 Bathroom Starting at: $1311 Sqft: 537 Photos S1 537 Sqft 1.0 Bath 0",
-      "iew map view Unit Starting at Available Date Location # 311 $1,311 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 436 $1,311 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 119 $1,322 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 409 $1,351 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 519 $1,365 Available Available Now apply Schedule ",
-      "a Tour View on map Schedule a Tour | apply # 411 $1,364 Available Available Now apply Schedule ",
+      "edroom Two Bedroom S1 0 Bedroom | 1.0 Bathroom Starting at: $1308 Sqft: 537 Photos S1 537 Sqft 1.0 Bath 0",
+      "iew map view Unit Starting at Available Date Location # 311 $1,308 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 436 $1,308 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 119 $1,319 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 409 $1,348 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 519 $1,362 Available Available Now apply Schedule ",
+      "a Tour View on map Schedule a Tour | apply # 411 $1,359 Available Available Now apply Schedule ",
       "ule a Tour | apply A1 1 Bedroom | 1.0 Bathroom Starting at: $1459 Sqft: 697 A2 1 Bedroom | 1.0 Bathroom S"
      ]
     }
